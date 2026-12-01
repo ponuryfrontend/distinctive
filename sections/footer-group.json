@@ -285,6 +285,14 @@
       "settings": {
         "show_social_links": true
       }
+    },
+    "custom_liquid_BrJPEC": {
+      "type": "custom-liquid",
+      "name": "Custom liquid",
+      "settings": {
+        "full_width": true,
+        "custom_liquid": "<script>\n  document.addEventListener('click', function(e) {\n    if (e.target.closest('a[href=\"#newsletter\"]')) {\n      e.preventDefault();\n      window._klOnsite = window._klOnsite || [];\n      window._klOnsite.push(['openForm', 'UrigxQ']);\n    }\n  });\n</script>"
+      }
     }
   },
   "order": [
@@ -292,6 +300,7 @@
     "newsletter_su_form_qGkfKa",
     "custom_footer_UUBbx9",
     "footer",
-    "footer-information-bar"
+    "footer-information-bar",
+    "custom_liquid_BrJPEC"
   ]
 }
