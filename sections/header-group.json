@@ -17,9 +17,9 @@
         "text_N9tMXF": {
           "type": "text",
           "settings": {
-            "icon": "stopwatch",
-            "text": "NOWA KOLEKCJA 3.12.2026 GODZ. 20:00",
-            "link": "#newsletter"
+            "icon": "none",
+            "text": "SAY YESS TO THE NINETIES COLLECTION",
+            "link": "shopify://collections/new-now"
           }
         },
         "39385368-40fe-4e0e-b3fd-50677f0426dc": {
