@@ -1103,6 +1103,18 @@
           "ship_separately": {
             "few": "send them separately",
             "many": "send them separately"
+          },
+          "select_location_or_remove_items": {
+            "few": "Choose a different pickup location or remove these items.",
+            "many": "Choose a different pickup location or remove these items."
+          },
+          "ship_items_separately": {
+            "few": "Send items separately",
+            "many": "Send items separately"
+          },
+          "select_location_or_ship_separately": {
+            "few": "Choose a different pickup location or ship these items separately.",
+            "many": "Choose a different pickup location or ship these items separately."
           }
         },
         "bundle_removal_modal": {
@@ -1110,6 +1122,14 @@
             "few": "The items {{items}} belong to the {{bundle}} bundle. The remaining items from the bundle will also be removed.",
             "many": "The items {{items}} belong to the {{bundle}} bundle. The remaining items from the bundle will also be removed."
           }
+        },
+        "available_item_count": {
+          "few": "Available items: %{available} of %{count}",
+          "many": "Available items: %{available} of %{count}"
+        },
+        "available_of_item_count": {
+          "few": "%{available} of %{count} items",
+          "many": "%{available} of %{count} items"
         }
       },
       "merchandise_unavailable_in_buyer_location": {
