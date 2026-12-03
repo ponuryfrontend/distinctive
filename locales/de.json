@@ -764,6 +764,18 @@
           "ship_separately": {
             "few": "schicke sie einzeln",
             "many": "schicke sie einzeln"
+          },
+          "select_location_or_remove_items": {
+            "few": "Wählen Sie einen anderen Abholort oder entfernen Sie diese Artikel.",
+            "many": "Wählen Sie einen anderen Abholort oder entfernen Sie diese Artikel."
+          },
+          "ship_items_separately": {
+            "few": "Artikel separat versenden",
+            "many": "Artikel separat versenden"
+          },
+          "select_location_or_ship_separately": {
+            "few": "Wählen Sie einen anderen Abholort oder versenden Sie diese Artikel separat.",
+            "many": "Wählen Sie einen anderen Abholort oder versenden Sie diese Artikel separat."
           }
         },
         "bundle_removal_modal": {
@@ -771,6 +783,14 @@
             "few": "Die Artikel {{items}} gehören zum Set {{bundle}}. Die übrigen Artikel des Sets werden ebenfalls entfernt.",
             "many": "Die Artikel {{items}} gehören zum Set {{bundle}}. Die übrigen Artikel des Sets werden ebenfalls entfernt."
           }
+        },
+        "available_item_count": {
+          "few": "Verfügbare Artikel: %{available} von %{count}",
+          "many": "Verfügbare Artikel: %{available} von %{count}"
+        },
+        "available_of_item_count": {
+          "few": "%{available} von %{count} Artikeln",
+          "many": "%{available} von %{count} Artikeln"
         }
       },
       "merchandise_unavailable_in_buyer_location": {
