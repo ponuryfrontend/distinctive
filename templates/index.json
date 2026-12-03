@@ -80,7 +80,7 @@
             "button_1_text": "ODKRYJ KOLEKCJĘ",
             "button_1_color": "white",
             "button_1_link": "shopify://collections/new-now",
-            "use_text_button_1": false,
+            "use_text_button_1": true,
             "button_2_text": "",
             "button_2_color": "white",
             "button_2_link": "",
