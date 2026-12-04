@@ -1310,6 +1310,10 @@
           "heading": {
             "few": "Nicht verfügbare Produkte",
             "many": "Nicht verfügbare Produkte"
+          },
+          "heading_no_cart": {
+            "few": "Artikel nicht verfügbar",
+            "many": "Artikel nicht verfügbar"
           }
         },
         "quantity_added": {
