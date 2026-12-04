@@ -79,8 +79,10 @@
             "link_label": "",
             "link": "",
             "use_text_button": false,
-            "block_link": "",
-            "product_list": []
+            "block_link": "shopify://products/ondes-prazkowane-krotkie-bolerko-kremowe",
+            "product_list": [
+              "ondes-prazkowane-krotkie-bolerko-kremowe"
+            ]
           }
         },
         "image_aLeJRC": {
@@ -95,8 +97,11 @@
             "link_label": "",
             "link": "",
             "use_text_button": false,
-            "block_link": "",
-            "product_list": []
+            "block_link": "shopify://products/gypsy-koronkowa-bluzka-z-golfem-bezowa",
+            "product_list": [
+              "gypsy-koronkowa-bluzka-z-golfem-bezowa",
+              "gypsy-koronkowa-spodnica-midi-bezowa"
+            ]
           }
         },
         "image_rRFnL6": {
@@ -111,8 +116,10 @@
             "link_label": "",
             "link": "",
             "use_text_button": false,
-            "block_link": "",
-            "product_list": []
+            "block_link": "shopify://products/plum-sweter-z-welny-alpaki-sliwkowy",
+            "product_list": [
+              "plum-sweter-z-welny-alpaki-sliwkowy"
+            ]
           }
         }
       },
@@ -243,9 +250,9 @@
         "collapsible_tab_9WhFgd": {
           "type": "collapsible_tab",
           "settings": {
-            "heading": "Dlaczego balaclavę nazywa się kominiarką?",
+            "heading": "Czym jest kolekcja NINETIES MUSE?",
             "open": true,
-            "content": "<p>Kominiarka to tradycyjne polskie określenie tego samego nakrycia głowy, które osłania głowę, uszy i szyję. Jego pochodzenie nie jest jednoznacznie udokumentowane: najczęściej łączy się je z kominiarzem, a w modzie także ze słowem komin, oznaczającym szal w formie tuby. Dziś kominiarka częściej kojarzy się z wersją sportową, a balaclava z modową, odsłaniającą twarz.</p>",
+            "content": "<p>To najnowsza kolekcja Nudyess inspirowana estetyką lat 90.: minimalizmem, płynnymi krojami, subtelnym odsłonięciem i powściągliwą paletą kolorów. Zawiera sukienki, swetry, topy i body, które łączą się ze sobą w wielu konfiguracjach.</p>",
             "page": "",
             "custom_liquid": ""
           }
@@ -253,9 +260,9 @@
         "collapsible_tab_PWfVLw": {
           "type": "collapsible_tab",
           "settings": {
-            "heading": "Skąd pochodzi nazwa balaclava?",
+            "heading": "Z jakich materiałów są ubrania z kolekcji?",
             "open": true,
-            "content": "<p>Od Bałakławy, miasteczka na Krymie, gdzie w 1854 roku podczas wojny krymskiej rozegrała się bitwa pod Bałakławą. Brytyjscy żołnierze cierpieli wtedy z zimna, a w kraju robiono dla nich na drutach ciepłe osłony głowy. Sama nazwa balaclava pojawia się w druku dopiero pod koniec XIX wieku, więc popularna historia o żołnierzach noszących balaclavy w czasie bitwy jest uproszczeniem.</p>",
+            "content": "<p>Kolekcja łączy płynne włókna, takie jak modal i wiskoza, z ciepłymi dzianinami z wełny i alpaki, bawełną, prążkiem i siateczką. Szczegółowy skład każdego modelu znajdziesz na karcie produktu.</p>",
             "page": "",
             "custom_liquid": ""
           }
@@ -263,9 +270,9 @@
         "collapsible_tab_FFtUx6": {
           "type": "collapsible_tab",
           "settings": {
-            "heading": "Jak się poprawnie pisze: balaclava czy balaklawa?",
+            "heading": "Jakie kolory pojawiają się w kolekcji?",
             "open": true,
-            "content": "<p>Obie formy są w użyciu. Balaclava to zapis angielski, dziś najczęściej spotykany w modzie i w sklepach. Balaklawa to forma spolszczona, zapisana zgodnie z wymową. Tradycyjnym polskim określeniem tej samej rzeczy jest kominiarka.</p>",
+            "content": "<p>Podstawą jest czerń i złamana biel, a uzupełniają je głębokie, nasycone odcienie: burgund, bordo, śliwka i czerwień.</p>",
             "page": "",
             "custom_liquid": ""
           }
@@ -273,9 +280,9 @@
         "collapsible_tab_Ub9nER": {
           "type": "collapsible_tab",
           "settings": {
-            "heading": "Czy baklava to to samo co balaclava?",
+            "heading": "Jak nosić modę w stylu lat 90. na co dzień?",
             "open": true,
-            "content": "<p>Nie. Baklava, po polsku baklawa, to słodki deser z ciasta filo, orzechów i syropu, znany z kuchni tureckiej i bliskowschodniej. Balaclava to nakrycie głowy. Słowa brzmią podobnie, dlatego często się je myli, także w wyszukiwarkach.</p>",
+            "content": "<p>Postaw na proste kroje i jeden wyraźny akcent: odkryte ramię, asymetryczny dekolt albo nasycony kolor. Łącz kontrastowe faktury, na przykład miękki sweter z płynną sukienką, i ogranicz dodatki do jednego mocnego elementu.</p>",
             "page": "",
             "custom_liquid": ""
           }
@@ -283,29 +290,9 @@
         "collapsible_tab_UdgPpM": {
           "type": "collapsible_tab",
           "settings": {
-            "heading": "Czym różni się balaclava modowa od narciarskiej?",
+            "heading": "Gdzie powstała kolekcja?",
             "open": true,
-            "content": "<p>Narciarska kominiarka jest zwykle cienka i przylegająca, często syntetyczna lub z cienkiej wełny merino, i zakrywa większą część twarzy, tak żeby zmieściła się pod kaskiem. Modowa balaclava jest z grubszej, miękkiej dzianiny, odsłania całą twarz i ma być dodatkiem do płaszcza lub kurtki, a nie elementem sprzętu sportowego.</p>",
-            "page": "",
-            "custom_liquid": ""
-          }
-        },
-        "collapsible_tab_cnbdpY": {
-          "type": "collapsible_tab",
-          "settings": {
-            "heading": "Czy w modowej balaclavie twarz jest zakryta?",
-            "open": true,
-            "content": "<p>Nie. Modowe balaclavy, w tym wiązany komin Nudyess, odsłaniają cały owal twarzy, a osłaniają głowę, uszy i szyję. Modele z otworami tylko na oczy to wersje techniczne, przeznaczone do sportów zimowych i pracy na mrozie.</p>",
-            "page": "",
-            "custom_liquid": ""
-          }
-        },
-        "collapsible_tab_VXXe3K": {
-          "type": "collapsible_tab",
-          "settings": {
-            "heading": "Czy balaclavę nosi się tylko zimą?",
-            "open": true,
-            "content": "<p>Najczęściej tak, ale nie tylko. Modele wełniane sprawdzają się od późnej jesieni do przedwiośnia, szczególnie w wietrzne dni. Cieńsze balaclavy, na przykład bawełniane, można nosić też w chłodne dni przejściowe. Model wiązany łatwo poluzować, więc dobrze sprawdza się, gdy temperatura zmienia się w ciągu dnia.</p>",
+            "content": "<p>Kolekcja NINETIES MUSE powstała w Polsce.</p>",
             "page": "",
             "custom_liquid": ""
           }
@@ -316,9 +303,7 @@
         "collapsible_tab_PWfVLw",
         "collapsible_tab_FFtUx6",
         "collapsible_tab_Ub9nER",
-        "collapsible_tab_UdgPpM",
-        "collapsible_tab_cnbdpY",
-        "collapsible_tab_VXXe3K"
+        "collapsible_tab_UdgPpM"
       ],
       "name": "Collapsible content",
       "settings": {
