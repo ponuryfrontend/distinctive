@@ -13,7 +13,6 @@
       "type": "blog-post-header",
       "name": "Blog Post Header",
       "settings": {
-        "image": "shopify://shop_images/nowa-kolekcja-koronka-desktop_c31cd56f-ab8c-446c-9e11-72ca214fb583.jpg",
         "title": "",
         "article_show_date": true,
         "article_show_author": true
@@ -138,7 +137,7 @@
         "text_alignment": "center",
         "column_spacing": "small",
         "heading_size": "h2",
-        "color_bg": "transparent",
+        "color_bg": "rgba(0,0,0,0)",
         "overlay_color": "#000000",
         "overlay_opacity": 0,
         "disable_top_spacing": false,
