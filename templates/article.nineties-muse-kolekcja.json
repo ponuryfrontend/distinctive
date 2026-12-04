@@ -64,6 +64,90 @@
         "disable_bottom_spacing": false
       }
     },
+    "gallery_d94RYK": {
+      "type": "gallery",
+      "blocks": {
+        "image_eM4wYb": {
+          "type": "image",
+          "settings": {
+            "enable_gallery_video": true,
+            "video_hosted": "shopify://files/videos/video-output-E3397461-E965-4A1B-B3F1-688038D992AA-1.hevc.mp4",
+            "enable_hover_play": false,
+            "subheading": "",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "",
+            "use_text_button": false,
+            "block_link": "",
+            "product_list": []
+          }
+        },
+        "image_aLeJRC": {
+          "type": "image",
+          "settings": {
+            "enable_gallery_video": true,
+            "video_hosted": "shopify://files/videos/video-output-BD4D010B-AB0F-4B88-8A78-C79DA929B707-1.hevc.mp4",
+            "enable_hover_play": false,
+            "subheading": "",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "",
+            "use_text_button": false,
+            "block_link": "",
+            "product_list": []
+          }
+        },
+        "image_rRFnL6": {
+          "type": "image",
+          "settings": {
+            "enable_gallery_video": true,
+            "video_hosted": "shopify://files/videos/video-output-1E44414F-A6AC-411C-AA89-0F0AAA4192DF-1.hevc.mp4",
+            "enable_hover_play": false,
+            "subheading": "",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "",
+            "use_text_button": false,
+            "block_link": "",
+            "product_list": []
+          }
+        }
+      },
+      "block_order": [
+        "image_eM4wYb",
+        "image_aLeJRC",
+        "image_rRFnL6"
+      ],
+      "name": "Gallery",
+      "settings": {
+        "columns_desktop": 3,
+        "full_width": true,
+        "mobile_swipe": false,
+        "image_ratio": "portrait",
+        "content_position": "middle-center",
+        "text_alignment": "center",
+        "column_spacing": "small",
+        "heading_size": "h2",
+        "color_bg": "transparent",
+        "overlay_color": "#000000",
+        "overlay_opacity": 0,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "blog_content_QEVyx3": {
+      "type": "blog-content",
+      "name": "Blog content",
+      "settings": {
+        "html": "<h2 dir=\"ltr\"><span style=\"color: #301C18;\">Pięć kodów lat 90. i jak przełożyłyśmy je na dziś</span></h2>\n<p dir=\"ltr\"><span style=\"color: #301C18;\">Estetyka lat 90. to nie jedna rzecz, tylko kilka wyraźnych kodów. Każdy z nich znalazł w kolekcji swoje miejsce, ale żaden nie jest kopią.</span></p>\n<h3 dir=\"ltr\"><span style=\"color: #301C18;\">1. Sukienka, która wygląda prosto, a nie jest prosta</span></h3>\n<p dir=\"ltr\"><span style=\"color: #301C18;\">Symbolem dekady była sukienka o minimalnym kroju, płynąca po ciele, z cienkimi ramiączkami albo z prostym dekoltem. Jej siła leżała w proporcjach i w tym, jak materiał układał się przy ruchu. W NINETIES MUSE ten kod widać najwyraźniej w sukienkach z modalu i wiskozy, włókien, które lekko lśnią i płyną. <a href=\"https://nudyess.com/products/star-elegancka-sukienka-midi-z-dekoltem-v-z-modalu-black\">Wieczorowa sukienka Star</a> z dekoltem w szpic to nasza odpowiedź na klasyczną sukienkę na wieczór z tamtych lat, a <a href=\"https://nudyess.com/products/raya-burgundowa-sukienka-maxi-z-wiskozy\">burgundowa Raya</a> pokazuje, jak ta sama prostota wygląda w długości maxi i w głębokim kolorze.</span></p>\n<h3 dir=\"ltr\"><span style=\"color: #301C18;\">2. Odsłonięcie, które jest szeptem, a nie krzykiem</span></h3>\n<p dir=\"ltr\"><span style=\"color: #301C18;\">Lata 90. odkryły zmysłowość bez dosłowności: odsłonięty obojczyk, zsuwające się ramię, przejrzysta warstwa pod marynarką. W kolekcji pojawiają się asymetryczne dekolty, wiązania i przemyślane wycięcia. <a href=\"https://nudyess.com/products/aaliyah-welniany-sweter-z-odkrytymi-ramionami-kremowy\">Sweter Aaliyah</a> z odkrytymi ramionami jest miękki, wełniany i otulający, a jednocześnie pokazuje linię ramion. To dokładnie ten kontrast, który lubimy najbardziej.</span></p>\n<h3 dir=\"ltr\"><span style=\"color: #301C18;\">3. Transparentność jako warstwa</span></h3>\n<p dir=\"ltr\"><span style=\"color: #301C18;\">Prześwitujące topy noszone pod swetrami i marynarkami to jeden z najbardziej rozpoznawalnych motywów tamtej dekady. W nowej kolekcji wraca w postaci czarnych body z siateczki, takich jak <a href=\"https://nudyess.com/products/mishti-czarne-body-z-siateczki\">Mishti</a>, które można nosić solo wieczorem albo jako delikatną warstwę pod swetrem na co dzień. Jak nosić transparentność, żeby wyglądała świadomie, opisujemy w osobnym <a href=\"https://nudyess.com/blogs/aktualnosci/body-z-siateczki-jak-nosic\">przewodniku po body z siateczki</a>.</span></p>\n<h3 dir=\"ltr\"><span style=\"color: #301C18;\">4. Paleta: czerń, złamana biel i jeden nasycony kolor</span></h3>\n<p dir=\"ltr\"><span style=\"color: #301C18;\">Kolory lat 90. były powściągliwe. Czerń, krem, szarości i beże stanowiły podstawę, a na ich tle pojawiał się jeden mocniejszy akcent: wino, śliwka, głęboka czerwień. Tak samo zbudowałyśmy paletę NINETIES MUSE. Czerń i złamana biel tworzą jej fundament, a burgund, bordo, śliwka i czerwień wchodzą do niej jak pomadka do minimalistycznego makijażu. Przykładem jest <a href=\"https://nudyess.com/products/plum-sweter-z-welny-alpaki-sliwkowy\">śliwkowy sweter Plum</a> z wełny alpaki, który z czarnymi spodniami wygląda jak kadr z tamtych sesji.</span></p>\n<h3 dir=\"ltr\"><span style=\"color: #301C18;\">5. Zestaw zamiast przebrania</span></h3>\n<p dir=\"ltr\"><span style=\"color: #301C18;\">Kobiety lat 90. ubierały się w kilka dobrych rzeczy, które dawały się łączyć bez końca. Ta sama sukienka rano z płaskimi butami, wieczorem ze szpilkami. Ten sam sweter do dżinsów i do jedwabnej spódnicy. To podejście bliskie idei <a href=\"https://nudyess.com/blogs/aktualnosci/minimalistyczna-garderoba-jak-zbudowac-bazowa-szafe\">minimalistycznej garderoby</a>, o której pisałyśmy wcześniej, i jedno z założeń nowej kolekcji: każdy projekt ma pasować do kilku innych, a nie tylko do jednej okazji.</span></p>",
+        "narrow_width": true,
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true
+      }
+    },
     "shop_the_look_YKGKk4": {
       "type": "shop-the-look",
       "blocks": {
@@ -85,42 +169,6 @@
       "settings": {
         "image": "shopify://shop_images/desktop-banner-hero-modelka-w-swetrze.jpg",
         "image_mobile": "shopify://shop_images/mobile-banner-hero-modelka-w-swetrze.jpg",
-        "full_width": true,
-        "disable_top_spacing": false,
-        "disable_bottom_spacing": false
-      }
-    },
-    "blog_content_QEVyx3": {
-      "type": "blog-content",
-      "name": "Blog content",
-      "settings": {
-        "html": "<h2 dir=\"ltr\"><span style=\"color: #301C18;\">Pięć kodów lat 90. i jak przełożyłyśmy je na dziś</span></h2>\n<p dir=\"ltr\"><span style=\"color: #301C18;\">Estetyka lat 90. to nie jedna rzecz, tylko kilka wyraźnych kodów. Każdy z nich znalazł w kolekcji swoje miejsce, ale żaden nie jest kopią.</span></p>\n<h3 dir=\"ltr\"><span style=\"color: #301C18;\">1. Sukienka, która wygląda prosto, a nie jest prosta</span></h3>\n<p dir=\"ltr\"><span style=\"color: #301C18;\">Symbolem dekady była sukienka o minimalnym kroju, płynąca po ciele, z cienkimi ramiączkami albo z prostym dekoltem. Jej siła leżała w proporcjach i w tym, jak materiał układał się przy ruchu. W NINETIES MUSE ten kod widać najwyraźniej w sukienkach z modalu i wiskozy, włókien, które lekko lśnią i płyną. <a href=\"https://nudyess.com/products/star-elegancka-sukienka-midi-z-dekoltem-v-z-modalu-black\">Wieczorowa sukienka Star</a> z dekoltem w szpic to nasza odpowiedź na klasyczną sukienkę na wieczór z tamtych lat, a <a href=\"https://nudyess.com/products/raya-burgundowa-sukienka-maxi-z-wiskozy\">burgundowa Raya</a> pokazuje, jak ta sama prostota wygląda w długości maxi i w głębokim kolorze.</span></p>\n<h3 dir=\"ltr\"><span style=\"color: #301C18;\">2. Odsłonięcie, które jest szeptem, a nie krzykiem</span></h3>\n<p dir=\"ltr\"><span style=\"color: #301C18;\">Lata 90. odkryły zmysłowość bez dosłowności: odsłonięty obojczyk, zsuwające się ramię, przejrzysta warstwa pod marynarką. W kolekcji pojawiają się asymetryczne dekolty, wiązania i przemyślane wycięcia. <a href=\"https://nudyess.com/products/aaliyah-welniany-sweter-z-odkrytymi-ramionami-kremowy\">Sweter Aaliyah</a> z odkrytymi ramionami jest miękki, wełniany i otulający, a jednocześnie pokazuje linię ramion. To dokładnie ten kontrast, który lubimy najbardziej.</span></p>\n<h3 dir=\"ltr\"><span style=\"color: #301C18;\">3. Transparentność jako warstwa</span></h3>\n<p dir=\"ltr\"><span style=\"color: #301C18;\">Prześwitujące topy noszone pod swetrami i marynarkami to jeden z najbardziej rozpoznawalnych motywów tamtej dekady. W nowej kolekcji wraca w postaci czarnych body z siateczki, takich jak <a href=\"https://nudyess.com/products/mishti-czarne-body-z-siateczki\">Mishti</a>, które można nosić solo wieczorem albo jako delikatną warstwę pod swetrem na co dzień. Jak nosić transparentność, żeby wyglądała świadomie, opisujemy w osobnym <a href=\"https://nudyess.com/blogs/aktualnosci/body-z-siateczki-jak-nosic\">przewodniku po body z siateczki</a>.</span></p>\n<h3 dir=\"ltr\"><span style=\"color: #301C18;\">4. Paleta: czerń, złamana biel i jeden nasycony kolor</span></h3>\n<p dir=\"ltr\"><span style=\"color: #301C18;\">Kolory lat 90. były powściągliwe. Czerń, krem, szarości i beże stanowiły podstawę, a na ich tle pojawiał się jeden mocniejszy akcent: wino, śliwka, głęboka czerwień. Tak samo zbudowałyśmy paletę NINETIES MUSE. Czerń i złamana biel tworzą jej fundament, a burgund, bordo, śliwka i czerwień wchodzą do niej jak pomadka do minimalistycznego makijażu. Przykładem jest <a href=\"https://nudyess.com/products/plum-sweter-z-welny-alpaki-sliwkowy\">śliwkowy sweter Plum</a> z wełny alpaki, który z czarnymi spodniami wygląda jak kadr z tamtych sesji.</span></p>\n<h3 dir=\"ltr\"><span style=\"color: #301C18;\">5. Zestaw zamiast przebrania</span></h3>\n<p dir=\"ltr\"><span style=\"color: #301C18;\">Kobiety lat 90. ubierały się w kilka dobrych rzeczy, które dawały się łączyć bez końca. Ta sama sukienka rano z płaskimi butami, wieczorem ze szpilkami. Ten sam sweter do dżinsów i do jedwabnej spódnicy. To podejście bliskie idei <a href=\"https://nudyess.com/blogs/aktualnosci/minimalistyczna-garderoba-jak-zbudowac-bazowa-szafe\">minimalistycznej garderoby</a>, o której pisałyśmy wcześniej, i jedno z założeń nowej kolekcji: każdy projekt ma pasować do kilku innych, a nie tylko do jednej okazji.</span></p>",
-        "narrow_width": true,
-        "disable_top_spacing": true,
-        "disable_bottom_spacing": true
-      }
-    },
-    "shop_the_look_HkLNL4": {
-      "type": "shop-the-look",
-      "blocks": {
-        "product_DEkkhC": {
-          "type": "product",
-          "settings": {
-            "product_handle": "odette-czarna-sukienka-mini-tunika-z-wiskozy",
-            "x_position": 77,
-            "y_position": 89,
-            "x_position_mobile": 34,
-            "y_position_mobile": 60
-          }
-        }
-      },
-      "block_order": [
-        "product_DEkkhC"
-      ],
-      "name": "Shop the look",
-      "settings": {
-        "image": "shopify://shop_images/desktop-banner-hero-modelka-w-sukience-odkryte-plecy.jpg",
-        "image_mobile": "shopify://shop_images/mobile-banner-hero-modelka-w-sukience-odkryte-plecy.jpg",
         "full_width": true,
         "disable_top_spacing": false,
         "disable_bottom_spacing": false
@@ -151,6 +199,42 @@
         "show_progress_bar": false,
         "disable_top_spacing": false,
         "disable_bottom_spacing": true
+      }
+    },
+    "blog_content_tLm4r3": {
+      "type": "blog-content",
+      "name": "Blog content",
+      "settings": {
+        "html": "<h2 dir=\"ltr\"><span style=\"color: #301C18;\">Jak nosić NINETIES MUSE dziś: trzy stylizacje</span></h2>\n<h3 dir=\"ltr\"><span style=\"color: #301C18;\">Dzień: sweter i sukienka maxi</span></h3>\n<p dir=\"ltr\"><span style=\"color: #301C18;\">Burgundowa sukienka maxi z wiskozy, na nią kremowy sweter z odkrytymi ramionami, płaskie skórzane buty i prosta torba na ramię. To połączenie miękkości i płynności, w którym widać wszystkie kody dekady naraz: minimalny krój, kontrast faktur, jeden głęboki kolor.</span></p>\n<h3 dir=\"ltr\"><span style=\"color: #301C18;\">Wieczór: mała czarna, ale inaczej</span></h3>\n<p dir=\"ltr\"><span style=\"color: #301C18;\">Czarna sukienka z asymetrycznym dekoltem, cienkie rajstopy, czółenka i jeden mocny dodatek, na przykład srebrne kolczyki. Bez naszyjnika, bez dużej torebki. Lata 90. nauczyły nas, że wieczorowy strój nie potrzebuje więcej niż jednego akcentu.</span></p>\n<h3 dir=\"ltr\"><span style=\"color: #301C18;\">Warstwy: siateczka pod swetrem</span></h3>\n<p dir=\"ltr\"><span style=\"color: #301C18;\">Czarne body z siateczki, na nie śliwkowy sweter z alpaki, czarne spodnie o prostym kroju i botki. Transparentny rękaw wystaje spod swetra na nadgarstkach, a całość jest ciepła, elegancka i ma w sobie odrobinę przekory.</span></p>\n<h2 dir=\"ltr\"><span style=\"color: #301C18;\">Sesja, która wygląda jak wspomnienie</span></h2>\n<p dir=\"ltr\"><span style=\"color: #301C18;\">Kampanię NINETIES MUSE fotografowałyśmy tak, jak fotografowano modę w latach 90. Bez rozbudowanej scenografii, z minimalistycznym tłem, grą światła i cienia i kadrami, które pozwalają zobaczyć nie tylko ubranie, ale też kobietę, która je nosi. Chciałyśmy, żeby te zdjęcia były bliskie i trochę intymne, jakby ktoś przypadkiem zajrzał za kulisy. Jednocześnie delikatne i silne. Dokładnie takie jak kolekcja.</span></p>\n<h2 dir=\"ltr\"><span style=\"color: #301C18;\">Bez sezonu, bez sztywnych reguł</span></h2>\n<p dir=\"ltr\"><span style=\"color: #301C18;\">Choć kolekcja ma swoją inspirację w konkretnej dekadzie, nie projektowałyśmy jej na jeden sezon. Każda rzecz ma pasować do tego, co już masz w szafie, i zostać w niej na długo. To zgodne z tym, jak myślimy o modzie od początku: mniej, ale lepiej. Rzeczy, które się nosi, a nie kolekcjonuje.</span></p>\n<p dir=\"ltr\"><span style=\"color: #301C18;\">Kolekcja powstała w Polsce. To dla nas ważne, bo pozwala pracować blisko szwalni, mieć kontrolę nad jakością i odpowiadać za każdy etap powstawania ubrania. Hasło, które towarzyszy kampanii, mówi to najkrócej: <strong>Inspired by the past. Made for now. Made in Poland.</strong></span></p>\n<h2 dir=\"ltr\"><span style=\"color: #301C18;\">Ty jesteś swoją muzą</span></h2>\n<p dir=\"ltr\"><span style=\"color: #301C18;\">Słowo „muza” przez długi czas oznaczało kobietę, która inspiruje kogoś innego. Artystę, projektanta, fotografa. Była obiektem spojrzenia, a nie jego autorką. Dla nas NINETIES MUSE to odwrócenie tej historii. Muza nie czeka, aż ktoś ją zauważy. Sama decyduje, jak chce wyglądać, co pokazać, a co zostawić dla siebie.</span></p>\n<p dir=\"ltr\"><span style=\"color: #301C18;\">Kobiety, które inspirowały nas przy tej kolekcji, nie potrzebowały potwierdzenia, żeby być zauważone. Ich styl był wynikiem charakteru, a nie odwrotnie. Właśnie tego życzymy każdej, która sięgnie po te projekty: żeby ubranie było tłem dla Ciebie, a nie Ty dla ubrania.</span></p>\n<p dir=\"ltr\"><span style=\"color: #301C18;\"><strong>Bo największą inspiracją jesteś Ty sama.</strong></span></p>",
+        "narrow_width": true,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "shop_the_look_HkLNL4": {
+      "type": "shop-the-look",
+      "blocks": {
+        "product_DEkkhC": {
+          "type": "product",
+          "settings": {
+            "product_handle": "odette-czarna-sukienka-mini-tunika-z-wiskozy",
+            "x_position": 77,
+            "y_position": 89,
+            "x_position_mobile": 34,
+            "y_position_mobile": 60
+          }
+        }
+      },
+      "block_order": [
+        "product_DEkkhC"
+      ],
+      "name": "Shop the look",
+      "settings": {
+        "image": "shopify://shop_images/desktop-banner-hero-modelka-w-sukience-odkryte-plecy.jpg",
+        "image_mobile": "shopify://shop_images/mobile-banner-hero-modelka-w-sukience-odkryte-plecy.jpg",
+        "full_width": true,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
       }
     },
     "collapsible_content_fG9Htt": {
@@ -238,7 +322,7 @@
       ],
       "name": "Collapsible content",
       "settings": {
-        "heading": "|Najczęściej zadawane pytania o balaclavę i jej nazwę:|",
+        "heading": "|FAQ: kolekcja NINETIES MUSE:|",
         "description": "",
         "uppercase_heading": true,
         "disable_top_spacing": false,
@@ -289,11 +373,13 @@
     "blog_post_header_X4WwjH",
     "main-article",
     "blog_content_7MMNfX",
-    "shop_the_look_YKGKk4",
+    "gallery_d94RYK",
     "blog_content_QEVyx3",
-    "shop_the_look_HkLNL4",
+    "shop_the_look_YKGKk4",
     "blog_content_jgXw8m",
     "featured_collection_jT7hqK",
+    "blog_content_tLm4r3",
+    "shop_the_look_HkLNL4",
     "collapsible_content_fG9Htt",
     "blog_footer_dm3wTw",
     "breadcrumbs_Tj7iPe",
