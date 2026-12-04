@@ -13,6 +13,7 @@
       "type": "blog-post-header",
       "name": "Blog Post Header",
       "settings": {
+        "image": "shopify://shop_images/nowa-kolekcja-koronka-desktop_c31cd56f-ab8c-446c-9e11-72ca214fb583.jpg",
         "title": "",
         "article_show_date": true,
         "article_show_author": true
