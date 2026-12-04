@@ -1334,6 +1334,10 @@
           "heading": {
             "few": "Unavailable products",
             "many": "Unavailable products"
+          },
+          "heading_no_cart": {
+            "few": "Items not available",
+            "many": "Items not available"
           }
         },
         "quantity_added": {
