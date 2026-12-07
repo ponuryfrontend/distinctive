@@ -80,6 +80,23 @@
         "disable_bottom_spacing": false
       }
     },
+    "featured_collection_c33q39": {
+      "type": "featured-collection",
+      "name": "Featured collection",
+      "settings": {
+        "heading": "Odkryj nasze topy",
+        "description": "<p>Znajdź swoje idealne sylwestrowe body, które można również wybrać na inne wieczorowe wydarzenia.</p>",
+        "collection": "topy",
+        "display_type": "grid",
+        "product_limit": 4,
+        "columns_desktop": 4,
+        "show_view_all": true,
+        "mobile_swipe": false,
+        "show_progress_bar": false,
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": false
+      }
+    },
     "gallery_d94RYK": {
       "type": "gallery",
       "blocks": {
@@ -385,6 +402,7 @@
     "main-article",
     "blog_content_7MMNfX",
     "featured_collection_GkcmU4",
+    "featured_collection_c33q39",
     "gallery_d94RYK",
     "blog_content_QEVyx3",
     "shop_the_look_YKGKk4",
