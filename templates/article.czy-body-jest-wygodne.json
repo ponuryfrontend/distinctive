@@ -196,9 +196,9 @@
         "collapsible_tab_UdgPpM": {
           "type": "collapsible_tab",
           "settings": {
-            "heading": "Jaka spódnica na sylwestra?",
+            "heading": "Jak zmierzyć długość tułowia do body?",
             "open": true,
-            "content": "<p>Ołówkowa midi za kolano z rozcięciem na kolację, drapowana mini na imprezę, a koronkowa midi w komplecie z bluzką na bal. Do mini wybierz kryjące rajstopy i kozaki.</p>",
+            "content": "<p>Przyłóż miarkę w najwyższym punkcie ramienia przy szyi i poprowadź ją pionowo w dół przez biust i brzuch do kroku. Porównaj wynik z długością body podaną w tabeli rozmiarów. Jeśli Twój wymiar jest wyraźnie większy, wybierz rozmiar wyżej.</p>",
             "page": "",
             "custom_liquid": ""
           }
