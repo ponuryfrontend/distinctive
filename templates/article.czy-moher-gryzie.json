@@ -1,0 +1,305 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "blog_post_header_X4WwjH": {
+      "type": "blog-post-header",
+      "name": "Blog Post Header",
+      "settings": {
+        "title": "",
+        "article_show_date": true,
+        "article_show_author": true
+      }
+    },
+    "main-article": {
+      "type": "main-article",
+      "blocks": {
+        "share_iEFp4q": {
+          "type": "share",
+          "disabled": true,
+          "settings": {}
+        },
+        "content": {
+          "type": "content",
+          "settings": {}
+        },
+        "tags": {
+          "type": "tags",
+          "settings": {}
+        },
+        "post_navigation": {
+          "type": "post_navigation",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "share_iEFp4q",
+        "content",
+        "tags",
+        "post_navigation"
+      ],
+      "disabled": true,
+      "settings": {
+        "article_show_header": true,
+        "article_show_date": true,
+        "article_show_author": true,
+        "article_show_comments": true
+      }
+    },
+    "blog_content_7MMNfX": {
+      "type": "blog-content",
+      "name": "Blog content",
+      "settings": {
+        "html": "<p><meta charset=\"utf-8\"><meta charset=\"utf-8\"></p>\n<p dir=\"ltr\"><span>Body z siateczki ma w sobie coś przekornego. Zakrywa całe ramiona, ręce i tułów, a jednocześnie pokazuje więcej niż niejeden top na ramiączkach. To właśnie ta gra między zakryciem a odsłonięciem sprawia, że dobrze noszona transparentność wygląda subtelnie i dojrzale, a źle noszona po prostu przypadkowo.</span></p>\n<p dir=\"ltr\"><span>Różnica między jednym a drugim rzadko tkwi w samym ubraniu. Tkwi w kilku decyzjach: ile transparentności pokazujesz naraz, co jest pod spodem, z czym zestawiasz siateczkę i gdzie w niej idziesz. W tym przewodniku przechodzimy przez wszystkie te decyzje. Przygotowujemy też grunt pod nowe modele, które wkrótce pojawią się w naszej kolekcji body, bo chcemy, żeby trafiły do osób, które wiedzą, jak je nosić.</span></p>\n<h2 dir=\"ltr\"><span>Siateczka, tiul, koronka, cienka dzianina: co właściwie jest prześwitujące</span></h2>\n<p dir=\"ltr\"><span>Słowo „prześwitujące” obejmuje kilka zupełnie różnych materiałów, a każdy z nich nosi się trochę inaczej.</span></p>\n<ul>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Siateczka (mesh):</span><span> dzianina z drobnymi, regularnymi oczkami, zwykle z poliamidu z dużą domieszką elastanu. Elastyczna, przylegająca, równomiernie transparentna. To z niej szyje się większość body prześwitujących.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Tiul:</span><span> sztywniejsza, często tkana siatka. Mniej elastyczna, lepiej trzyma objętość, dlatego częściej spotkasz ją w spódnicach i rękawach niż w dopasowanych body.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Koronka:</span><span> prześwituje nierówno, bo wzór ma gęstsze i rzadsze miejsca. Wygląda bardziej bieliźnianie i romantycznie.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Cienka dzianina (sheer jersey):</span><span> gładki materiał, który prześwituje przez swoją cienkość, a nie przez oczka. Efekt jest bardziej rozmyty, jak mgiełka.</span></p>\n</li>\n</ul>\n<p dir=\"ltr\"><span>Ten tekst skupia się na siateczce, bo to ona daje najbardziej nowoczesny, minimalistyczny efekt i najlepiej łączy się z codzienną garderobą. Jeśli chcesz porównać siateczkę z bawełną, prążkiem i modalem pod kątem składu i noszenia, zajrzyj do przewodnika </span><a href=\"https://nudyess.com/blogs/aktualnosci/z-jakiego-materialu-body\"><span>z jakiego materiału wybrać body</span></a><span>.</span></p>\n<h3 dir=\"ltr\"><span>Trzy stopnie transparentności</span></h3>\n<p dir=\"ltr\"><span>Zanim zaczniesz stylizować, oceń, jak bardzo prześwituje Twoje body. To ustawia wszystkie dalsze decyzje.</span></p>\n<ul>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Subtelna:</span><span> gęsta siateczka, przez którą skóra widoczna jest jak przez mgłę. Kształty są czytelne, szczegóły nie.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Średnia:</span><span> wyraźnie widać skórę i to, co masz pod spodem. Bielizna staje się częścią stylizacji, czy tego chcesz, czy nie.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Pełna:</span><span> materiał prawie znika na ciele. To body, które praktycznie zawsze nosi się jako warstwę, pod czymś albo na czymś.</span></p>\n</li>\n</ul>",
+        "narrow_width": true,
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": false
+      }
+    },
+    "featured_collection_GkcmU4": {
+      "type": "featured-collection",
+      "name": "Featured collection",
+      "settings": {
+        "heading": "Odkryj nasze body",
+        "description": "<p>Znajdź swoje idealne sylwestrowe body, które można również wybrać na inne wieczorowe wydarzenia.</p>",
+        "collection": "body",
+        "display_type": "grid",
+        "product_limit": 4,
+        "columns_desktop": 4,
+        "show_view_all": true,
+        "mobile_swipe": false,
+        "show_progress_bar": false,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "blog_content_QEVyx3": {
+      "type": "blog-content",
+      "name": "Blog content",
+      "settings": {
+        "html": "<h2 dir=\"ltr\"><span>Zasada jednego prześwitującego elementu</span></h2>\n<p dir=\"ltr\"><span>Jeśli zapamiętasz z tego tekstu tylko jedną rzecz, niech to będzie ta: </span><span>w jednej stylizacji tylko jeden element jest transparentny</span><span>. Body z siateczki to wystarczająco mocny akcent. Prześwitująca spódnica, koronkowe rajstopy z wzorem czy tiulowa narzutka do kompletu sprawiają, że oko nie wie, gdzie patrzeć, a całość zaczyna wyglądać jak kostium, a nie jak świadomy wybór.</span></p>\n<p dir=\"ltr\"><span>Zasada ma dwa uzupełnienia, które robią ogromną różnicę:</span></p>\n<ol>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Reszta stylizacji ma być kryjąca i spokojna.</span><span> Do body z siateczki wybieraj spodnie, spódnice i marynarki z gęstych, matowych materiałów: wełny, gabardyny, grubego denimu, skóry. Im prostszy dół, tym bardziej elegancka góra.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Postaw na kontrast faktur.</span><span> Siateczka jest lekka, gładka i chłodna. Najlepiej wygląda obok czegoś, co jest jej przeciwieństwem: puszystego moheru, grubej dzianiny, surowego denimu czy matowej wełny. Ten sam mechanizm opisujemy w tekście o łączeniu </span><a href=\"https://nudyess.com/blogs/aktualnosci/prazek-i-moher-jak-laczyc-dwie-tekstury\"><span>prążka i moheru w jednej stylizacji</span></a><span>.</span></p>\n</li>\n</ol>\n<p dir=\"ltr\"><span>Rajstopy też się liczą. Do body z siateczki najlepiej sprawdzą się kryjące, matowe rajstopy, na przykład 60 lub 80 den, albo gładkie cieliste, a nie kolejna siateczka. Kabaretki do siateczkowego body to już dwa transparentne elementy.</span></p>\n<h2 dir=\"ltr\"><span>Co założyć pod body z siateczki</span></h2>\n<p dir=\"ltr\"><span>To pytanie, od którego zależy cały charakter stylizacji. Nie ma jednej dobrej odpowiedzi, są różne efekty. Ważne, żeby był to Twój wybór, a nie przypadek.</span></p>\n<h3 dir=\"ltr\"><span>Widoczny biustonosz jako część stylizacji</span></h3>\n<p dir=\"ltr\"><span>Najbardziej klasyczna opcja. Bielizna jest widoczna i to jest zamierzone. Żeby wyglądało to elegancko, trzymaj się dwóch zasad: </span><span>kolor bielizny taki sam jak kolor body</span><span> (czarna pod czarną siateczkę) i </span><span>prosty, gładki krój</span><span>. Minimalistyczny biustonosz z miękką miseczką albo bralette bez koronki i ozdób wyglądają pod siateczką jak przemyślana warstwa. Jaskrawy kolor, cielisty biustonosz pod czarną siateczką albo widoczne fiszbiny i zapięcia od razu psują efekt.</span></p>\n<h3 dir=\"ltr\"><span>Top bandeau albo krótki top pod spodem</span></h3>\n<p dir=\"ltr\"><span>Gładki, kryjący top bez ramiączek lub krótki top na cienkich ramiączkach w kolorze body. Daje efekt warstwy, a nie bielizny. To dobra opcja, jeśli chcesz transparentności na rękawach i ramionach, ale nie na biuście.</span></p>\n<h3 dir=\"ltr\"><span>Bez niczego, z nakładkami</span></h3>\n<p dir=\"ltr\"><span>Przy subtelnej transparentności i małym biuście body z siateczki można nosić bez biustonosza, z nakładkami na sutki. Efekt jest najbardziej odważny, ale przy gęstej, czarnej siateczce zaskakująco dyskretny. Ta opcja szczególnie wymaga testu z fleszem opisanego niżej.</span></p>\n<h3 dir=\"ltr\"><span>Body z dodatkową warstwą na biuście</span></h3>\n<p dir=\"ltr\"><span>Najprostsze rozwiązanie to body, które ma już wbudowane osłonięcie w newralgicznym miejscu. Nasze body </span><a href=\"https://nudyess.com/products/body-z-siateczki\"><span>Amour z siateczki</span></a><span> ma marszczenie na biuście z dodatkową warstwą materiału, dzięki czemu rękawy i plecy są transparentne, a biust pozostaje dyskretniej zakryty. To dobry wybór na pierwsze body z siateczki.</span></p>\n<h3 dir=\"ltr\"><span>A plecy?</span></h3>\n<p dir=\"ltr\"><span>Jeśli body z siateczki ma odkryte plecy, tak jak Amour, pasek zwykłego biustonosza będzie widoczny dwa razy: przez siateczkę z przodu i w wycięciu z tyłu. Wtedy sprawdzi się biustonosz klejący, nakładki albo biustonosz z niskim tyłem. Wszystkie te opcje omawiamy szczegółowo w tekście </span><a href=\"https://nudyess.com/blogs/aktualnosci/jaki-biustonosz-pod-odkryte-plecy\"><span>jaki biustonosz pod body z odkrytymi plecami</span></a><span>.</span></p>",
+        "narrow_width": true,
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true
+      }
+    },
+    "featured_collection_jT7hqK": {
+      "type": "featured-collection",
+      "name": "Featured collection",
+      "settings": {
+        "heading": "ODKRYJ NOWĄ KOLEKCĘ",
+        "description": "<p>INSPIRED BY THE PAST. MADE FOR NOW. MADE IN POLAND.</p>",
+        "collection": "new-now",
+        "display_type": "grid",
+        "product_limit": 8,
+        "columns_desktop": 4,
+        "show_view_all": true,
+        "mobile_swipe": false,
+        "show_progress_bar": false,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": true
+      }
+    },
+    "blog_content_jgXw8m": {
+      "type": "blog-content",
+      "name": "Blog content",
+      "settings": {
+        "html": "<h2 dir=\"ltr\"><span>Test z lampą błyskową: zrób go, zanim wyjdziesz z domu</span></h2>\n<p dir=\"ltr\"><span>Lustro kłamie w sprawie transparentności. Nie celowo, po prostu pokazuje Ci siateczkę w świetle, które jest najbardziej łaskawe: rozproszonym, padającym z różnych stron, zwykle przyciemnionym. Tymczasem prawdziwe życie, a zwłaszcza zdjęcia, wyglądają inaczej.</span></p>\n<p dir=\"ltr\"><span>Lampa błyskowa telefonu działa jak punktowy reflektor ustawiony tuż przy obiektywie. Mocne światło pada prosto na materiał, przechodzi przez oczka siateczki, odbija się od skóry i wraca prosto do aparatu. Efekt: na zdjęciu z fleszem siateczka wydaje się znacznie bardziej przezroczysta niż w lustrze, a bielizna, sutki czy szwy, których w lustrze nie widać, nagle stają się bardzo wyraźne.</span></p>\n<p dir=\"ltr\"><span>To ma praktyczne znaczenie, bo z fleszem robi się większość zdjęć wieczornych: na weselach, w restauracjach, na imprezach, w klubach. To, co pokaże test z fleszem, zobaczą później wszyscy na zdjęciach ze wspólnego wieczoru.</span></p>\n<h3 dir=\"ltr\"><span>Jak zrobić test krok po kroku</span></h3>\n<ol>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Ubierz się w całą stylizację</span><span>, łącznie z bielizną, którą planujesz założyć.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Przygaś światło w pokoju.</span><span> Wieczorne wnętrze, w którym flesz się włączy, to dokładnie ta sytuacja, którą chcesz sprawdzić.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Ustaw lampę błyskową na „włączona”, a nie „automatyczna”</span><span>, żeby telefon nie zrezygnował z niej sam.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Poproś kogoś o zdjęcie z odległości 1–2 metrów</span><span> albo ustaw telefon na samowyzwalaczu. Zrób ujęcie z przodu, z boku i z tyłu.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Powiększ zdjęcie.</span><span> Sprawdź biust, okolicę bielizny i plecy. Jeśli coś widać wyraźniej, niż chcesz, zmień warstwę pod spodem, a nie samo body.</span></p>\n</li>\n</ol>\n<p dir=\"ltr\"><span>Przy okazji zrób jeszcze dwa szybkie sprawdziany. </span><span>Stań tyłem do okna w dzień</span><span>: światło zza pleców również prześwietla siateczkę, tylko w inny sposób, pokazując sylwetkę w kontrze. </span><span>Sprawdź też zdjęcie w ciepłym, żółtym świetle i w zimnym, białym</span><span>, bo w każdym z nich cielista bielizna pod czarną siateczką wygląda inaczej.</span></p>\n<p dir=\"ltr\"><span>Test z fleszem zajmuje dwie minuty, a mówi więcej niż godzina przed lustrem. Polecamy go przy każdym prześwitującym ubraniu, nie tylko przy body.</span></p>\n<h2 dir=\"ltr\"><span>Gdzie body z siateczki pasuje, a gdzie nie</span></h2>\n<p dir=\"ltr\"><span>Transparentność nie jest ani zawsze na miejscu, ani nigdy. Wszystko zależy od okazji, pory dnia i tego, co założysz na wierzch.</span></p>\n<div dir=\"ltr\" align=\"left\">\n<table>\n<colgroup>\n<col width=\"120\">\n<col width=\"113\">\n<col width=\"193\">\n<col width=\"175\">\n</colgroup>\n<thead>\n<tr>\n<th scope=\"col\">\n<p dir=\"ltr\"><span>Okazja</span></p>\n</th>\n<th scope=\"col\">\n<p dir=\"ltr\"><span>Czy pasuje</span></p>\n</th>\n<th scope=\"col\">\n<p dir=\"ltr\"><span>Jak nosić</span></p>\n</th>\n<th scope=\"col\">\n<p dir=\"ltr\"><span>Czego unikać</span></p>\n</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>\n<p dir=\"ltr\"><span>Praca, biuro</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Tylko w swobodnym dress codzie</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Pod marynarką lub kardiganem, bielizna lub top w kolorze body</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Zdejmowania marynarki na spotkaniach z klientami; widocznej bielizny</span></p>\n</td>\n</tr>\n<tr>\n<td>\n<p dir=\"ltr\"><span>Wesele (gość)</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Tak, z umiarem</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Pod żakietem lub z gęstą spódnicą, subtelna transparentność</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Odważnej siateczki w kościele; przesady, która konkuruje z Panną Młodą</span></p>\n</td>\n</tr>\n<tr>\n<td>\n<p dir=\"ltr\"><span>Kolacja, randka</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Tak</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Do spodni z wysokim stanem lub spódnicy midi, z jednym mocnym dodatkiem</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Dwóch transparentnych elementów naraz</span></p>\n</td>\n</tr>\n<tr>\n<td>\n<p dir=\"ltr\"><span>Koncert, klub, impreza</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Tak, najwięcej swobody</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Z widocznym biustonoszem, skórą, denimem</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Pominięcia testu z fleszem</span></p>\n</td>\n</tr>\n<tr>\n<td>\n<p dir=\"ltr\"><span>Teatr, opera, gala</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Tak, w wersji wieczorowej</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Pod marynarką lub z długą spódnicą, czarna gęsta siateczka</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Zbyt swobodnych dodatków</span></p>\n</td>\n</tr>\n<tr>\n<td>\n<p dir=\"ltr\"><span>Dzień, miasto</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Tak, jako warstwa</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Pod oversizowym swetrem, koszulą lub marynarką, z dżinsami</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Siateczki jako jedynej warstwy w ostrym słońcu</span></p>\n</td>\n</tr>\n</tbody>\n</table>\n</div>\n<h3 dir=\"ltr\"><span>Praca</span></h3>\n<p dir=\"ltr\"><span>Najbezpieczniejsza zasada: </span><span>w pracy siateczka jest akcentem, a nie tematem</span><span>. Body z siateczki z długim rękawem pod marynarką pokazuje transparentność tylko na nadgarstkach i przy dekolcie, a reszta jest zakryta. Pod spodem koniecznie gładki top albo bielizna w kolorze body. Jeśli Twoja praca wymaga kontaktu z klientami albo panuje w niej formalny dress code, zostaw siateczkę na wieczór.</span></p>\n<h3 dir=\"ltr\"><span>Wesele</span></h3>\n<p dir=\"ltr\"><span>Jako gość możesz nosić body z siateczki, ale z wyczuciem. Najlepiej sprawdzi się subtelna transparentność, gęsta czarna siateczka i stylizacja, w której body jest jedną z warstw, na przykład pod żakietem do eleganckiej spódnicy. Jeśli ślub jest w kościele, zadbaj o to, żeby na ceremonii ramiona i dekolt były zakryte kryjącą warstwą. Pamiętaj też, że wesele to wieczór pełen zdjęć z fleszem, więc test opisany wyżej jest tu obowiązkowy.</span></p>\n<h3 dir=\"ltr\"><span>Kolacja i randka</span></h3>\n<p dir=\"ltr\"><span>To naturalne środowisko dla body z siateczki. Spodnie z wysokim stanem albo spódnica midi z gęstego materiału, jedna mocna biżuteria i nic więcej. Body z długim rękawem wygląda tu bardziej elegancko niż sukienka na ramiączkach, bo zakrywa, a jednocześnie pokazuje.</span></p>\n<h2 dir=\"ltr\"><span>Kolor siateczki ma znaczenie</span></h2>\n<ul>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Czarna</span><span> jest najbardziej uniwersalna i najbardziej wybaczająca. Gęsta czarna siateczka optycznie przyciemnia skórę i maskuje szczegóły. To najlepszy wybór na pierwsze body z siateczki.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Cielista i beżowa</span><span> daje efekt „nagiej skóry” z daleka. Wygląda bardzo subtelnie z bliska, ale z kilku metrów i na zdjęciach może sprawiać wrażenie, że nie masz nic na sobie. To opcja dla osób, które dokładnie wiedzą, jaki efekt chcą uzyskać.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Biała i jasne kolory</span><span> prześwitują najbardziej i najwyraźniej pokazują bieliznę. Wymagają najstaranniej dobranej warstwy pod spodem.</span></p>\n</li>\n</ul>",
+        "narrow_width": true,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "featured_collection_zWcFeA": {
+      "type": "featured-collection",
+      "name": "Featured collection",
+      "settings": {
+        "heading": "Odkryj nasze spodnie",
+        "description": "<p>Spodnie to ważny element garderoby każdej kobiety. Sprawdź kolekcję naszych eleganckich spodni, a także tych bardziej po domu.</p>",
+        "collection": "legginsy-spodnie",
+        "display_type": "grid",
+        "product_limit": 8,
+        "columns_desktop": 4,
+        "show_view_all": true,
+        "mobile_swipe": false,
+        "show_progress_bar": false,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": true
+      }
+    },
+    "blog_content_DTTQ9V": {
+      "type": "blog-content",
+      "name": "Blog content",
+      "settings": {
+        "html": "<h2 dir=\"ltr\"><span>Siateczka zimą: jak nosić ją pod swetrem</span></h2>\n<p dir=\"ltr\"><span>Body z siateczki to nie tylko ubranie na letni wieczór. Zimą sprawdza się świetnie jako cienka warstwa pod swetrem z dużym dekoltem, pod sukienką na ramiączkach albo pod rozpiętą koszulą. Przez rękawy i dekolt widać lekką transparentność, a cała reszta pozostaje ciepła i zakryta. Siateczka praktycznie nie dodaje objętości, więc nie pogrubia sylwetki pod grubą dzianiną.</span></p>\n<p dir=\"ltr\"><span>To również najprostszy sposób, żeby oswoić się z transparentnością: zacząć od body z siateczki pod swetrem, a dopiero potem nosić je solo.</span></p>\n<h2 dir=\"ltr\"><span>Kilka szczegółów, które robią różnicę</span></h2>\n<ul>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Biżuteria zakładana po body.</span><span> Pierścionki i bransoletki z ostrymi krawędziami potrafią zaczepić o oczko siateczki. Zakładaj je na końcu i zdejmuj na początku.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Balsam z drobinkami pod siateczką.</span><span> Rozświetlający balsam wygląda pod siateczką bardzo intensywnie, a w świetle flesza jeszcze mocniej. Jeśli lubisz ten efekt, świetnie. Jeśli nie, użyj balsamu matowego.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Metki i szwy.</span><span> Przez siateczkę widać wszystko, co jest pod spodem, także metki bielizny i grube szwy. Wybieraj bieliznę bezszwową albo z płaskimi wykończeniami.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Torebka z rzepem lub łańcuszkiem.</span><span> Rzep i ostre ogniwa ocierające się o bok body mogą zaciągnąć siateczkę.</span></p>\n</li>\n</ul>\n<h2 dir=\"ltr\"><span>Pielęgnacja body z siateczki</span></h2>\n<p dir=\"ltr\"><span>Siateczka jest wytrzymała, ale delikatna na powierzchni. Pierz ją ręcznie w maksymalnie 30 stopniach, najdelikatniejszym środkiem, bez wykręcania. Nie wrzucaj jej do pralki razem z rzeczami z zamkami i rzepami. Susz na płasko, z dala od kaloryfera, bo wysoka temperatura osłabia elastan, który odpowiada za efekt drugiej skóry. Więcej o pielęgnacji różnych materiałów body piszemy w przewodniku </span><a href=\"https://nudyess.com/blogs/aktualnosci/z-jakiego-materialu-body\"><span>z jakiego materiału wybrać body</span></a><span>.</span></p>\n<h2 dir=\"ltr\"><span>Body z siateczki w Nudyess</span></h2>\n<p dir=\"ltr\"><span>Nasze pierwsze body z siateczki, </span><a href=\"https://nudyess.com/products/body-z-siateczki\"><span>Amour</span></a><span>, powstało z myślą o osobach, które chcą spróbować transparentności bez ryzyka. Ma długie rękawy, odkryte plecy z okrągłym wycięciem i marszczenie na biuście z dodatkową warstwą materiału. Jest uszyte z siateczki o składzie 81% poliamidu i 19% elastanu, która przylega jak druga skóra i pozostaje lekka.</span></p>\n<p dir=\"ltr\"><span>Wkrótce w kolekcji pojawią się kolejne modele transparentne i z siateczki. Wszystkie nasze body, zarówno prążkowane, takie jak </span><a href=\"https://nudyess.com/products/encore-czarne-body-z-odkrytymi-plecami-damskie\"><span>Encore</span></a><span>, jak i transparentne, znajdziesz w kolekcji </span><a href=\"https://nudyess.com/collections/body\"><span>body damskie</span></a><span>.</span></p>\n<h2 dir=\"ltr\"><span>Podsumowanie</span></h2>\n<p dir=\"ltr\"><span>Transparentność z klasą to kwestia kilku świadomych decyzji. </span><span>Jeden prześwitujący element w stylizacji. Reszta kryjąca, matowa i spokojna. Pod spodem bielizna w kolorze body albo body z wbudowaną warstwą. Test z fleszem, zanim wyjdziesz z domu. I okazja dobrana do stopnia transparentności.</span></p>\n<p dir=\"ltr\"><span>Kiedy te elementy są na miejscu, body z siateczki przestaje być ryzykowne. Staje się po prostu jedną z najbardziej eleganckich rzeczy w szafie.</span></p>",
+        "narrow_width": true,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "collapsible_content_fG9Htt": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_tab_9WhFgd": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Jak nosić body z siateczki, żeby wyglądało elegancko?",
+            "open": true,
+            "content": "<p>Trzymaj się zasady jednego prześwitującego elementu w stylizacji. Do body z siateczki dobierz kryjący, matowy dół, na przykład wełniane spodnie, spódnicę midi lub gruby denim, i bieliznę w kolorze body. Przed wyjściem zrób test zdjęcia z lampą błyskową.</p>",
+            "page": "",
+            "custom_liquid": ""
+          }
+        },
+        "collapsible_tab_PWfVLw": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Co założyć pod body z siateczki?",
+            "open": true,
+            "content": "<p>Możesz założyć gładki biustonosz lub bralette w kolorze body, top bandeau, nakładki na sutki albo wybrać body z dodatkową warstwą na biuście. Przy odkrytych plecach sprawdzą się biustonosze klejące lub z niskim tyłem.</p>",
+            "page": "",
+            "custom_liquid": ""
+          }
+        },
+        "collapsible_tab_FFtUx6": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Dlaczego na zdjęciach siateczka prześwituje bardziej niż w lustrze?",
+            "open": true,
+            "content": "<p>Lampa błyskowa to mocne, punktowe światło skierowane prosto na materiał. Przechodzi przez oczka siateczki, odbija się od skóry i wraca do aparatu. Dlatego na zdjęciach z fleszem widać znacznie więcej niż w rozproszonym świetle przed lustrem.</p>",
+            "page": "",
+            "custom_liquid": ""
+          }
+        },
+        "collapsible_tab_Ub9nER": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Czy body z siateczki nadaje się do pracy?",
+            "open": true,
+            "content": "<p>Tak, w swobodnym dress codzie i jako warstwa, na przykład pod marynarką, z gładkim topem lub bielizną w kolorze body pod spodem. W formalnym środowisku i na spotkaniach z klientami lepiej zostawić je na wieczór.</p>",
+            "page": "",
+            "custom_liquid": ""
+          }
+        },
+        "collapsible_tab_UdgPpM": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Czy można założyć body z siateczki na wesele?",
+            "open": true,
+            "content": "<p>Tak, jeśli transparentność jest subtelna, a body jest jedną z warstw, na przykład pod żakietem do eleganckiej spódnicy. Na ceremonię w kościele zakryj ramiona i dekolt kryjącą warstwą. Przed wyjściem koniecznie zrób test z fleszem.</p>",
+            "page": "",
+            "custom_liquid": ""
+          }
+        },
+        "collapsible_tab_iTfwE3": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Jaki kolor body z siateczki wybrać na początek?",
+            "open": true,
+            "content": "<p>Czarny. Gęsta czarna siateczka jest najbardziej uniwersalna, optycznie przyciemnia skórę i najlepiej maskuje szczegóły. Cielista daje efekt nagiej skóry, a biała prześwituje najbardziej.</p>",
+            "page": "",
+            "custom_liquid": ""
+          }
+        },
+        "collapsible_tab_nYxxcf": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Jakie rajstopy do body z siateczki?",
+            "open": true,
+            "content": "<p>Najlepiej kryjące, matowe rajstopy, na przykład 60–80 den, albo gładkie cieliste. Kabaretki i rajstopy z siateczki tworzą drugi transparentny element i łamią zasadę jednego prześwitującego akcentu.</p>",
+            "page": "",
+            "custom_liquid": ""
+          }
+        },
+        "collapsible_tab_UzHA6k": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Jak nosić body z siateczki zimą?",
+            "open": true,
+            "content": "<p>Jako cienką warstwę pod swetrem z dużym dekoltem, sukienką na ramiączkach lub rozpiętą koszulą. Siateczka prawie nie dodaje objętości, a lekka transparentność na rękawach i przy dekolcie ożywia zimowe stylizacje.</p>",
+            "page": "",
+            "custom_liquid": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_tab_9WhFgd",
+        "collapsible_tab_PWfVLw",
+        "collapsible_tab_FFtUx6",
+        "collapsible_tab_Ub9nER",
+        "collapsible_tab_UdgPpM",
+        "collapsible_tab_iTfwE3",
+        "collapsible_tab_nYxxcf",
+        "collapsible_tab_UzHA6k"
+      ],
+      "name": "Collapsible content",
+      "settings": {
+        "heading": "|FAQ: body prześwitujące i z siateczki:|",
+        "description": "",
+        "uppercase_heading": true,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "blog_footer_dm3wTw": {
+      "type": "blog-footer",
+      "blocks": {
+        "tags_aGczmy": {
+          "type": "tags",
+          "settings": {}
+        },
+        "post_navigation_iEkbij": {
+          "type": "post_navigation",
+          "settings": {}
+        },
+        "comments_tkQ3rN": {
+          "type": "comments",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "tags_aGczmy",
+        "post_navigation_iEkbij",
+        "comments_tkQ3rN"
+      ],
+      "name": "Blog Footer",
+      "settings": {}
+    },
+    "breadcrumbs_Tj7iPe": {
+      "type": "breadcrumbs",
+      "name": "Breadcrumbs",
+      "settings": {}
+    },
+    "spacer_gtBBpY": {
+      "type": "spacer",
+      "name": "Spacer",
+      "settings": {
+        "spacer_mobile": 20,
+        "spacer_desktop": 30,
+        "border_separator": false,
+        "border_separator_full": false
+      }
+    }
+  },
+  "order": [
+    "blog_post_header_X4WwjH",
+    "main-article",
+    "blog_content_7MMNfX",
+    "featured_collection_GkcmU4",
+    "blog_content_QEVyx3",
+    "featured_collection_jT7hqK",
+    "blog_content_jgXw8m",
+    "featured_collection_zWcFeA",
+    "blog_content_DTTQ9V",
+    "collapsible_content_fG9Htt",
+    "blog_footer_dm3wTw",
+    "breadcrumbs_Tj7iPe",
+    "spacer_gtBBpY"
+  ]
+}
