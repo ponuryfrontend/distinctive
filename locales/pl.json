@@ -85,7 +85,7 @@
       "cancel": "Anuluj"
     },
     "featured_collection": {
-      "shop_collection": "Shop {{ collection }}"
+      "shop_collection": "Zobacz {{ collection }}"
     },
     "featured_blog": {
       "view_all": "Pokaż wszystkie posty",

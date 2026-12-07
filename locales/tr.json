@@ -292,7 +292,7 @@
       "cancel": "İptal"
     },
     "featured_collection": {
-      "shop_collection": "Shop {{ collection }}"
+      "shop_collection": "Görüntüle: {{ collection }}"
     },
     "featured_blog": {
       "view_all": "Tüm yazıları görüntüle",

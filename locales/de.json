@@ -299,7 +299,7 @@
       "cancel": "Absagen"
     },
     "featured_collection": {
-      "shop_collection": "Kaufen {{ collection }}"
+      "shop_collection": "{{ collection }} ansehen"
     },
     "featured_blog": {
       "view_all": "Alle anzeigen",

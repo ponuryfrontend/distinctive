@@ -288,7 +288,7 @@
       "cancel": "Annuleren"
     },
     "featured_collection": {
-      "shop_collection": "Winkel {{ collection }}"
+      "shop_collection": "Bekijk {{ collection }}"
     },
     "featured_blog": {
       "view_all": "Bekijk alle berichten",

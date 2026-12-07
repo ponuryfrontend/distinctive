@@ -289,7 +289,7 @@
       "cancel": "Cancel"
     },
     "featured_collection": {
-      "shop_collection": "Shop {{ collection }}"
+      "shop_collection": "View {{ collection }}"
     },
     "featured_blog": {
       "view_all": "View all posts",

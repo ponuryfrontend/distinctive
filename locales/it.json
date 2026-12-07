@@ -303,7 +303,7 @@
       "cancel": "Annulla"
     },
     "featured_collection": {
-      "shop_collection": "Shop {{ collection }}"
+      "shop_collection": "Vedi {{ collection }}"
     },
     "featured_blog": {
       "view_all": "Visualizza tutto",

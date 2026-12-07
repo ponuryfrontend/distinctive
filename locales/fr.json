@@ -304,7 +304,7 @@
       "cancel": "Annuler"
     },
     "featured_collection": {
-      "shop_collection": "Shop {{ collection }}"
+      "shop_collection": "Voir {{ collection }}"
     },
     "featured_blog": {
       "view_all": "Tout afficher",

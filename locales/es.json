@@ -302,7 +302,7 @@
       "cancel": "Cancelar"
     },
     "featured_collection": {
-      "shop_collection": "Tienda de {{ collection }}"
+      "shop_collection": "Ver {{ collection }}"
     },
     "featured_blog": {
       "view_all": "Ver todo",
