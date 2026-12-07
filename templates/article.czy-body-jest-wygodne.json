@@ -156,9 +156,9 @@
         "collapsible_tab_9WhFgd": {
           "type": "collapsible_tab",
           "settings": {
-            "heading": "Co założyć na sylwestra zamiast sukienki?",
+            "heading": "Czy body jest wygodne na cały dzień?",
             "open": true,
-            "content": "<p>Dopasowane body albo elegancki top z wieczorowym detalem, na przykład dekoltem w szpic, odkrytymi plecami lub transparentnymi rękawami, w zestawie z szerokimi spodniami albo spódnicą. Taki zestaw wygląda równie elegancko jak sukienka, a jest wygodniejszy w tańcu.</p>",
+            "content": "<p>Tak, pod warunkiem, że jest dobrze dopasowane długością do tułowia, ma płasko leżące zapięcie i jest uszyte z oddychającej, elastycznej dzianiny. Większość problemów z wygodą body wynika ze zbyt krótkiego modelu, a nie z samej konstrukcji.</p>",
             "page": "",
             "custom_liquid": ""
           }
@@ -166,9 +166,9 @@
         "collapsible_tab_PWfVLw": {
           "type": "collapsible_tab",
           "settings": {
-            "heading": "Body czy top na sylwestra?",
+            "heading": "Jak skorzystać z toalety w body?",
             "open": true,
-            "content": "<p>Body zostaje na miejscu przez całą noc i daje gładką linię w talii pod spodniami z wysokim stanem. Top jest wygodniejszy w toalecie i można go nosić na wierzch. Wybierz body, jeśli dużo tańczysz, a top, jeśli liczy się swoboda.</p>",
+            "content": "<p>W body z zapięciem w kroku wystarczy odpiąć napy albo haftki, odsunąć materiał i po wszystkim zapiąć z powrotem. Nie trzeba zdejmować body przez ramiona. Jeśli nosisz rajstopy, zakładaj je na body, wtedy najpierw zsuwasz rajstopy, a potem odpinasz body.</p>",
             "page": "",
             "custom_liquid": ""
           }
@@ -244,7 +244,6 @@
         "collapsible_tab_nYxxcf",
         "collapsible_tab_UzHA6k"
       ],
-      "disabled": true,
       "name": "Collapsible content",
       "settings": {
         "heading": "|FAQ: kolekcja NINETIES MUSE:|",
@@ -275,13 +274,11 @@
         "post_navigation_iEkbij",
         "comments_tkQ3rN"
       ],
-      "disabled": true,
       "name": "Blog Footer",
       "settings": {}
     },
     "breadcrumbs_Tj7iPe": {
       "type": "breadcrumbs",
-      "disabled": true,
       "name": "Breadcrumbs",
       "settings": {}
     },
