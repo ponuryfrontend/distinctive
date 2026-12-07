@@ -216,9 +216,9 @@
         "collapsible_tab_nYxxcf": {
           "type": "collapsible_tab",
           "settings": {
-            "heading": "Czy body z siateczki pasuje na sylwestra?",
+            "heading": "Czy body zakłada się pod rajstopy czy na rajstopy?",
             "open": true,
-            "content": "<p>Tak, to jedna z najlepszych okazji na transparentność. Połącz je z kryjącymi, matowymi spodniami lub spódnicą i przed wyjściem zrób zdjęcie z fleszem.</p>",
+            "content": "<p>Najwygodniej jest założyć najpierw body, a rajstopy na nie. Rajstopy dodatkowo stabilizują body, a w toalecie nie musisz odpinać body, żeby je zsunąć.</p>",
             "page": "",
             "custom_liquid": ""
           }
