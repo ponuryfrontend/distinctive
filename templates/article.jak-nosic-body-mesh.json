@@ -1,0 +1,276 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "blog_post_header_X4WwjH": {
+      "type": "blog-post-header",
+      "name": "Blog Post Header",
+      "settings": {
+        "title": "",
+        "article_show_date": true,
+        "article_show_author": true
+      }
+    },
+    "main-article": {
+      "type": "main-article",
+      "blocks": {
+        "share_iEFp4q": {
+          "type": "share",
+          "disabled": true,
+          "settings": {}
+        },
+        "content": {
+          "type": "content",
+          "settings": {}
+        },
+        "tags": {
+          "type": "tags",
+          "settings": {}
+        },
+        "post_navigation": {
+          "type": "post_navigation",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "share_iEFp4q",
+        "content",
+        "tags",
+        "post_navigation"
+      ],
+      "disabled": true,
+      "settings": {
+        "article_show_header": true,
+        "article_show_date": true,
+        "article_show_author": true,
+        "article_show_comments": true
+      }
+    },
+    "blog_content_7MMNfX": {
+      "type": "blog-content",
+      "name": "Blog content",
+      "settings": {
+        "html": "<p>Pytanie „czy body jest wygodne” pada u nas częściej niż pytanie o kolor. I trudno się dziwić. Body to jedyna górna część garderoby, która łączy ramiona z kroczem. Bluzka może być za długa albo za krótka i nic się nie stanie. Body, które nie pasuje długością, przypomni o sobie przy każdym schyleniu, każdym siadaniu i każdej wizycie w toalecie.</p>\n<p>Dobra wiadomość jest taka, że niewygoda body prawie zawsze ma jedną z trzech przyczyn: <strong>zła długość tułowia, źle dobrane zapięcie albo materiał, który nie pracuje razem z ciałem</strong>. Każdą z nich da się sprawdzić przed zakupem albo w pierwszych minutach przymiarki. W tym tekście przechodzimy przez wszystkie po kolei, bez upiększania, łącznie z tematem, o którym rzadko pisze się wprost, czyli toaletą.</p>\n<h2>Najpierw: za co body w ogóle się lubi</h2>\n<p>Zanim przejdziemy do problemów, warto nazwać powód, dla którego body w ogóle wraca do szaf. Body robi jedną rzecz, której nie zrobi żaden top: <strong>zostaje na miejscu</strong>. Nie wysuwa się ze spodni ani ze spódnicy, nie marszczy się na wysokości pasa, nie podjeżdża przy podnoszeniu rąk. Pod spodniami z wysokim stanem daje gładką, ciągłą linię bez zgrubienia od wpuszczonej bluzki.</p>\n<p>To właśnie ta stabilność sprawia, że dobrze dopasowane body bywa wygodniejsze niż zwykły top. Nie poprawiasz go co godzinę. Problem w tym, że ta sama cecha działa w drugą stronę: body, które jest choć trochę za krótkie, nie ma gdzie „uciec”. Top za krótki po prostu się podwinie. Body za krótkie zacznie ciągnąć w ramionach i wpijać się w krok. Dlatego cały komfort body zaczyna się od długości.</p>\n<h2>Długość tułowia: najważniejszy wymiar, o który nikt nie pyta</h2>\n<p>Przy sukienkach i bluzkach patrzymy na obwód biustu, talii i bioder. Przy body te trzy liczby są potrzebne, ale nie wystarczą. Body ma jeszcze jeden wymiar, pionowy, który mówi, czy materiał dosięgnie kroku bez napięcia. Dwie osoby o identycznych obwodach mogą potrzebować dwóch różnych rozmiarów body, bo jedna ma dłuższy tułów, a druga dłuższe nogi.</p>",
+        "narrow_width": true,
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": false
+      }
+    },
+    "featured_collection_GkcmU4": {
+      "type": "featured-collection",
+      "name": "Featured collection",
+      "settings": {
+        "heading": "Odkryj nasze body",
+        "description": "<p>Znajdź swoje idealne sylwestrowe body, które można również wybrać na inne wieczorowe wydarzenia.</p>",
+        "collection": "body",
+        "display_type": "grid",
+        "product_limit": 4,
+        "columns_desktop": 4,
+        "show_view_all": true,
+        "mobile_swipe": false,
+        "show_progress_bar": false,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "blog_content_QEVyx3": {
+      "type": "blog-content",
+      "name": "Blog content",
+      "settings": {
+        "html": "<h2>Długość tułowia: najważniejszy wymiar, o który nikt nie pyta</h2>\n\n<p>Przy sukienkach i bluzkach patrzymy na obwód biustu, talii i bioder. Przy body te trzy liczby są potrzebne, ale nie wystarczą. Body ma jeszcze jeden wymiar, pionowy, który mówi, czy materiał dosięgnie kroku bez napięcia. Dwie osoby o identycznych obwodach mogą potrzebować dwóch różnych rozmiarów body, bo jedna ma dłuższy tułów, a druga dłuższe nogi.</p>\n\n<h3>Po czym poznać, że body jest za krótkie</h3>\n\n<ul style=\"list-style-type: disc; list-style-position: outside; padding-left: 40px; margin-top: 1em; margin-bottom: 1em;\">\n  <li style=\"display: list-item;\">Ramiączka albo szwy na ramionach wrzynają się, mimo że w biuście jest luźno.</li>\n  <li style=\"display: list-item;\">Przy siadaniu czujesz wyraźne ciągnięcie w dół od ramion i ucisk w kroku.</li>\n  <li style=\"display: list-item;\">Wycięcie na nogach podjeżdża wyżej, niż było zaprojektowane, a dekolt opada.</li>\n  <li style=\"display: list-item;\">Po schyleniu się body nie wraca samo na miejsce i trzeba je poprawiać.</li>\n</ul>\n\n<h3>Po czym poznać, że body jest za długie</h3>\n\n<ul style=\"list-style-type: disc; list-style-position: outside; padding-left: 40px; margin-top: 1em; margin-bottom: 1em;\">\n  <li style=\"display: list-item;\">Na brzuchu albo w talii tworzą się poziome fałdy, widoczne pod spodniami.</li>\n  <li style=\"display: list-item;\">Krok opada i materiał „wisi” zamiast przylegać, co pod obcisłą spódnicą widać od razu.</li>\n  <li style=\"display: list-item;\">Zapięcie przesuwa się do przodu albo do tyłu i uwiera w nieoczekiwanym miejscu.</li>\n</ul>\n\n<p>Za długie body jest mniej bolesne niż za krótkie, ale też psuje to, po co się body zakłada, czyli gładką linię. Jeśli wahasz się między dwoma rozmiarami, a Twój tułów jest raczej długi, wybieraj większy. Dzianina z elastanem dopasuje się w obwodach, ale centymetrów w pionie nie dołoży.</p>\n\n<h3>Jak zmierzyć długość tułowia w domu</h3>\n\n<p>Wystarczy miękka miarka krawiecka i druga osoba, chociaż da się to zrobić samodzielnie przed lustrem.</p>\n\n<ol style=\"list-style-type: decimal; list-style-position: outside; padding-left: 40px; margin-top: 1em; margin-bottom: 1em;\">\n  <li style=\"display: list-item;\">Stań prosto, w samej bieliźnie albo w cienkiej koszulce.</li>\n  <li style=\"display: list-item;\">Przyłóż początek miarki w najwyższym punkcie ramienia, tuż przy szyi, tam gdzie leży ramiączko.</li>\n  <li style=\"display: list-item;\">Poprowadź miarkę pionowo w dół przez najwyższy punkt biustu, po brzuchu, aż do kroku.</li>\n  <li style=\"display: list-item;\">Przełóż miarkę pod kroczem i poprowadź ją z powrotem do góry po plecach, do punktu startowego. To tak zwany obwód pionowy, najdokładniejsza miara do body i kostiumów kąpielowych.</li>\n  <li style=\"display: list-item;\">Do porównania z długością body z tabeli wystarczy pierwsza część pomiaru: od ramienia do kroku z przodu.</li>\n</ol>\n\n<p>Długość body podawana w opisach produktów to zwykle długość mierzona na płasko, od najwyższego punktu ramienia do kroku. Twój pomiar z przodu ciała będzie zbliżony, ale nie identyczny, bo miarka idzie po krzywiznach. Jeśli Twój wynik jest wyraźnie większy niż długość body w danym rozmiarze, a materiał nie jest bardzo elastyczny, to sygnał, żeby sięgnąć po rozmiar wyżej. Wszystkie nasze wymiary znajdziesz w <a href=\"https://nudyess.com/pages/tabela-rozmiarow\">tabeli rozmiarów</a>.</p>\n\n<h3>Wysoka, niska, długi albo krótki tułów</h3>\n\n<p>Wzrost sam w sobie niewiele mówi. Kobieta mająca 178 cm wzrostu i długie nogi może mieć krótszy tułów niż kobieta, która ma 165 cm. Dlatego zamiast pytać „czy body będzie dobre dla wysokiej osoby”, lepiej sprawdzić proporcje. Prosty test: jeśli bluzki i swetry standardowej długości często są dla Ciebie za krótkie, a spodnie pasują długością, masz raczej długi tułów. Jeśli przeciwnie, swetry są za długie, a nogawki trzeba skracać, tułów jest raczej krótki.</p>\n\n<p>Dla porównania: nasze body Encore ma w rozmiarze XS/S około 69 cm długości, a w rozmiarze M/L około 71 cm. Modelka na zdjęciach ma 175 cm wzrostu i wymiary 86/62/88, nosi rozmiar XS/S. To dobry punkt odniesienia, jeśli masz podobny wzrost, ale pamiętaj, że Twoje proporcje mogą być inne.</p>\n\n<h2>Zapięcie w kroku: napy, haftki czy brak zapięcia</h2>\n\n<p>Zapięcie to drugi powód, dla którego body bywa niewygodne, i jednocześnie temat, w którym najwięcej jest mitów. Spotkasz trzy rozwiązania.</p>\n\n<h3>Napy</h3>\n\n<p>Najpopularniejsze. Dwa albo trzy zatrzaski wszyte w wzmocnioną listwę. Zapina się je szybko i da się to zrobić jedną ręką, kiedy już nabierzesz wprawy. Dobrze wszyte napy są płaskie i pod spodniami są niewyczuwalne. Słabiej wszyte potrafią odpiąć się przy gwałtownym ruchu albo wyraźnie odznaczać pod cienkim materiałem.</p>\n\n<h3>Haftki</h3>\n\n<p>Małe metalowe haczyki, takie jak w biustonoszu. Dają kilka poziomów zapięcia, co jest ich dużą zaletą, bo pozwalają minimalnie skrócić albo wydłużyć body. Wadą jest to, że zapinanie wymaga precyzji i zwykle obu rąk, a przy bardzo obcisłych spódnicach haftki bywają lekko wyczuwalne.</p>\n\n<h3>Body bez zapięcia</h3>\n\n<p>Spotykane głównie w modelach typu stringi albo w body z bardzo elastycznej dzianiny. Nie ma niczego, co mogłoby uwierać, ale każda wizyta w toalecie oznacza zdjęcie całości przez ramiona albo odsunięcie materiału w kroku. Na cały dzień w biurze to raczej opcja dla osób, które już wiedzą, że im to nie przeszkadza.</p>\n\n<h3>Dlaczego zapięcie uwiera</h3>\n\n<p>Najczęściej nie dlatego, że jest źle zrobione, ale dlatego, że body jest za krótkie. Gdy materiał jest napięty w pionie, cała siła skupia się w najwęższym miejscu, czyli dokładnie na listwie z zapięciem. W dobrze dopasowanym body zapięcie leży płasko i nie przenosi żadnego naciągu. Dlatego jeśli zapięcie Cię uwiera, zanim zaczniesz szukać innego modelu, sprawdź długość.</p>\n\n<p>Prosty test przy przymiarce: zapnij body, usiądź na krześle na pięć minut, a potem pochyl się do przodu, tak jakbyś sięgała po coś z podłogi. Jeśli w żadnej z tych pozycji nie czujesz ciągnięcia w ramionach ani ucisku w kroku, długość i zapięcie są w porządku. Pięć minut na krześle powie więcej niż godzina stania przed lustrem.</p>",
+        "narrow_width": true,
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true
+      }
+    },
+    "featured_collection_jT7hqK": {
+      "type": "featured-collection",
+      "name": "Featured collection",
+      "settings": {
+        "heading": "ODKRYJ NOWĄ KOLEKCĘ",
+        "description": "<p>INSPIRED BY THE PAST. MADE FOR NOW. MADE IN POLAND.</p>",
+        "collection": "new-now",
+        "display_type": "grid",
+        "product_limit": 6,
+        "columns_desktop": 3,
+        "show_view_all": true,
+        "mobile_swipe": false,
+        "show_progress_bar": false,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": true
+      }
+    },
+    "blog_content_jgXw8m": {
+      "type": "blog-content",
+      "name": "Blog content",
+      "settings": {
+        "html": "<h2>Toaleta w body: jak to wygląda w praktyce</h2>\n<p>O tym mówi się najrzadziej, a to właśnie pytanie decyduje, czy body zostanie w szafie na dłużej. W body z zapięciem w kroku wizyta w toalecie wygląda tak: odpinasz zapięcie, odsuwasz przednią i tylną część na boki albo w górę, a potem zapinasz z powrotem. Nie trzeba niczego zdejmować przez ramiona. Po kilku dniach robi się to odruchowo i zajmuje kilka sekund dłużej niż zwykle.</p>\n<p>Kilka rzeczy, które ułatwiają życie, szczególnie na początku:</p>\n<ol>\n<li>\n<strong>Pierwsze dni zapinaj przy lustrze.</strong> Ręka szybko zapamięta, gdzie są napy albo haftki, i potem będziesz robić to bez patrzenia.</li>\n<li>\n<strong>Zakładaj body pod rajstopy, nie na nie</strong>, jeśli nosisz je do spódnicy. Wtedy w toalecie zsuwasz rajstopy, odpinasz body i nic się nie miesza. Więcej o kolejności niżej.</li>\n<li>\n<strong>Body z kombinezonem to zły duet na cały dzień.</strong> Kombinezon i tak trzeba zsunąć przez ramiona, więc zalety zapięcia w kroku znikają.</li>\n<li>\n<strong>Przy spodniach z wysokim stanem i guzikami</strong> zapięcie body odpinasz po rozpięciu spodni, nie przed. Brzmi oczywiście, ale wiele osób próbuje odwrotnie i przeklina body, a nie kolejność.</li>\n<li>\n<strong>Sprawdź, czy listwa zapięcia jest wystarczająco szeroka</strong>, żeby po odpięciu dało się ją wygodnie odsunąć. Bardzo wąski krok bywa niewygodny w toalecie, chociaż świetnie wygląda pod obcisłą spódnicą.</li>\n</ol>\n<p>Uczciwie: body zawsze będzie odrobinę mniej wygodne w toalecie niż top. To kompromis, który daje w zamian gładką linię przez cały dzień. Dla jednych jest oczywisty, dla innych przesądza sprawę. Lepiej wiedzieć to przed zakupem.</p>\n<h2>Materiał: dlaczego body z jednej dzianiny męczy, a z drugiej nie</h2>\n<p>Body przylega do ciała na całej powierzchni tułowia, więc materiał ma większe znaczenie niż w luźnej bluzce. Liczą się trzy cechy.</p>\n<h3>Oddychanie</h3>\n<p>Body z syntetyków, takich jak poliester czy nylon, bez domieszki bawełny albo wiskozy, pięknie wygląda i szybko schnie, ale w ciepłym biurze albo w zatłoczonej komunikacji potrafi być nieprzyjemne po kilku godzinach. Przewaga włókien naturalnych i drzewnych na cały dzień jest wyraźna.</p>\n<h3>Sprężystość i powrót do kształtu</h3>\n<p>To, czy body po kilku godzinach dalej leży tak samo jak rano, zależy od tego, czy dzianina wraca do kształtu. Niewielka domieszka elastanu robi tu ogromną różnicę. Dzianina prążkowana ma jeszcze jedną przewagę: sam splot jest elastyczny w poprzek, więc body dopasowuje się do ruchu i nie traci formy w łokciach ani na biuście. O tym, skąd bierze się ta cecha, piszemy w tekście o <a href=\"https://nudyess.com/blogs/aktualnosci/rib-knit-historia-prazkowanej-dzianiny\">historii prążkowanej dzianiny</a>.</p>\n<h3>Grubość</h3>\n<p>Bardzo cienkie body jest przyjemne latem, ale bezlitośnie pokazuje każdy szew bielizny. Grubsza dzianina wygładza i daje poczucie, że body „trzyma”, ale w upale bywa za ciepła. Na cały rok najlepiej sprawdza się średnia gramatura, która nie prześwituje i nie grzeje.</p>\n<p>Nasze body Encore szyjemy z prążkowanej dzianiny o składzie 95% bawełny i 5% elastanu. Bawełna odpowiada za oddychanie i miękkość, elastan za to, że body po całym dniu wygląda tak jak rano. Jeśli chcesz porównać bawełnę, prążek, modal i siateczkę oraz dowiedzieć się, ile elastanu wybrać, zajrzyj do przewodnika <a href=\"https://nudyess.com/blogs/aktualnosci/z-jakiego-materialu-body\">z jakiego materiału wybrać body</a>. Więcej o materiałach, z których szyjemy, przeczytasz na stronie <a href=\"https://nudyess.com/pages/nasze-tkaniny\">Nasze tkaniny</a>.</p>\n<h2>Majtki pod body: tak czy nie</h2>\n<p>Obie odpowiedzi są poprawne i to wyłącznie kwestia Twojego komfortu. Większość osób nosi pod body zwykłą bieliznę, najlepiej bezszwową albo w kolorze zbliżonym do skóry, żeby nie odznaczała się pod dzianiną. Wiele body ma też podszycie w kroku, które pozwala nosić je bez bielizny.</p>\n<p>Jeśli wybierasz drugą opcję, jedna zasada jest nie do negocjacji: <strong>body noszone bez bielizny pierzesz po każdym dniu noszenia</strong>. Dotyczy to także body, które wydaje się czyste. Przy body noszonym na bieliznę możesz podejść do tego jak do zwykłej bluzki.</p>\n<h2>Body i rajstopy: w jakiej kolejności</h2>\n<p>Pytanie zaskakująco częste i z praktyczną odpowiedzią. Jeśli body nosisz do spódnicy albo sukienki z rajstopami, <strong>zakładaj najpierw body, a rajstopy na nie</strong>. Rajstopy przytrzymają body jeszcze stabilniej, a w toalecie zsuniesz je jak zwykle i dopiero potem odepniesz body. Odwrotna kolejność, czyli rajstopy pod body, oznacza, że żeby zsunąć rajstopy, musisz najpierw odpiąć body. Da się, ale po co.</p>\n<p>Wyjątek: jeśli zapięcie body jest wyraźnie wyczuwalne i rajstopy są bardzo cienkie, może się odznaczać pod obcisłą spódnicą. Wtedy pomaga gładka bielizna albo spódnica z nieco grubszego materiału.</p>\n<h2>Dzień w body: test od rana do wieczora</h2>\n<p>Najlepiej oceniać body nie w przymierzalni, tylko w scenariuszu, w którym będzie naprawdę noszone. Tak wygląda pełen dzień i to, na co zwrócić uwagę na każdym etapie.</p>\n<ol>\n<li>\n<strong>Rano.</strong> Body powinno dać się zapiąć bez wstrzymywania oddechu i bez szukania zapięcia po omacku przez pięć minut. Jeśli zapinanie jest walką, na stojąco będzie tylko gorzej.</li>\n<li>\n<strong>Przy biurku.</strong> Kilka godzin siedzenia to najważniejszy test. W tej pozycji tułów się skraca z przodu i wydłuża z tyłu, więc za krótkie body od razu da o sobie znać. Dobrze dopasowane będzie niewyczuwalne.</li>\n<li>\n<strong>W ruchu.</strong> Wchodzenie po schodach, sięganie na wyższą półkę, schylanie się po torbę. Body nie powinno podjeżdżać na pośladkach ani ciągnąć w ramionach.</li>\n<li>\n<strong>Po obiedzie.</strong> Brzuch zmienia objętość w ciągu dnia i to normalne. Body z elastanem przyjmie te zmiany, sztywne body bez domieszki elastycznych włókien zacznie uciskać.</li>\n<li>\n<strong>Wieczorem.</strong> Jeśli zdejmujesz body z ulgą i widzisz odciśnięte ślady na ramionach albo w pachwinach, to znak, że było za krótkie albo za ciasne w obwodzie. Dobre body zdejmujesz tak jak zwykłą koszulkę.</li>\n</ol>\n<h2>Uczciwie: kiedy body nie jest najlepszym wyborem</h2>\n<p>Lubimy body, ale nie uważamy, że sprawdzi się zawsze i u każdej. Są sytuacje, w których lepiej wybrać top.</p>\n<ul>\n<li>Bardzo długi tułów i brak modelu w Twoim rozmiarze z odpowiednią długością. Wtedy nawet najlepszy materiał nie pomoże.</li>\n<li>Podróż, w której toalety są ciasne albo trudno dostępne, na przykład długi lot czy pociąg.</li>\n<li>Dni, w których wiesz, że będziesz się często przebierać albo ćwiczyć.</li>\n<li>Upał powyżej trzydziestu stopni, jeśli body jest z grubszej dzianiny.</li>\n</ul>\n<p>W takich sytuacjach podobny efekt dopasowanej sylwetki daje krótki, przylegający top wpuszczony w spodnie z wysokim stanem. Nasze <a href=\"https://nudyess.com/collections/prazkowane-topy\">prążkowane topy</a> szyjemy z tej samej dzianiny, więc tworzą spójną garderobę z body.</p>\n<h2>Jak dbać o body, żeby długo było wygodne</h2>\n<p>Wygoda body to nie tylko krój, ale też stan dzianiny po kilkudziesięciu praniach. Rozciągnięte body traci to, co w nim najlepsze, czyli przyleganie. Kilka zasad wystarczy:</p>\n<ul>\n<li>Pierz w niskiej temperaturze, najlepiej 30 stopni, na lewej stronie i z zapiętym zapięciem, żeby napy albo haftki nie zaczepiały o inne ubrania.</li>\n<li>Unikaj suszarki bębnowej. Wysoka temperatura osłabia elastan szybciej niż cokolwiek innego.</li>\n<li>Susz na płasko albo przewieszone przez suszarkę w pasie, a nie zawieszone za ramiączka, które się wtedy wyciągają.</li>\n</ul>\n<p>Pełny poradnik o praniu i przechowywaniu dzianiny prążkowanej znajdziesz w tekście <a href=\"https://nudyess.com/blogs/aktualnosci/jak-prac-i-pielegnowac-prazkowana-dzianine\">jak prać i pielęgnować prążkowaną dzianinę</a>.</p>\n<h2>Nasze body</h2>\n<p>Encore to body, które zaprojektowałyśmy z myślą o noszeniu przez cały dzień, nie tylko do zdjęć. Ma długie rękawy, wysoki przód i odkryte plecy, dzięki czemu z przodu jest proste i biurowe, a z tyłu wieczorowe. Szyjemy je z prążkowanej dzianiny bawełnianej z domieszką elastanu, która trzyma kształt i oddycha. Jest dostępne w dwóch kolorach: <a href=\"https://nudyess.com/products/encore-czarne-body-z-odkrytymi-plecami-damskie\">czarne body Encore</a> i <a href=\"https://nudyess.com/products/encore-prazkowane-body-z-odkrytymi-plecami-bezowe\">beżowe body Encore</a>.</p>\n<p>Jeśli szukasz body na wieczór, w kolekcji znajdziesz też modele z siateczki. <a href=\"https://nudyess.com/collections/body/products/body-z-siateczki\">Amour</a> ma długie, transparentne rękawy i marszczenie z dodatkową warstwą na biuście, a <a href=\"https://nudyess.com/collections/body/products/shanti-czarne-body-z-siateczki\">Chalet</a> głęboki dekolt w szpic i krótkie rękawy z falbanką. Siateczka z dużą domieszką elastanu przylega ściślej niż prążek, więc przy wyborze rozmiaru zwróć uwagę na obwody.</p>\n<p>Jeśli zastanawiasz się nad rozmiarem, zacznij od długości tułowia opisanej wyżej, a potem porównaj obwody w tabeli rozmiarów. W razie wątpliwości <a href=\"https://nudyess.com/pages/kontakt\">napisz do nas</a>, podaj swój wzrost i wymiary, a doradzimy. Wszystkie modele znajdziesz w kolekcji <a href=\"https://nudyess.com/collections/body\">body damskie</a>, a body z dzianiny bawełnianej w kolekcji <a href=\"https://nudyess.com/collections/prazkowane-body\">prążkowane body</a>.</p>\n<h2>Podsumowanie</h2>\n<p>Body jest wygodne na cały dzień, jeśli spełnia trzy warunki: <strong>ma długość dopasowaną do Twojego tułowia, ma zapięcie, które leży płasko i nie przenosi naciągu, oraz jest uszyte z dzianiny, która oddycha i wraca do kształtu</strong>. Jeśli któryś z tych warunków nie jest spełniony, żaden krój ani kolor tego nie wynagrodzi.</p>\n<p>Najprostsza rada na koniec: przed zakupem zmierz tułów, przy przymiarce usiądź na pięć minut i pochyl się do przodu. To dwie czynności, które oszczędzą Ci body leżącego potem w szafie. Tak właśnie myślimy o ubraniach w Nudyess. Mniej rzeczy, ale takich, które naprawdę nosisz. Więcej o tym podejściu przeczytasz w <a href=\"https://nudyess.com/pages/filozofia-marki-nudyess\">filozofii marki</a>.</p>",
+        "narrow_width": true,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "collapsible_content_fG9Htt": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_tab_9WhFgd": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Czy body jest wygodne na cały dzień?",
+            "open": true,
+            "content": "<p>Tak, pod warunkiem, że jest dobrze dopasowane długością do tułowia, ma płasko leżące zapięcie i jest uszyte z oddychającej, elastycznej dzianiny. Większość problemów z wygodą body wynika ze zbyt krótkiego modelu, a nie z samej konstrukcji.</p>",
+            "page": "",
+            "custom_liquid": ""
+          }
+        },
+        "collapsible_tab_PWfVLw": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Jak skorzystać z toalety w body?",
+            "open": true,
+            "content": "<p>W body z zapięciem w kroku wystarczy odpiąć napy albo haftki, odsunąć materiał i po wszystkim zapiąć z powrotem. Nie trzeba zdejmować body przez ramiona. Jeśli nosisz rajstopy, zakładaj je na body, wtedy najpierw zsuwasz rajstopy, a potem odpinasz body.</p>",
+            "page": "",
+            "custom_liquid": ""
+          }
+        },
+        "collapsible_tab_FFtUx6": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Czy pod body zakłada się majtki?",
+            "open": true,
+            "content": "<p>Można, ale nie trzeba. Większość osób nosi pod body bezszwową bieliznę, żeby nie odznaczała się pod dzianiną. Jeśli nosisz body bez bielizny, pierz je po każdym dniu noszenia.</p>",
+            "page": "",
+            "custom_liquid": ""
+          }
+        },
+        "collapsible_tab_Ub9nER": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Dlaczego body ciągnie w ramionach albo wpija się w kroku?",
+            "open": true,
+            "content": "<p>Prawie zawsze dlatego, że jest za krótkie w stosunku do długości Twojego tułowia. Materiał jest wtedy napięty w pionie, a siła skupia się na ramionach i na zapięciu. Rozwiązaniem jest większy rozmiar albo model o większej długości, nawet jeśli obwody pasują w mniejszym.</p>",
+            "page": "",
+            "custom_liquid": ""
+          }
+        },
+        "collapsible_tab_UdgPpM": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Jak zmierzyć długość tułowia do body?",
+            "open": true,
+            "content": "<p>Przyłóż miarkę w najwyższym punkcie ramienia przy szyi i poprowadź ją pionowo w dół przez biust i brzuch do kroku. Porównaj wynik z długością body podaną w tabeli rozmiarów. Jeśli Twój wymiar jest wyraźnie większy, wybierz rozmiar wyżej.</p>",
+            "page": "",
+            "custom_liquid": ""
+          }
+        },
+        "collapsible_tab_iTfwE3": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Jestem wysoka. Czy body będzie za krótkie?",
+            "open": true,
+            "content": "<p>Niekoniecznie, bo liczy się długość tułowia, a nie sam wzrost. Wysoka osoba z długimi nogami może mieć tułów przeciętnej długości. Jeśli standardowe bluzki i swetry są dla Ciebie zwykle za krótkie, zmierz tułów przed zakupem i w razie wątpliwości wybierz większy rozmiar.</p>",
+            "page": "",
+            "custom_liquid": ""
+          }
+        },
+        "collapsible_tab_nYxxcf": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Czy body zakłada się pod rajstopy czy na rajstopy?",
+            "open": true,
+            "content": "<p>Najwygodniej jest założyć najpierw body, a rajstopy na nie. Rajstopy dodatkowo stabilizują body, a w toalecie nie musisz odpinać body, żeby je zsunąć.</p>",
+            "page": "",
+            "custom_liquid": ""
+          }
+        },
+        "collapsible_tab_UzHA6k": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Czy zapięcie body uwiera przy siedzeniu?",
+            "open": true,
+            "content": "<p>W dobrze dopasowanym body nie powinno. Zapięcie zaczyna uwierać, gdy body jest za krótkie i cały naciąg skupia się w kroku. Przy przymiarce usiądź na pięć minut i pochyl się do przodu. Jeśli nie czujesz ucisku, zapięcie jest w porządku.</p>",
+            "page": "",
+            "custom_liquid": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_tab_9WhFgd",
+        "collapsible_tab_PWfVLw",
+        "collapsible_tab_FFtUx6",
+        "collapsible_tab_Ub9nER",
+        "collapsible_tab_UdgPpM",
+        "collapsible_tab_iTfwE3",
+        "collapsible_tab_nYxxcf",
+        "collapsible_tab_UzHA6k"
+      ],
+      "name": "Collapsible content",
+      "settings": {
+        "heading": "|FAQ: kolekcja NINETIES MUSE:|",
+        "description": "",
+        "uppercase_heading": true,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "blog_footer_dm3wTw": {
+      "type": "blog-footer",
+      "blocks": {
+        "tags_aGczmy": {
+          "type": "tags",
+          "settings": {}
+        },
+        "post_navigation_iEkbij": {
+          "type": "post_navigation",
+          "settings": {}
+        },
+        "comments_tkQ3rN": {
+          "type": "comments",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "tags_aGczmy",
+        "post_navigation_iEkbij",
+        "comments_tkQ3rN"
+      ],
+      "name": "Blog Footer",
+      "settings": {}
+    },
+    "breadcrumbs_Tj7iPe": {
+      "type": "breadcrumbs",
+      "name": "Breadcrumbs",
+      "settings": {}
+    },
+    "spacer_gtBBpY": {
+      "type": "spacer",
+      "name": "Spacer",
+      "settings": {
+        "spacer_mobile": 20,
+        "spacer_desktop": 30,
+        "border_separator": false,
+        "border_separator_full": false
+      }
+    }
+  },
+  "order": [
+    "blog_post_header_X4WwjH",
+    "main-article",
+    "blog_content_7MMNfX",
+    "featured_collection_GkcmU4",
+    "blog_content_QEVyx3",
+    "featured_collection_jT7hqK",
+    "blog_content_jgXw8m",
+    "collapsible_content_fG9Htt",
+    "blog_footer_dm3wTw",
+    "breadcrumbs_Tj7iPe",
+    "spacer_gtBBpY"
+  ]
+}
