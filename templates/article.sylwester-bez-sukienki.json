@@ -171,74 +171,41 @@
         "disable_bottom_spacing": false
       }
     },
-    "gallery_d94RYK": {
-      "type": "gallery",
-      "blocks": {
-        "image_aLeJRC": {
-          "type": "image",
-          "settings": {
-            "enable_gallery_video": true,
-            "video_hosted": "shopify://files/videos/video-output-BD4D010B-AB0F-4B88-8A78-C79DA929B707-1.hevc.mp4",
-            "enable_hover_play": false,
-            "subheading": "",
-            "title": "",
-            "text": "",
-            "link_label": "",
-            "link": "",
-            "use_text_button": false,
-            "block_link": "shopify://products/gypsy-koronkowa-bluzka-z-golfem-bezowa",
-            "product_list": [
-              "gypsy-koronkowa-bluzka-z-golfem-bezowa",
-              "gypsy-koronkowa-spodnica-midi-bezowa"
-            ]
-          }
-        }
-      },
-      "block_order": [
-        "image_aLeJRC"
-      ],
-      "name": "Gallery",
-      "settings": {
-        "columns_desktop": 3,
-        "full_width": true,
-        "mobile_swipe": false,
-        "image_ratio": "portrait",
-        "content_position": "middle-center",
-        "text_alignment": "center",
-        "column_spacing": "small",
-        "heading_size": "h2",
-        "color_bg": "rgba(0,0,0,0)",
-        "overlay_color": "#000000",
-        "overlay_opacity": 0,
-        "disable_top_spacing": true,
-        "disable_bottom_spacing": false
-      }
-    },
     "shop_the_look_YKGKk4": {
       "type": "shop-the-look",
       "blocks": {
+        "product_ExWgnA": {
+          "type": "product",
+          "settings": {
+            "product_handle": "gypsy-koronkowa-spodnica-midi-bezowa",
+            "x_position": 51,
+            "y_position": 60,
+            "x_position_mobile": 65,
+            "y_position_mobile": 85
+          }
+        },
         "product_dYweWT": {
           "type": "product",
           "settings": {
-            "product_handle": "aaliyah-welniany-sweter-z-odkrytymi-ramionami-kremowy",
-            "x_position": 68,
-            "y_position": 50,
-            "x_position_mobile": 33,
-            "y_position_mobile": 54
+            "product_handle": "gypsy-koronkowa-bluzka-z-golfem-bezowa",
+            "x_position": 67,
+            "y_position": 37,
+            "x_position_mobile": 45,
+            "y_position_mobile": 49
           }
         }
       },
       "block_order": [
+        "product_ExWgnA",
         "product_dYweWT"
       ],
-      "disabled": true,
       "name": "Shop the look",
       "settings": {
-        "image": "shopify://shop_images/desktop-banner-hero-modelka-w-swetrze.jpg",
-        "image_mobile": "shopify://shop_images/mobile-banner-hero-modelka-w-swetrze.jpg",
+        "image": "shopify://shop_images/desktop-banner-hero-modelka-w-koronce.jpg",
+        "image_mobile": "shopify://shop_images/mobile-banner-hero-modelka-w-koronce.jpg",
         "full_width": true,
         "disable_top_spacing": false,
-        "disable_bottom_spacing": false
+        "disable_bottom_spacing": true
       }
     },
     "featured_collection_jT7hqK": {
@@ -411,7 +378,6 @@
     "blog_content_tLm4r3",
     "featured_collection_R9CTDN",
     "blog_content_WfPpei",
-    "gallery_d94RYK",
     "shop_the_look_YKGKk4",
     "featured_collection_jT7hqK",
     "shop_the_look_HkLNL4",
