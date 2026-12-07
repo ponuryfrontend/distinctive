@@ -69,10 +69,10 @@
       "settings": {
         "heading": "Odkryj nasze body",
         "description": "<p>Znajdź swoje idealne sylwestrowe body, które można również wybrać na inne wieczorowe wydarzenia.</p>",
-        "collection": "body",
+        "collection": "eleganckie-swetry-i-kardigany-damskie",
         "display_type": "grid",
         "product_limit": 4,
-        "columns_desktop": 4,
+        "columns_desktop": 2,
         "show_view_all": true,
         "mobile_swipe": false,
         "show_progress_bar": false,
