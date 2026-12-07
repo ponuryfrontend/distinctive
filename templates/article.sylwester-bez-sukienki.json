@@ -130,7 +130,7 @@
         "show_view_all": true,
         "mobile_swipe": false,
         "show_progress_bar": false,
-        "disable_top_spacing": true,
+        "disable_top_spacing": false,
         "disable_bottom_spacing": false
       }
     },
@@ -146,6 +146,7 @@
     },
     "featured_collection_R9CTDN": {
       "type": "featured-collection",
+      "disabled": true,
       "name": "Featured collection",
       "settings": {
         "heading": "Odkryj nasze topy",
@@ -163,6 +164,7 @@
     },
     "blog_content_WfPpei": {
       "type": "blog-content",
+      "disabled": true,
       "name": "Blog content",
       "settings": {
         "html": "<h2 dir=\"ltr\"><span style=\"color: #301C18;\">Spódnica na sylwestra: midi, mini albo koronka</span></h2>\n\n<h3 dir=\"ltr\"><span style=\"color: #301C18;\">Ołówkowa midi</span></h3>\n\n<p dir=\"ltr\"><span style=\"color: #301C18;\"><a href=\"https://nudyess.com/products/tremity-prazkowana-olowkowa-spodnica-midi-za-kolano-black\">Prążkowana spódnica ołówkowa Tremity</a> ma wysoki stan, długość za kolano i rozcięcie z tyłu, które daje swobodę w tańcu. Z dopasowanym body tworzy linię najbliższą sukience.</span></p>\n\n<h3 dir=\"ltr\"><span style=\"color: #301C18;\">Drapowana mini z mikromodalu</span></h3>\n\n<p dir=\"ltr\"><span style=\"color: #301C18;\"><a href=\"https://nudyess.com/collections/spodnice/products/czarna-drapowana-spodnica-mini-z-modalu\">Spódnica mini Dancing</a> z mikromodalu ma wysoki stan z szerokim pasem, dekoracyjne marszczenia z przodu i po bokach oraz asymetryczny dół z lekkim zakładem w stylu kopertowym. Z czarnym longsleeve’em z modalu albo z topem Talika tworzy krótką, wieczorową wersję stylizacji. Do tego kryjące rajstopy i botki albo kozaki do kolana.</span></p>\n\n<h3 dir=\"ltr\"><span style=\"color: #301C18;\">Koronkowy komplet Gypsy</span></h3>\n\n<p dir=\"ltr\"><span style=\"color: #301C18;\">Najbardziej odświętny zestaw w kolekcji to beżowy komplet z koronki: <a href=\"https://nudyess.com/collections/topy/products/gypsy-koronkowa-bluzka-z-golfem-bezowa\">bluzka z golfem Gypsy</a> i <a href=\"https://nudyess.com/collections/spodnice/products/gypsy-koronkowa-spodnica-midi-bezowa\">koronkowa spódnica midi Gypsy</a> z rozcięciem z przodu. Koronka ma kwiatowy, ażurowy wzór, ozdobne koraliki i delikatny połysk lureksu. Komplet jest półprzezroczysty, więc pod spód załóż gładkie, kryjące body albo bieliznę w kolorze skóry. Ponieważ obie części błyszczą, traktuj komplet jako jedyny błyszczący element stylizacji: do niego tylko złota biżuteria i proste czółenka. Pamiętaj też, że koronka Gypsy wymaga wyłącznie czyszczenia chemicznego.</span></p>\n\n<p dir=\"ltr\"><span style=\"color: #301C18;\">Inne modele znajdziesz w kolekcji <a href=\"https://nudyess.com/collections/spodnice\">spódnic</a>.</span></p>",
