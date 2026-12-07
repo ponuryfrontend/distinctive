@@ -72,7 +72,7 @@
         "collection": "eleganckie-swetry-i-kardigany-damskie",
         "display_type": "grid",
         "product_limit": 4,
-        "columns_desktop": 2,
+        "columns_desktop": 4,
         "show_view_all": true,
         "mobile_swipe": false,
         "show_progress_bar": false,
