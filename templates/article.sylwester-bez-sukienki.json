@@ -218,42 +218,15 @@
         "disable_bottom_spacing": false
       }
     },
-    "shop_the_look_HkLNL4": {
-      "type": "shop-the-look",
-      "blocks": {
-        "product_DEkkhC": {
-          "type": "product",
-          "settings": {
-            "product_handle": "odette-czarna-sukienka-mini-tunika-z-wiskozy",
-            "x_position": 77,
-            "y_position": 89,
-            "x_position_mobile": 34,
-            "y_position_mobile": 60
-          }
-        }
-      },
-      "block_order": [
-        "product_DEkkhC"
-      ],
-      "disabled": true,
-      "name": "Shop the look",
-      "settings": {
-        "image": "shopify://shop_images/desktop-banner-hero-modelka-w-sukience-odkryte-plecy.jpg",
-        "image_mobile": "shopify://shop_images/mobile-banner-hero-modelka-w-sukience-odkryte-plecy.jpg",
-        "full_width": true,
-        "disable_top_spacing": false,
-        "disable_bottom_spacing": false
-      }
-    },
     "collapsible_content_fG9Htt": {
       "type": "collapsible-content",
       "blocks": {
         "collapsible_tab_9WhFgd": {
           "type": "collapsible_tab",
           "settings": {
-            "heading": "Czym jest kolekcja NINETIES MUSE?",
+            "heading": "Co założyć na sylwestra zamiast sukienki?",
             "open": true,
-            "content": "<p>To najnowsza kolekcja Nudyess inspirowana estetyką lat 90.: minimalizmem, płynnymi krojami, subtelnym odsłonięciem i powściągliwą paletą kolorów. Zawiera sukienki, swetry, topy i body, które łączą się ze sobą w wielu konfiguracjach.</p>",
+            "content": "<p>Dopasowane body albo elegancki top z wieczorowym detalem, na przykład dekoltem w szpic, odkrytymi plecami lub transparentnymi rękawami, w zestawie z szerokimi spodniami albo spódnicą. Taki zestaw wygląda równie elegancko jak sukienka, a jest wygodniejszy w tańcu.</p>",
             "page": "",
             "custom_liquid": ""
           }
@@ -261,9 +234,9 @@
         "collapsible_tab_PWfVLw": {
           "type": "collapsible_tab",
           "settings": {
-            "heading": "Z jakich materiałów są ubrania z kolekcji?",
+            "heading": "Body czy top na sylwestra?",
             "open": true,
-            "content": "<p>Kolekcja łączy płynne włókna, takie jak modal i wiskoza, z ciepłymi dzianinami z wełny i alpaki, bawełną, prążkiem i siateczką. Szczegółowy skład każdego modelu znajdziesz na karcie produktu.</p>",
+            "content": "<p>Body zostaje na miejscu przez całą noc i daje gładką linię w talii pod spodniami z wysokim stanem. Top jest wygodniejszy w toalecie i można go nosić na wierzch. Wybierz body, jeśli dużo tańczysz, a top, jeśli liczy się swoboda.</p>",
             "page": "",
             "custom_liquid": ""
           }
@@ -271,9 +244,9 @@
         "collapsible_tab_FFtUx6": {
           "type": "collapsible_tab",
           "settings": {
-            "heading": "Jakie kolory pojawiają się w kolekcji?",
+            "heading": "Jakie spodnie na sylwestra?",
             "open": true,
-            "content": "<p>Podstawą jest czerń i złamana biel, a uzupełniają je głębokie, nasycone odcienie: burgund, bordo, śliwka i czerwień.</p>",
+            "content": "<p>Szerokie, z prostymi nogawkami, z płynnego materiału, takiego jak wiskoza. Dopasowana góra i szeroki dół tworzą elegancką proporcję. Do wysokich obcasów wybierz wersję wydłużoną, która schowa but.</p>",
             "page": "",
             "custom_liquid": ""
           }
@@ -281,9 +254,9 @@
         "collapsible_tab_Ub9nER": {
           "type": "collapsible_tab",
           "settings": {
-            "heading": "Jak nosić modę w stylu lat 90. na co dzień?",
+            "heading": "Jak stworzyć efekt kombinezonu bez kombinezonu?",
             "open": true,
-            "content": "<p>Postaw na proste kroje i jeden wyraźny akcent: odkryte ramię, asymetryczny dekolt albo nasycony kolor. Łącz kontrastowe faktury, na przykład miękki sweter z płynną sukienką, i ogranicz dodatki do jednego mocnego elementu.</p>",
+            "content": "<p>Połącz top i spodnie z tej samej tkaniny w tym samym kolorze. Z daleka wyglądają jak jednoczęściowy kombinezon, a w toalecie nie musisz zdejmować wszystkiego przez ramiona.</p>",
             "page": "",
             "custom_liquid": ""
           }
@@ -291,9 +264,39 @@
         "collapsible_tab_UdgPpM": {
           "type": "collapsible_tab",
           "settings": {
-            "heading": "Gdzie powstała kolekcja?",
+            "heading": "Jaka spódnica na sylwestra?",
             "open": true,
-            "content": "<p>Kolekcja NINETIES MUSE powstała w Polsce.</p>",
+            "content": "<p>Ołówkowa midi za kolano z rozcięciem na kolację, drapowana mini na imprezę, a koronkowa midi w komplecie z bluzką na bal. Do mini wybierz kryjące rajstopy i kozaki.</p>",
+            "page": "",
+            "custom_liquid": ""
+          }
+        },
+        "collapsible_tab_iTfwE3": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Co założyć pod koronkowy komplet?",
+            "open": true,
+            "content": "<p>Gładkie, kryjące body albo bieliznę w kolorze skóry. Koronka jest półprzezroczysta, więc warstwa pod spodem decyduje o tym, jak elegancko wygląda całość.</p>",
+            "page": "",
+            "custom_liquid": ""
+          }
+        },
+        "collapsible_tab_nYxxcf": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Czy body z siateczki pasuje na sylwestra?",
+            "open": true,
+            "content": "<p>Tak, to jedna z najlepszych okazji na transparentność. Połącz je z kryjącymi, matowymi spodniami lub spódnicą i przed wyjściem zrób zdjęcie z fleszem.</p>",
+            "page": "",
+            "custom_liquid": ""
+          }
+        },
+        "collapsible_tab_UzHA6k": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Jak nie zmarznąć o północy?",
+            "open": true,
+            "content": "<p>Wybierz górę z długim rękawem albo zabierz szal, pod spodnie załóż cienkie rajstopy, a na wierzch długi wełniany płaszcz. Do spódnicy midi sprawdzą się kozaki do kolana.</p>",
             "page": "",
             "custom_liquid": ""
           }
@@ -304,9 +307,11 @@
         "collapsible_tab_PWfVLw",
         "collapsible_tab_FFtUx6",
         "collapsible_tab_Ub9nER",
-        "collapsible_tab_UdgPpM"
+        "collapsible_tab_UdgPpM",
+        "collapsible_tab_iTfwE3",
+        "collapsible_tab_nYxxcf",
+        "collapsible_tab_UzHA6k"
       ],
-      "disabled": true,
       "name": "Collapsible content",
       "settings": {
         "heading": "|FAQ: kolekcja NINETIES MUSE:|",
@@ -337,13 +342,11 @@
         "post_navigation_iEkbij",
         "comments_tkQ3rN"
       ],
-      "disabled": true,
       "name": "Blog Footer",
       "settings": {}
     },
     "breadcrumbs_Tj7iPe": {
       "type": "breadcrumbs",
-      "disabled": true,
       "name": "Breadcrumbs",
       "settings": {}
     },
@@ -372,7 +375,6 @@
     "blog_content_WfPpei",
     "featured_collection_jT7hqK",
     "blog_content_eXQFXf",
-    "shop_the_look_HkLNL4",
     "collapsible_content_fG9Htt",
     "blog_footer_dm3wTw",
     "breadcrumbs_Tj7iPe",
