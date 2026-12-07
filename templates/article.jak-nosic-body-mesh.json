@@ -123,9 +123,9 @@
         "collapsible_tab_9WhFgd": {
           "type": "collapsible_tab",
           "settings": {
-            "heading": "Czy body jest wygodne na cały dzień?",
+            "heading": "Jak nosić body z siateczki, żeby wyglądało elegancko?",
             "open": true,
-            "content": "<p>Tak, pod warunkiem, że jest dobrze dopasowane długością do tułowia, ma płasko leżące zapięcie i jest uszyte z oddychającej, elastycznej dzianiny. Większość problemów z wygodą body wynika ze zbyt krótkiego modelu, a nie z samej konstrukcji.</p>",
+            "content": "<p>Trzymaj się zasady jednego prześwitującego elementu w stylizacji. Do body z siateczki dobierz kryjący, matowy dół, na przykład wełniane spodnie, spódnicę midi lub gruby denim, i bieliznę w kolorze body. Przed wyjściem zrób test zdjęcia z lampą błyskową.</p>",
             "page": "",
             "custom_liquid": ""
           }
@@ -133,9 +133,9 @@
         "collapsible_tab_PWfVLw": {
           "type": "collapsible_tab",
           "settings": {
-            "heading": "Jak skorzystać z toalety w body?",
+            "heading": "Co założyć pod body z siateczki?",
             "open": true,
-            "content": "<p>W body z zapięciem w kroku wystarczy odpiąć napy albo haftki, odsunąć materiał i po wszystkim zapiąć z powrotem. Nie trzeba zdejmować body przez ramiona. Jeśli nosisz rajstopy, zakładaj je na body, wtedy najpierw zsuwasz rajstopy, a potem odpinasz body.</p>",
+            "content": "<p>Możesz założyć gładki biustonosz lub bralette w kolorze body, top bandeau, nakładki na sutki albo wybrać body z dodatkową warstwą na biuście. Przy odkrytych plecach sprawdzą się biustonosze klejące lub z niskim tyłem.</p>",
             "page": "",
             "custom_liquid": ""
           }
@@ -143,9 +143,9 @@
         "collapsible_tab_FFtUx6": {
           "type": "collapsible_tab",
           "settings": {
-            "heading": "Czy pod body zakłada się majtki?",
+            "heading": "Dlaczego na zdjęciach siateczka prześwituje bardziej niż w lustrze?",
             "open": true,
-            "content": "<p>Można, ale nie trzeba. Większość osób nosi pod body bezszwową bieliznę, żeby nie odznaczała się pod dzianiną. Jeśli nosisz body bez bielizny, pierz je po każdym dniu noszenia.</p>",
+            "content": "<p>Lampa błyskowa to mocne, punktowe światło skierowane prosto na materiał. Przechodzi przez oczka siateczki, odbija się od skóry i wraca do aparatu. Dlatego na zdjęciach z fleszem widać znacznie więcej niż w rozproszonym świetle przed lustrem.</p>",
             "page": "",
             "custom_liquid": ""
           }
@@ -153,9 +153,9 @@
         "collapsible_tab_Ub9nER": {
           "type": "collapsible_tab",
           "settings": {
-            "heading": "Dlaczego body ciągnie w ramionach albo wpija się w kroku?",
+            "heading": "Czy body z siateczki nadaje się do pracy?",
             "open": true,
-            "content": "<p>Prawie zawsze dlatego, że jest za krótkie w stosunku do długości Twojego tułowia. Materiał jest wtedy napięty w pionie, a siła skupia się na ramionach i na zapięciu. Rozwiązaniem jest większy rozmiar albo model o większej długości, nawet jeśli obwody pasują w mniejszym.</p>",
+            "content": "<p>Tak, w swobodnym dress codzie i jako warstwa, na przykład pod marynarką, z gładkim topem lub bielizną w kolorze body pod spodem. W formalnym środowisku i na spotkaniach z klientami lepiej zostawić je na wieczór.</p>",
             "page": "",
             "custom_liquid": ""
           }
@@ -163,9 +163,9 @@
         "collapsible_tab_UdgPpM": {
           "type": "collapsible_tab",
           "settings": {
-            "heading": "Jak zmierzyć długość tułowia do body?",
+            "heading": "Czy można założyć body z siateczki na wesele?",
             "open": true,
-            "content": "<p>Przyłóż miarkę w najwyższym punkcie ramienia przy szyi i poprowadź ją pionowo w dół przez biust i brzuch do kroku. Porównaj wynik z długością body podaną w tabeli rozmiarów. Jeśli Twój wymiar jest wyraźnie większy, wybierz rozmiar wyżej.</p>",
+            "content": "<p>Tak, jeśli transparentność jest subtelna, a body jest jedną z warstw, na przykład pod żakietem do eleganckiej spódnicy. Na ceremonię w kościele zakryj ramiona i dekolt kryjącą warstwą. Przed wyjściem koniecznie zrób test z fleszem.</p>",
             "page": "",
             "custom_liquid": ""
           }
@@ -173,9 +173,9 @@
         "collapsible_tab_iTfwE3": {
           "type": "collapsible_tab",
           "settings": {
-            "heading": "Jestem wysoka. Czy body będzie za krótkie?",
+            "heading": "Jaki kolor body z siateczki wybrać na początek?",
             "open": true,
-            "content": "<p>Niekoniecznie, bo liczy się długość tułowia, a nie sam wzrost. Wysoka osoba z długimi nogami może mieć tułów przeciętnej długości. Jeśli standardowe bluzki i swetry są dla Ciebie zwykle za krótkie, zmierz tułów przed zakupem i w razie wątpliwości wybierz większy rozmiar.</p>",
+            "content": "<p>Czarny. Gęsta czarna siateczka jest najbardziej uniwersalna, optycznie przyciemnia skórę i najlepiej maskuje szczegóły. Cielista daje efekt nagiej skóry, a biała prześwituje najbardziej.</p>",
             "page": "",
             "custom_liquid": ""
           }
@@ -183,9 +183,9 @@
         "collapsible_tab_nYxxcf": {
           "type": "collapsible_tab",
           "settings": {
-            "heading": "Czy body zakłada się pod rajstopy czy na rajstopy?",
+            "heading": "Jakie rajstopy do body z siateczki?",
             "open": true,
-            "content": "<p>Najwygodniej jest założyć najpierw body, a rajstopy na nie. Rajstopy dodatkowo stabilizują body, a w toalecie nie musisz odpinać body, żeby je zsunąć.</p>",
+            "content": "<p>Najlepiej kryjące, matowe rajstopy, na przykład 60–80 den, albo gładkie cieliste. Kabaretki i rajstopy z siateczki tworzą drugi transparentny element i łamią zasadę jednego prześwitującego akcentu.</p>",
             "page": "",
             "custom_liquid": ""
           }
@@ -193,9 +193,9 @@
         "collapsible_tab_UzHA6k": {
           "type": "collapsible_tab",
           "settings": {
-            "heading": "Czy zapięcie body uwiera przy siedzeniu?",
+            "heading": "Jak nosić body z siateczki zimą?",
             "open": true,
-            "content": "<p>W dobrze dopasowanym body nie powinno. Zapięcie zaczyna uwierać, gdy body jest za krótkie i cały naciąg skupia się w kroku. Przy przymiarce usiądź na pięć minut i pochyl się do przodu. Jeśli nie czujesz ucisku, zapięcie jest w porządku.</p>",
+            "content": "<p>Jako cienką warstwę pod swetrem z dużym dekoltem, sukienką na ramiączkach lub rozpiętą koszulą. Siateczka prawie nie dodaje objętości, a lekka transparentność na rękawach i przy dekolcie ożywia zimowe stylizacje.</p>",
             "page": "",
             "custom_liquid": ""
           }
