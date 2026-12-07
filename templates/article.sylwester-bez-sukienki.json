@@ -134,6 +134,16 @@
         "disable_bottom_spacing": false
       }
     },
+    "blog_content_tLm4r3": {
+      "type": "blog-content",
+      "name": "Blog content",
+      "settings": {
+        "html": "<h2 dir=\"ltr\"><span style=\"color: #301C18;\">Spódnica na sylwestra: midi, mini albo koronka</span></h2>\n\n<h3 dir=\"ltr\"><span style=\"color: #301C18;\">Ołówkowa midi</span></h3>\n\n<p dir=\"ltr\"><span style=\"color: #301C18;\"><a href=\"https://nudyess.com/products/tremity-prazkowana-olowkowa-spodnica-midi-za-kolano-black\">Prążkowana spódnica ołówkowa Tremity</a> ma wysoki stan, długość za kolano i rozcięcie z tyłu, które daje swobodę w tańcu. Z dopasowanym body tworzy linię najbliższą sukience.</span></p>\n\n<h3 dir=\"ltr\"><span style=\"color: #301C18;\">Drapowana mini z mikromodalu</span></h3>\n\n<p dir=\"ltr\"><span style=\"color: #301C18;\"><a href=\"https://nudyess.com/collections/spodnice/products/czarna-drapowana-spodnica-mini-z-modalu\">Spódnica mini Dancing</a> z mikromodalu ma wysoki stan z szerokim pasem, dekoracyjne marszczenia z przodu i po bokach oraz asymetryczny dół z lekkim zakładem w stylu kopertowym. Z czarnym longsleeve’em z modalu albo z topem Talika tworzy krótką, wieczorową wersję stylizacji. Do tego kryjące rajstopy i botki albo kozaki do kolana.</span></p>\n\n<h3 dir=\"ltr\"><span style=\"color: #301C18;\">Koronkowy komplet Gypsy</span></h3>\n\n<p dir=\"ltr\"><span style=\"color: #301C18;\">Najbardziej odświętny zestaw w kolekcji to beżowy komplet z koronki: <a href=\"https://nudyess.com/collections/topy/products/gypsy-koronkowa-bluzka-z-golfem-bezowa\">bluzka z golfem Gypsy</a> i <a href=\"https://nudyess.com/collections/spodnice/products/gypsy-koronkowa-spodnica-midi-bezowa\">koronkowa spódnica midi Gypsy</a> z rozcięciem z przodu. Koronka ma kwiatowy, ażurowy wzór, ozdobne koraliki i delikatny połysk lureksu. Komplet jest półprzezroczysty, więc pod spód załóż gładkie, kryjące body albo bieliznę w kolorze skóry. Ponieważ obie części błyszczą, traktuj komplet jako jedyny błyszczący element stylizacji: do niego tylko złota biżuteria i proste czółenka. Pamiętaj też, że koronka Gypsy wymaga wyłącznie czyszczenia chemicznego.</span></p>\n\n<p dir=\"ltr\"><span style=\"color: #301C18;\">Inne modele znajdziesz w kolekcji <a href=\"https://nudyess.com/collections/spodnice\">spódnic</a>.</span></p>",
+        "narrow_width": true,
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": false
+      }
+    },
     "gallery_d94RYK": {
       "type": "gallery",
       "blocks": {
@@ -259,17 +269,6 @@
         "show_progress_bar": false,
         "disable_top_spacing": false,
         "disable_bottom_spacing": true
-      }
-    },
-    "blog_content_tLm4r3": {
-      "type": "blog-content",
-      "disabled": true,
-      "name": "Blog content",
-      "settings": {
-        "html": "<h2 dir=\"ltr\"><span style=\"color: #301C18;\">Jak nosić NINETIES MUSE dziś: trzy stylizacje</span></h2>\n<h3 dir=\"ltr\"><span style=\"color: #301C18;\">Dzień: sweter i sukienka maxi</span></h3>\n<p dir=\"ltr\"><span style=\"color: #301C18;\">Burgundowa sukienka maxi z wiskozy, na nią kremowy sweter z odkrytymi ramionami, płaskie skórzane buty i prosta torba na ramię. To połączenie miękkości i płynności, w którym widać wszystkie kody dekady naraz: minimalny krój, kontrast faktur, jeden głęboki kolor.</span></p>\n<h3 dir=\"ltr\"><span style=\"color: #301C18;\">Wieczór: mała czarna, ale inaczej</span></h3>\n<p dir=\"ltr\"><span style=\"color: #301C18;\">Czarna sukienka z asymetrycznym dekoltem, cienkie rajstopy, czółenka i jeden mocny dodatek, na przykład srebrne kolczyki. Bez naszyjnika, bez dużej torebki. Lata 90. nauczyły nas, że wieczorowy strój nie potrzebuje więcej niż jednego akcentu.</span></p>\n<h3 dir=\"ltr\"><span style=\"color: #301C18;\">Warstwy: siateczka pod swetrem</span></h3>\n<p dir=\"ltr\"><span style=\"color: #301C18;\">Czarne body z siateczki, na nie śliwkowy sweter z alpaki, czarne spodnie o prostym kroju i botki. Transparentny rękaw wystaje spod swetra na nadgarstkach, a całość jest ciepła, elegancka i ma w sobie odrobinę przekory.</span></p>\n<h2 dir=\"ltr\"><span style=\"color: #301C18;\">Sesja, która wygląda jak wspomnienie</span></h2>\n<p dir=\"ltr\"><span style=\"color: #301C18;\">Kampanię NINETIES MUSE fotografowałyśmy tak, jak fotografowano modę w latach 90. Bez rozbudowanej scenografii, z minimalistycznym tłem, grą światła i cienia i kadrami, które pozwalają zobaczyć nie tylko ubranie, ale też kobietę, która je nosi. Chciałyśmy, żeby te zdjęcia były bliskie i trochę intymne, jakby ktoś przypadkiem zajrzał za kulisy. Jednocześnie delikatne i silne. Dokładnie takie jak kolekcja.</span></p>\n<h2 dir=\"ltr\"><span style=\"color: #301C18;\">Bez sezonu, bez sztywnych reguł</span></h2>\n<p dir=\"ltr\"><span style=\"color: #301C18;\">Choć kolekcja ma swoją inspirację w konkretnej dekadzie, nie projektowałyśmy jej na jeden sezon. Każda rzecz ma pasować do tego, co już masz w szafie, i zostać w niej na długo. To zgodne z tym, jak myślimy o modzie od początku: mniej, ale lepiej. Rzeczy, które się nosi, a nie kolekcjonuje.</span></p>\n<p dir=\"ltr\"><span style=\"color: #301C18;\">Kolekcja powstała w Polsce. To dla nas ważne, bo pozwala pracować blisko szwalni, mieć kontrolę nad jakością i odpowiadać za każdy etap powstawania ubrania. Hasło, które towarzyszy kampanii, mówi to najkrócej: <strong>Inspired by the past. Made for now. Made in Poland.</strong></span></p>\n<h2 dir=\"ltr\"><span style=\"color: #301C18;\">Ty jesteś swoją muzą</span></h2>\n<p dir=\"ltr\"><span style=\"color: #301C18;\">Słowo „muza” przez długi czas oznaczało kobietę, która inspiruje kogoś innego. Artystę, projektanta, fotografa. Była obiektem spojrzenia, a nie jego autorką. Dla nas NINETIES MUSE to odwrócenie tej historii. Muza nie czeka, aż ktoś ją zauważy. Sama decyduje, jak chce wyglądać, co pokazać, a co zostawić dla siebie.</span></p>\n<p dir=\"ltr\"><span style=\"color: #301C18;\">Kobiety, które inspirowały nas przy tej kolekcji, nie potrzebowały potwierdzenia, żeby być zauważone. Ich styl był wynikiem charakteru, a nie odwrotnie. Właśnie tego życzymy każdej, która sięgnie po te projekty: żeby ubranie było tłem dla Ciebie, a nie Ty dla ubrania.</span></p>\n<p dir=\"ltr\"><span style=\"color: #301C18;\"><strong>Bo największą inspiracją jesteś Ty sama.</strong></span></p>",
-        "narrow_width": true,
-        "disable_top_spacing": false,
-        "disable_bottom_spacing": false
       }
     },
     "shop_the_look_HkLNL4": {
@@ -421,10 +420,10 @@
     "featured_collection_c33q39",
     "blog_content_jgXw8m",
     "featured_collection_YgXKpA",
+    "blog_content_tLm4r3",
     "gallery_d94RYK",
     "shop_the_look_YKGKk4",
     "featured_collection_jT7hqK",
-    "blog_content_tLm4r3",
     "shop_the_look_HkLNL4",
     "collapsible_content_fG9Htt",
     "blog_footer_dm3wTw",
