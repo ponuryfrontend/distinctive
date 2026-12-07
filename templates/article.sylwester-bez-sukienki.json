@@ -95,7 +95,7 @@
       "name": "Featured collection",
       "settings": {
         "heading": "Odkryj nasze topy",
-        "description": "<p>Znajdź swoje idealne sylwestrowe body, które można również wybrać na inne wieczorowe wydarzenia.</p>",
+        "description": "<p>Sprawdź nasze eleganckie topy, które przydadzą się nie tylko podczas na sylwestrowej nocy, ale będą pasować do pracy i innych wyjątkowych wydarzeń rodzinnych.</p>",
         "collection": "topy",
         "display_type": "grid",
         "product_limit": 4,
@@ -103,7 +103,7 @@
         "show_view_all": true,
         "mobile_swipe": false,
         "show_progress_bar": false,
-        "disable_top_spacing": true,
+        "disable_top_spacing": false,
         "disable_bottom_spacing": false
       }
     },
