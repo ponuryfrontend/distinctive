@@ -67,8 +67,8 @@
       "type": "featured-collection",
       "name": "Featured collection",
       "settings": {
-        "heading": "Odkryj nasze body",
-        "description": "<p>Znajdź swoje idealne sylwestrowe body, które można również wybrać na inne wieczorowe wydarzenia.</p>",
+        "heading": "Odkryj nasze swetry",
+        "description": "<p>Znajdź swój idealny sweter na mroźne dni i wieczory.</p>",
         "collection": "eleganckie-swetry-i-kardigany-damskie",
         "display_type": "grid",
         "product_limit": 4,
