@@ -208,6 +208,16 @@
         "disable_bottom_spacing": true
       }
     },
+    "blog_content_eXQFXf": {
+      "type": "blog-content",
+      "name": "Blog content",
+      "settings": {
+        "html": "<h2 dir=\"ltr\"><span style=\"color: #301C18;\">Sylwester w różnych miejscach</span></h2>\n\n<h3 dir=\"ltr\"><span style=\"color: #301C18;\">Domówka</span></h3>\n\n<p dir=\"ltr\"><span style=\"color: #301C18;\">Najwięcej swobody i ruchu. Encore lub Talika z czarnymi Mundo albo Canvas, botki na niskim obcasie, mocniejsza biżuteria. W mieszkaniu bywa bardzo ciepło, więc Praya z odkrytymi ramionami sprawdzi się tu doskonale.</span></p>\n\n<h3 dir=\"ltr\"><span style=\"color: #301C18;\">Restauracja lub kolacja</span></h3>\n\n<p dir=\"ltr\"><span style=\"color: #301C18;\">Przez większość wieczoru siedzisz, więc liczy się góra. Nisha albo Talika z Mundo w tym samym kolorze, kolczyki jako główny dodatek.</span></p>\n\n<h3 dir=\"ltr\"><span style=\"color: #301C18;\">Klub lub impreza w mieście</span></h3>\n\n<p dir=\"ltr\"><span style=\"color: #301C18;\">Spodnie zamiast spódnicy albo krótka Dancing z kozakami, wygodne buty i mała torebka na długim pasku. To najlepsza okazja na body Chalet, Amour albo top Amal.</span></p>\n\n<h3 dir=\"ltr\"><span style=\"color: #301C18;\">Bal lub uroczysta gala</span></h3>\n\n<p dir=\"ltr\"><span style=\"color: #301C18;\">Koronkowy komplet Gypsy albo Nisha z Mundo w wersji wydłużonej i szpilkami. Jeśli dress code wymaga długiej sukni, wybierz najbardziej formalny zestaw z długimi nogawkami lub spódnicą midi.</span></p>\n\n<h3 dir=\"ltr\"><span style=\"color: #301C18;\">Sylwester w górach</span></h3>\n\n<p dir=\"ltr\"><span style=\"color: #301C18;\">Ciepło na sali, mróz na zewnątrz. Body lub top z długim rękawem, szerokie spodnie z rajstopami pod spodem, śniegowce na dojście i lżejsze buty na zmianę w torbie.</span></p>\n\n<h2 dir=\"ltr\"><span style=\"color: #301C18;\">Sprawdź to dzień wcześniej</span></h2>\n\n<p dir=\"ltr\"><span style=\"color: #301C18;\">– <strong>Usiądź na dziesięć minut.</strong> Sprawdź, czy body nie ciągnie w ramionach, czy top nie podjeżdża, czy spódnica nie jest za krótka przy siadaniu. O wygodzie body przez wiele godzin piszemy w tekście <a href=\"https://nudyess.com/blogs/aktualnosci/czy-body-jest-wygodne\">czy body jest wygodne na cały dzień</a>.</span></p>\n\n<p dir=\"ltr\"><span style=\"color: #301C18;\">– <strong>Zatańcz przy jednej piosence.</strong> Unieś ręce, obróć się, schyl się. Top z odkrytymi ramionami i bielizna pod odkrytymi plecami nie powinny się przesunąć.</span></p>\n\n<p dir=\"ltr\"><span style=\"color: #301C18;\">– <strong>Zrób zdjęcie z fleszem z przodu i z tyłu,</strong> szczególnie przy siateczce i koronce.</span></p>\n\n<p dir=\"ltr\"><span style=\"color: #301C18;\">Jeśli wahasz się, który materiał wybrać na długą noc w ciepłej sali, zajrzyj do przewodnika <a href=\"https://nudyess.com/blogs/aktualnosci/z-jakiego-materialu-body\">z jakiego materiału wybrać body</a>.</span></p>\n\n<h2 dir=\"ltr\"><span style=\"color: #301C18;\">Podsumowanie</span></h2>\n\n<p dir=\"ltr\"><span style=\"color: #301C18;\">Sylwester bez sukienki to nie kompromis, tylko inny pomysł na elegancję. <strong>Dopasowane body albo top z wieczorowym detalem, szerokie spodnie albo spódnica, jeden błyszczący dodatek i przemyślane okrycie na północ.</strong> Taki zestaw wygląda dobrze przy stole, w tańcu i na zdjęciach, a po Nowym Roku nie ląduje na dnie szafy, tylko dalej pracuje w Twojej garderobie, częściami i w całości.</span></p>",
+        "narrow_width": true,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
     "shop_the_look_HkLNL4": {
       "type": "shop-the-look",
       "blocks": {
@@ -361,6 +371,7 @@
     "shop_the_look_YKGKk4",
     "blog_content_WfPpei",
     "featured_collection_jT7hqK",
+    "blog_content_eXQFXf",
     "shop_the_look_HkLNL4",
     "collapsible_content_fG9Htt",
     "blog_footer_dm3wTw",
