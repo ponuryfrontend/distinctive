@@ -2508,7 +2508,8 @@ more-payment-options-link {
 
 .text-button.view-all {
   font-size: 0.9375rem;
-  align-items: center; }
+  align-items: center;
+  padding: 2em 0 1em; }
   .text-button.view-all:before, .text-button.view-all:after {
     content: none; }
   .text-button.view-all svg {
