@@ -84,10 +84,27 @@
       "type": "blog-content",
       "name": "Blog content",
       "settings": {
-        "html": "<h2 dir=\"ltr\"><span style=\"color: #301C18;\">Eleganckie topy na sylwestra</span></h2>\n\n<h3 dir=\"ltr\"><span style=\"color: #301C18;\">Dekolt w szpic i wyraźne ramiona</span></h3>\n\n<p dir=\"ltr\"><span style=\"color: #301C18;\">Bluzka Nisha ma głęboki dekolt w szpic, długie, dopasowane rękawy, marszczenia na ramionach i pod biustem oraz dół podkreślający talię. Ma też odpinane poduszki na ramionach: z nimi sylwetka jest bardziej geometryczna, w duchu lat 90., bez nich miękka i kobieca. Na sylwestra to dwa różne efekty w jednej bluzce. Nisha jest dostępna w trzech kolorach: <a href=\"https://nudyess.com/collections/topy/products/nisha-burgundowa-bluzka-z-dekoltem-v\">burgundowym</a>, <a href=\"https://nudyess.com/collections/topy/products/nisha-czekoladowa-bluzka-z-dekoltem-v\">czekoladowym</a> i <a href=\"https://nudyess.com/collections/topy/products/nisha-czarna-bluzka-z-dekoltem-v\">czarnym</a>.</span></p>\n\n<h3 dir=\"ltr\"><span style=\"color: #301C18;\">Dekolt woda</span></h3>\n\n<p dir=\"ltr\"><span style=\"color: #301C18;\">Talika ma drapowany dekolt woda, który układa się w miękkie fałdy, długie dopasowane rękawy i delikatne marszczenie na ramionach. To najbardziej klasycznie wieczorowy top w kolekcji, idealny do stołu, przy którym przez kilka godzin widać głównie górę. Wybierz wersję <a href=\"https://nudyess.com/collections/topy/products/talika-burgundowa-bluzka-z-wiskozy\">burgundową</a> albo <a href=\"https://nudyess.com/collections/topy/products/talika-czarna-bluzka-z-wiskozy\">czarną</a>.</span></p>\n\n<h3 dir=\"ltr\"><span style=\"color: #301C18;\">Odkryte ramiona i plecy</span></h3>\n\n<p dir=\"ltr\"><span style=\"color: #301C18;\"><a href=\"https://nudyess.com/collections/topy/products/praya-bordowy-top-wiazany-z-wiskozy\">Bordowy top Praya</a> to propozycja dla tych, które chcą odważniejszej góry. Ma dekolt woda i krój typu halter, który odsłania ramiona i plecy, oraz długą szarfę, którą możesz owinąć wokół szyi albo zostawić swobodnie opadającą. Na sylwestra w ciepłej sali to jeden z najefektowniejszych wyborów, a na drogę wystarczy płaszcz i szal.</span></p>\n\n<h3 dir=\"ltr\"><span style=\"color: #301C18;\">Siateczka z dekoltem hiszpanką</span></h3>\n\n<p dir=\"ltr\"><span style=\"color: #301C18;\"><a href=\"https://nudyess.com/collections/topy/products/amal-czarny-top-z-siateczki\">Top z siateczki Amal</a> ma szeroki dekolt hiszpankę, który odsłania ramiona i obojczyki, długie rękawy zachodzące na dłonie i marszczenie na biuście. Dolna część jest transparentna. Dobrze wygląda z szerokimi spodniami, spódnicą maxi albo nawet z dżinsami, jeśli sylwester jest mniej formalny.</span></p>\n\n<h3 dir=\"ltr\"><span style=\"color: #301C18;\">Baza, która zawsze działa</span></h3>\n\n<p dir=\"ltr\"><span style=\"color: #301C18;\">Jeśli wolisz minimalizm, wystarczy dopasowany <a href=\"https://nudyess.com/products/klasyczna-bluzka-longsleeve-z-modalu\">czarny longsleeve z mikromodalu</a> z okrągłym dekoltem. Gładki, miękki, bez ozdób. Cała uwaga przechodzi wtedy na kolczyki, buty albo spódnicę. Więcej modeli znajdziesz w kolekcji <a href=\"https://nudyess.com/collections/topy\">topów</a>.</span></p>",
+        "html": "<h3 dir=\"ltr\">Sweter, który otula</h3>\n<p dir=\"ltr\"><a href=\"https://nudyess.com/products/plum-sweter-z-welny-alpaki-sliwkowy\">Sweter Plum z wełny alpaki</a> w głębokim śliwkowym kolorze to prezent dla kobiety, która ceni ciepło i jakość. Alpaka jest lekka i bardzo ciepła, a śliwka pięknie łączy się z czernią, szarością i beżem. Dla tej, która lubi bardziej kobiece kroje, <a href=\"https://nudyess.com/products/aaliyah-welniany-sweter-z-odkrytymi-ramionami-kremowy\">kremowy sweter Aaliyah</a> z wełny z odkrytymi ramionami. Ciepły, a jednocześnie odsłania linię ramion. Jeśli zastanawiasz się, czym różnią się wełny, pomoże porównanie <a href=\"https://nudyess.com/blogs/aktualnosci/moher-alpaka-kaszmir-merino-porownanie\">moher, alpaka, kaszmir czy merino</a>.</p>\n<h3 dir=\"ltr\">Zestaw na mróz</h3>\n<p dir=\"ltr\">Balaclava w kolorze kremowym ze swetrem Aaliyah albo czarna balaclava ze śliwkowym Plum to gotowy zimowy komplet, który wygląda przemyślanie i od razu nadaje się do noszenia.</p>",
         "narrow_width": true,
         "disable_top_spacing": true,
         "disable_bottom_spacing": true
+      }
+    },
+    "featured_collection_iUPn8K": {
+      "type": "featured-collection",
+      "name": "Featured collection",
+      "settings": {
+        "heading": "Odkryj sweter",
+        "description": "<p>Wełniane swetry, które pokochasz od początku noszenia.</p>",
+        "collection": "eleganckie-swetry-i-kardigany-damskie",
+        "display_type": "grid",
+        "product_limit": 8,
+        "columns_desktop": 4,
+        "show_view_all": true,
+        "mobile_swipe": false,
+        "show_progress_bar": false,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
       }
     },
     "blog_content_jgXw8m": {
@@ -384,6 +401,7 @@
     "blog_content_7MMNfX",
     "featured_collection_feweW6",
     "blog_content_QEVyx3",
+    "featured_collection_iUPn8K",
     "blog_content_jgXw8m",
     "featured_collection_YgXKpA",
     "blog_content_tLm4r3",
