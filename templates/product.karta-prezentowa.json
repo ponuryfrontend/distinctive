@@ -80,7 +80,7 @@
         "7462a6a5-d06d-4b93-8c5c-4cc6f3a1349b": {
           "type": "variant_picker",
           "settings": {
-            "picker_type": "button",
+            "picker_type": "dropdown",
             "color_picker": false,
             "color_picker_size": "small",
             "color_picker_use_variants": false,
