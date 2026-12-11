@@ -187,6 +187,7 @@
         },
         "material_and_care_tpzdqE": {
           "type": "material_and_care",
+          "disabled": true,
           "settings": {
             "heading_font_size_desktop": 13,
             "heading_font_size_mobile": 13,
@@ -196,6 +197,7 @@
         },
         "collapsible_tab_Ca3CWD": {
           "type": "collapsible_tab",
+          "disabled": true,
           "settings": {
             "heading": "Wymiary",
             "heading_font_size_desktop": 13,
@@ -222,6 +224,7 @@
         },
         "collapsible_tab_iJTc83": {
           "type": "collapsible_tab",
+          "disabled": true,
           "settings": {
             "heading": "Zwroty i wymiany",
             "heading_font_size_desktop": 13,
