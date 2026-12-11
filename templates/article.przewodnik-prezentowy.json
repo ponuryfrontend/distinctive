@@ -312,9 +312,18 @@
         "disable_bottom_spacing": false
       }
     },
+    "blog_content_Mjk78r": {
+      "type": "blog-content",
+      "name": "Blog content",
+      "settings": {
+        "html": "<h2 dir=\"ltr\">Pakowanie i wysyłka</h2>\n<p dir=\"ltr\">Jeśli zamawiasz ubrania na prezent, sprawdź w sklepie ostatni termin zamówień z dostawą przed świętami i zamów z kilkudniowym zapasem. W okresie przedświątecznym firmy kurierskie pracują pod dużym obciążeniem. Jeśli termin już minął, wybierz kartę podarunkową, która dotrze w kilka minut.</p>\n<h2 dir=\"ltr\">Podsumowanie</h2>\n<p dir=\"ltr\">Najlepszy prezent dla kobiety to rzecz w jej stylu, w jej rozmiarze i na okazję, która właśnie się zbliża. Gdy nie znasz rozmiaru, postaw na balaclavę albo kartę podarunkową. Gdy znasz jej styl i rozmiar, wybierz sweter, sukienkę albo zestaw na sylwestra. Gdy zostało niewiele czasu, wyślij e-kartę z osobistymi życzeniami. Każdy z tych prezentów zostanie w jej szafie na dłużej niż do Nowego Roku.</p>\n<h2 dir=\"ltr\">FAQ: prezent od Nudyess</h2>\n<h3 dir=\"ltr\">Jaki prezent dla kobiety, gdy nie znam jej rozmiaru?</h3>\n<p dir=\"ltr\">Najbezpieczniejsze są prezenty bez rozmiaru: wiązana balaclava albo karta podarunkowa. Dobrym wyborem jest też luźny sweter, przy którym różnica rozmiaru jest mniej odczuwalna.</p>\n<h3 dir=\"ltr\">Jak działa karta podarunkowa Nudyess?</h3>\n<p dir=\"ltr\">To e-karta o wartości od 100 do 900 zł. Kod przychodzi mailem po opłaceniu zamówienia i można go od razu przesłać obdarowanej razem z życzeniami. Karta jest ważna 6 miesięcy i realizuje się ją w sklepie internetowym.</p>\n<h3 dir=\"ltr\">Czy kartę podarunkową można wysłać bezpośrednio do obdarowanej?</h3>\n<p dir=\"ltr\">Tak. Przy zakupie zaznacz opcję wysłania karty jako prezent i podaj imię, adres e-mail obdarowanej oraz życzenia do 200 znaków.</p>\n<h3 dir=\"ltr\">Czy karta podarunkowa zdąży na święta?</h3>\n<p dir=\"ltr\">Tak. To karta elektroniczna, więc kod przychodzi mailem zaraz po opłaceniu zamówienia, nawet w Wigilię.</p>\n<h3 dir=\"ltr\">Czy balaclava to dobry prezent?</h3>\n<p dir=\"ltr\">Tak, szczególnie dla kobiety, która marznie albo nie lubi czapek. Wiązana balaclava nie ma rozmiaru, pasuje do każdego płaszcza i nie niszczy fryzury.</p>\n<h3 dir=\"ltr\">Jaki prezent dla kobiety na sylwestra?</h3>\n<p dir=\"ltr\">Elegancki top lub body, na przykład z dekoltem w szpic albo z siateczki, albo szerokie spodnie z płynnej wiskozy. Dane przed świętami od razu przydadzą się na sylwestrowy wieczór.</p>\n<h3 dir=\"ltr\">Jakie rozmiary mają ubrania Nudyess?</h3>\n<p dir=\"ltr\">Dwa: XS/S i M/L. Obwody biustu, talii i bioder dla obu rozmiarów znajdziesz w tabeli rozmiarów.</p>",
+        "narrow_width": true,
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": false
+      }
+    },
     "featured_collection_YgXKpA": {
       "type": "featured-collection",
-      "disabled": true,
       "name": "Featured collection",
       "settings": {
         "heading": "Odkryj nasze spodnie",
@@ -326,127 +335,6 @@
         "show_view_all": true,
         "mobile_swipe": false,
         "show_progress_bar": false,
-        "disable_top_spacing": false,
-        "disable_bottom_spacing": false
-      }
-    },
-    "featured_collection_c33q39": {
-      "type": "featured-collection",
-      "disabled": true,
-      "name": "Featured collection",
-      "settings": {
-        "heading": "Odkryj nasze topy",
-        "description": "<p>Sprawdź nasze eleganckie topy, które przydadzą się nie tylko podczas na sylwestrowej nocy, ale będą pasować do pracy i innych wyjątkowych wydarzeń rodzinnych.</p>",
-        "collection": "topy",
-        "display_type": "grid",
-        "product_limit": 4,
-        "columns_desktop": 4,
-        "show_view_all": true,
-        "mobile_swipe": false,
-        "show_progress_bar": false,
-        "disable_top_spacing": false,
-        "disable_bottom_spacing": false
-      }
-    },
-    "collapsible_content_fG9Htt": {
-      "type": "collapsible-content",
-      "blocks": {
-        "collapsible_tab_9WhFgd": {
-          "type": "collapsible_tab",
-          "settings": {
-            "heading": "Co założyć na sylwestra zamiast sukienki?",
-            "open": true,
-            "content": "<p>Dopasowane body albo elegancki top z wieczorowym detalem, na przykład dekoltem w szpic, odkrytymi plecami lub transparentnymi rękawami, w zestawie z szerokimi spodniami albo spódnicą. Taki zestaw wygląda równie elegancko jak sukienka, a jest wygodniejszy w tańcu.</p>",
-            "page": "",
-            "custom_liquid": ""
-          }
-        },
-        "collapsible_tab_PWfVLw": {
-          "type": "collapsible_tab",
-          "settings": {
-            "heading": "Body czy top na sylwestra?",
-            "open": true,
-            "content": "<p>Body zostaje na miejscu przez całą noc i daje gładką linię w talii pod spodniami z wysokim stanem. Top jest wygodniejszy w toalecie i można go nosić na wierzch. Wybierz body, jeśli dużo tańczysz, a top, jeśli liczy się swoboda.</p>",
-            "page": "",
-            "custom_liquid": ""
-          }
-        },
-        "collapsible_tab_FFtUx6": {
-          "type": "collapsible_tab",
-          "settings": {
-            "heading": "Jakie spodnie na sylwestra?",
-            "open": true,
-            "content": "<p>Szerokie, z prostymi nogawkami, z płynnego materiału, takiego jak wiskoza. Dopasowana góra i szeroki dół tworzą elegancką proporcję. Do wysokich obcasów wybierz wersję wydłużoną, która schowa but.</p>",
-            "page": "",
-            "custom_liquid": ""
-          }
-        },
-        "collapsible_tab_Ub9nER": {
-          "type": "collapsible_tab",
-          "settings": {
-            "heading": "Jak stworzyć efekt kombinezonu bez kombinezonu?",
-            "open": true,
-            "content": "<p>Połącz top i spodnie z tej samej tkaniny w tym samym kolorze. Z daleka wyglądają jak jednoczęściowy kombinezon, a w toalecie nie musisz zdejmować wszystkiego przez ramiona.</p>",
-            "page": "",
-            "custom_liquid": ""
-          }
-        },
-        "collapsible_tab_UdgPpM": {
-          "type": "collapsible_tab",
-          "settings": {
-            "heading": "Jaka spódnica na sylwestra?",
-            "open": true,
-            "content": "<p>Ołówkowa midi za kolano z rozcięciem na kolację, drapowana mini na imprezę, a koronkowa midi w komplecie z bluzką na bal. Do mini wybierz kryjące rajstopy i kozaki.</p>",
-            "page": "",
-            "custom_liquid": ""
-          }
-        },
-        "collapsible_tab_iTfwE3": {
-          "type": "collapsible_tab",
-          "settings": {
-            "heading": "Co założyć pod koronkowy komplet?",
-            "open": true,
-            "content": "<p>Gładkie, kryjące body albo bieliznę w kolorze skóry. Koronka jest półprzezroczysta, więc warstwa pod spodem decyduje o tym, jak elegancko wygląda całość.</p>",
-            "page": "",
-            "custom_liquid": ""
-          }
-        },
-        "collapsible_tab_nYxxcf": {
-          "type": "collapsible_tab",
-          "settings": {
-            "heading": "Czy body z siateczki pasuje na sylwestra?",
-            "open": true,
-            "content": "<p>Tak, to jedna z najlepszych okazji na transparentność. Połącz je z kryjącymi, matowymi spodniami lub spódnicą i przed wyjściem zrób zdjęcie z fleszem.</p>",
-            "page": "",
-            "custom_liquid": ""
-          }
-        },
-        "collapsible_tab_UzHA6k": {
-          "type": "collapsible_tab",
-          "settings": {
-            "heading": "Jak nie zmarznąć o północy?",
-            "open": true,
-            "content": "<p>Wybierz górę z długim rękawem albo zabierz szal, pod spodnie załóż cienkie rajstopy, a na wierzch długi wełniany płaszcz. Do spódnicy midi sprawdzą się kozaki do kolana.</p>",
-            "page": "",
-            "custom_liquid": ""
-          }
-        }
-      },
-      "block_order": [
-        "collapsible_tab_9WhFgd",
-        "collapsible_tab_PWfVLw",
-        "collapsible_tab_FFtUx6",
-        "collapsible_tab_Ub9nER",
-        "collapsible_tab_UdgPpM",
-        "collapsible_tab_iTfwE3",
-        "collapsible_tab_nYxxcf",
-        "collapsible_tab_UzHA6k"
-      ],
-      "name": "Collapsible content",
-      "settings": {
-        "heading": "|FAQ: kolekcja NINETIES MUSE:|",
-        "description": "",
-        "uppercase_heading": true,
         "disable_top_spacing": false,
         "disable_bottom_spacing": false
       }
@@ -508,9 +396,8 @@
     "featured_collection_jT7hqK",
     "blog_content_9kDXkK",
     "featured_product_JdCtmV",
+    "blog_content_Mjk78r",
     "featured_collection_YgXKpA",
-    "featured_collection_c33q39",
-    "collapsible_content_fG9Htt",
     "blog_footer_dm3wTw",
     "breadcrumbs_Tj7iPe",
     "spacer_gtBBpY"
