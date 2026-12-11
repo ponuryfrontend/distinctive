@@ -26,6 +26,30 @@
     },
     "product-grid": {
       "type": "main-collection-product-grid",
+      "blocks": {
+        "promotion_kXDKHj": {
+          "type": "promotion",
+          "settings": {
+            "promotion_collection": "",
+            "promotion_position": 1,
+            "promotion_width": "1",
+            "image": "shopify://shop_images/karta-podarunkowa.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "SPRAWDŹ",
+            "link": "shopify://products/karta-podarunkowa",
+            "use_text_button": true,
+            "block_link": "shopify://products/karta-podarunkowa",
+            "content_position": "bottom-center",
+            "text_alignment": "center",
+            "overlay_color": "#000000",
+            "overlay_opacity": 0
+          }
+        }
+      },
+      "block_order": [
+        "promotion_kXDKHj"
+      ],
       "settings": {
         "products_per_page": 16,
         "columns_desktop": 4,
