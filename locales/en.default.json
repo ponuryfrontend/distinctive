@@ -1248,6 +1248,12 @@
             "many": "Enter at least %{count} characters."
           }
         }
+      },
+      "wallets": {
+        "first_shipment_shipping_option": {
+          "few": "First shipments: {{options}}",
+          "many": "First shipments: {{options}}"
+        }
       }
     },
     "notices": {
