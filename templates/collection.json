@@ -38,7 +38,7 @@
             "text": "",
             "link_label": "SPRAWDŹ",
             "link": "shopify://products/karta-podarunkowa",
-            "use_text_button": true,
+            "use_text_button": false,
             "block_link": "shopify://products/karta-podarunkowa",
             "content_position": "bottom-center",
             "text_alignment": "center",
