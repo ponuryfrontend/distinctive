@@ -1224,6 +1224,12 @@
             "many": "Geben Sie mindestens %{count} Zeichen ein."
           }
         }
+      },
+      "wallets": {
+        "first_shipment_shipping_option": {
+          "few": "Erste Lieferungen: {{options}}",
+          "many": "Erste Lieferungen: {{options}}"
+        }
       }
     },
     "notices": {
