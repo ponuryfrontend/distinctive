@@ -892,6 +892,24 @@
           "first_cycles": {
             "few": "First %{count} payments after %{total_price}",
             "many": "First %{count} payments after %{total_price}"
+          },
+          "following_cycles_by_interval": {
+            "week": {
+              "few": ", then %{total_price} every %{count} weeks",
+              "many": ", then %{total_price} every %{count} weeks"
+            },
+            "year": {
+              "few": ", then %{total_price} every %{count} years",
+              "many": ", then %{total_price} every %{count} years"
+            },
+            "month": {
+              "few": ", then %{total_price} every %{count} months",
+              "many": ", then %{total_price} every %{count} months"
+            },
+            "day": {
+              "few": ", then %{total_price} every %{count} days",
+              "many": ", then %{total_price} every %{count} days"
+            }
           }
         },
         "recurring_total_intervals": {
@@ -916,6 +934,24 @@
           "first_cycles": {
             "few": ", then %{count} payments at %{total_price}",
             "many": ", then %{count} payments at %{total_price}"
+          }
+        },
+        "recurring_totals_by_interval": {
+          "day": {
+            "few": "%{total_price} every %{count} days",
+            "many": "%{total_price} every %{count} days"
+          },
+          "week": {
+            "few": "%{total_price} every %{count} weeks",
+            "many": "%{total_price} every %{count} weeks"
+          },
+          "year": {
+            "few": "%{total_price} every %{count} years",
+            "many": "%{total_price} every %{count} years"
+          },
+          "month": {
+            "few": "%{total_price} every %{count} months",
+            "many": "%{total_price} every %{count} months"
           }
         }
       },
@@ -1354,7 +1390,8 @@
           "few": "{{count}} items",
           "many": "{{count}} items"
         }
-      }
+      },
+      "manage_accessiblity_label": "Manage order {{orderId}}"
     },
     "order_details": {
       "image_gallery": {
@@ -1381,7 +1418,25 @@
           "many": "The order has been updated {{count}} times"
         }
       },
-      "subtotal": "Total amount"
+      "subtotal": "Total amount",
+      "due_after_checkout": {
+        "day": {
+          "few": "Paid {{count}} days after completing the purchase",
+          "many": "Paid {{count}} days after completing the purchase"
+        },
+        "week": {
+          "few": "Paid {{count}} weeks after completing the purchase",
+          "many": "Paid {{count}} weeks after completing the purchase"
+        },
+        "month": {
+          "few": "Paid {{count}} months after completing the purchase",
+          "many": "Paid {{count}} months after completing the purchase"
+        },
+        "year": {
+          "few": "Paid {{count}} years after completing the purchase",
+          "many": "Paid {{count}} years after completing the purchase"
+        }
+      }
     },
     "B2B": {
       "orders": {
@@ -1408,6 +1463,30 @@
             "banner_overdue_for_single_fulfillment": {
               "few": "Payment {{amount}} is {{count}} days overdue. {{link}}",
               "many": "Payment {{amount}} is {{count}} days overdue. {{link}}"
+            }
+          },
+          "draft": {
+            "submitted": {
+              "balance": {
+                "due_after_checkout": {
+                  "day": {
+                    "few": "The balance should be paid {{count}} days after completing the purchase.",
+                    "many": "The balance should be paid {{count}} days after completing the purchase."
+                  },
+                  "week": {
+                    "few": "The balance should be paid {{count}} weeks after completing the purchase.",
+                    "many": "The balance is due {{count}} weeks after completing the purchase."
+                  },
+                  "month": {
+                    "few": "The balance is due {{count}} months after completing the purchase.",
+                    "many": "The balance is due {{count}} months after completing the purchase."
+                  },
+                  "year": {
+                    "few": "The balance is due {{count}} years after the purchase.",
+                    "many": "The balance is due {{count}} years after the purchase."
+                  }
+                }
+              }
             }
           }
         }
