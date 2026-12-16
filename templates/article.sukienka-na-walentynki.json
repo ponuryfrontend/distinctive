@@ -165,7 +165,7 @@
       "type": "blog-content",
       "name": "Blog content",
       "settings": {
-        "html": "<h2 dir=\"ltr\"><span style=\"color: #301C18;\">Gotowe stylizacje na sylwestra</span></h2>\n\n<div style=\"display: block; width: 100%; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 20px 0;\" role=\"region\" aria-label=\"Gotowe stylizacje na sylwestra\" tabindex=\"0\">\n  <table style=\"width: 100%; min-width: 700px; border-collapse: collapse; table-layout: auto; color: #301C18; font-family: inherit; font-size: 14px !important; line-height: 1.5; margin: 0;\">\n    <thead>\n      <tr>\n        <th scope=\"col\" style=\"border: 1px solid #D9CDCA; padding: 10px; text-align: left; background-color: #F5F0ED; width: 25%; font-size: 14px !important; line-height: 1.5 !important;\">Zestaw</th>\n        <th scope=\"col\" style=\"border: 1px solid #D9CDCA; padding: 10px; text-align: left; background-color: #F5F0ED; width: 22%; font-size: 14px !important; line-height: 1.5 !important;\">Charakter</th>\n        <th scope=\"col\" style=\"border: 1px solid #D9CDCA; padding: 10px; text-align: left; background-color: #F5F0ED; width: 23%; font-size: 14px !important; line-height: 1.5 !important;\">Gdzie sprawdzi się najlepiej</th>\n        <th scope=\"col\" style=\"border: 1px solid #D9CDCA; padding: 10px; text-align: left; background-color: #F5F0ED; width: 30%; font-size: 14px !important; line-height: 1.5 !important;\">Dodatki</th>\n      </tr>\n    </thead>\n    <tbody>\n      <tr>\n        <td style=\"border: 1px solid #D9CDCA; padding: 10px; font-size: 14px !important; line-height: 1.5 !important;\">Nisha + Mundo w tym samym kolorze</td>\n        <td style=\"border: 1px solid #D9CDCA; padding: 10px; font-size: 14px !important; line-height: 1.5 !important;\">Efekt kombinezonu, lata 90.</td>\n        <td style=\"border: 1px solid #D9CDCA; padding: 10px; font-size: 14px !important; line-height: 1.5 !important;\">Kolacja, bal, restauracja</td>\n        <td style=\"border: 1px solid #D9CDCA; padding: 10px; font-size: 14px !important; line-height: 1.5 !important;\">Szpilki, duże złote kolczyki, mała torebka</td>\n      </tr>\n      <tr>\n        <td style=\"border: 1px solid #D9CDCA; padding: 10px; font-size: 14px !important; line-height: 1.5 !important;\">Encore + Mundo czarne</td>\n        <td style=\"border: 1px solid #D9CDCA; padding: 10px; font-size: 14px !important; line-height: 1.5 !important;\">Monochrom, odkryte plecy w ruchu</td>\n        <td style=\"border: 1px solid #D9CDCA; padding: 10px; font-size: 14px !important; line-height: 1.5 !important;\">Domówka, impreza z tańcami</td>\n        <td style=\"border: 1px solid #D9CDCA; padding: 10px; font-size: 14px !important; line-height: 1.5 !important;\">Botki na słupku, jeden błyszczący dodatek</td>\n      </tr>\n      <tr>\n        <td style=\"border: 1px solid #D9CDCA; padding: 10px; font-size: 14px !important; line-height: 1.5 !important;\">Praya + Mundo czerwone lub burgundowe</td>\n        <td style=\"border: 1px solid #D9CDCA; padding: 10px; font-size: 14px !important; line-height: 1.5 !important;\">Odważnie, odkryte ramiona</td>\n        <td style=\"border: 1px solid #D9CDCA; padding: 10px; font-size: 14px !important; line-height: 1.5 !important;\">Sylwester w ciepłej sali</td>\n        <td style=\"border: 1px solid #D9CDCA; padding: 10px; font-size: 14px !important; line-height: 1.5 !important;\">Sandałki na obcasie, płaszcz i szal na drogę</td>\n      </tr>\n      <tr>\n        <td style=\"border: 1px solid #D9CDCA; padding: 10px; font-size: 14px !important; line-height: 1.5 !important;\">Chalet lub Amour + Mundo czarne</td>\n        <td style=\"border: 1px solid #D9CDCA; padding: 10px; font-size: 14px !important; line-height: 1.5 !important;\">Transparentność na jedną noc</td>\n        <td style=\"border: 1px solid #D9CDCA; padding: 10px; font-size: 14px !important; line-height: 1.5 !important;\">Klub, koncert, impreza w mieście</td>\n        <td style=\"border: 1px solid #D9CDCA; padding: 10px; font-size: 14px !important; line-height: 1.5 !important;\">Kryjący dół, minimalna biżuteria, test z fleszem</td>\n      </tr>\n      <tr>\n        <td style=\"border: 1px solid #D9CDCA; padding: 10px; font-size: 14px !important; line-height: 1.5 !important;\">Talika + Dancing</td>\n        <td style=\"border: 1px solid #D9CDCA; padding: 10px; font-size: 14px !important; line-height: 1.5 !important;\">Krótko i wieczorowo</td>\n        <td style=\"border: 1px solid #D9CDCA; padding: 10px; font-size: 14px !important; line-height: 1.5 !important;\">Klub, domówka</td>\n        <td style=\"border: 1px solid #D9CDCA; padding: 10px; font-size: 14px !important; line-height: 1.5 !important;\">Kryjące rajstopy, kozaki do kolana</td>\n      </tr>\n      <tr>\n        <td style=\"border: 1px solid #D9CDCA; padding: 10px; font-size: 14px !important; line-height: 1.5 !important;\">Komplet Gypsy + body pod spodem</td>\n        <td style=\"border: 1px solid #D9CDCA; padding: 10px; font-size: 14px !important; line-height: 1.5 !important;\">Najbardziej odświętnie</td>\n        <td style=\"border: 1px solid #D9CDCA; padding: 10px; font-size: 14px !important; line-height: 1.5 !important;\">Bal, gala, uroczysta kolacja</td>\n        <td style=\"border: 1px solid #D9CDCA; padding: 10px; font-size: 14px !important; line-height: 1.5 !important;\">Złota biżuteria, czółenka, bez dodatkowego błysku</td>\n      </tr>\n      <tr>\n        <td style=\"border: 1px solid #D9CDCA; padding: 10px; font-size: 14px !important; line-height: 1.5 !important;\">Encore + Tremity</td>\n        <td style=\"border: 1px solid #D9CDCA; padding: 10px; font-size: 14px !important; line-height: 1.5 !important;\">Klasyczna elegancja</td>\n        <td style=\"border: 1px solid #D9CDCA; padding: 10px; font-size: 14px !important; line-height: 1.5 !important;\">Kolacja, teatr</td>\n        <td style=\"border: 1px solid #D9CDCA; padding: 10px; font-size: 14px !important; line-height: 1.5 !important;\">Czółenka lub kozaki, rajstopy 20 den</td>\n      </tr>\n    </tbody>\n  </table>\n</div>\n\n<h2 dir=\"ltr\"><span style=\"color: #301C18;\">Błysk w jednym miejscu: zasada dodatków</span></h2>\n\n<p dir=\"ltr\"><span style=\"color: #301C18;\">Sylwester kusi cekinami, lureksem i metalicznymi tkaninami. Przy gładkich, matowych lub delikatnie połyskujących ubraniach najlepiej działa zasada: <strong>jeden błyszczący element w stylizacji</strong>. Duże kolczyki, torebka z cekinami, buty w kolorze srebra albo złota, a w przypadku kompletu Gypsy sama koronka z lureksem. Dwa, trzy błyszczące elementy naraz konkurują ze sobą. Jeden wygląda jak przemyślany wybór.</span></p>\n\n<p dir=\"ltr\"><span style=\"color: #301C18;\">Kolory nowej kolekcji pomagają w tym naturalnie. Burgund, czekolada i czerwień są same w sobie odświętne, więc do nich wystarczy złota biżuteria. Czerń zostawia więcej miejsca na mocny dodatek.</span></p>\n\n<h2 dir=\"ltr\"><span style=\"color: #301C18;\">Buty i rajstopy</span></h2>\n\n<h3 dir=\"ltr\"><span style=\"color: #301C18;\">Do szerokich spodni</span></h3>\n\n<p>Mundo w wersji wydłużonej najlepiej wygląda z obcasem, który schowa się pod nogawką: szpilką, słupkiem albo platformą. Jak dobrać długość nogawki do butów i wzrostu, wyjaśniamy w poradniku o tym, <a href=\"https://nudyess.com/blogs/aktualnosci/spodnie-z-szeroka-nogawka-jaka-dlugosc\">jak dobrać długość spodni z szeroką nogawką</a>.\n\n</p><p dir=\"ltr\"><span style=\"color: #301C18;\">Wersja standardowa i spodnie Canvas pokazują więcej buta, więc sprawdzą się botki na stabilnym obcasie, które przetrwają całą noc i spacer po mokrym chodniku. Pod spodnie załóż cienkie rajstopy. Nikt ich nie zobaczy, a o północy na mrozie robią ogromną różnicę.</span></p>\n\n<h3 dir=\"ltr\"><span style=\"color: #301C18;\">Do spódnic</span></h3>\n\n<p dir=\"ltr\"><span style=\"color: #301C18;\">Do spódnicy midi kozaki do kolana schowane pod materiałem albo czółenka z cienkimi rajstopami. Do mini kryjące, matowe rajstopy i botki lub kozaki. Pod body i topy z siateczki wybieraj rajstopy kryjące i matowe. Kabaretki do siateczki to już dwa transparentne elementy naraz.</span></p>\n\n<h2 dir=\"ltr\"><span style=\"color: #301C18;\">O północy na mrozie: okrycie i warstwy</span></h2>\n\n<p dir=\"ltr\"><span style=\"color: #301C18;\">– <strong>Długi, prosty płaszcz</strong> z wełny do łydki lub kostki pasuje i do szerokich spodni, i do spódnicy midi. Puchowa kurtka do pasa przy spódnicy midi zaburza proporcje.</span></p>\n\n<p dir=\"ltr\"><span style=\"color: #301C18;\">– <strong>Weź szal albo komin.</strong> Topy z odkrytymi ramionami, dekolt w szpic i odkryte plecy zostawiają szyję pod płaszczem bez ochrony.</span></p>\n\n<p dir=\"ltr\"><span style=\"color: #301C18;\">– <strong>Cienkie rajstopy pod spodnie.</strong> Niewidoczne, a podczas oglądania fajerwerków różnica jest ogromna.</span></p>\n\n<p dir=\"ltr\"><span style=\"color: #301C18;\">– <strong>Długie rękawy to sprzymierzeniec.</strong> Encore, Amour, Nisha, Talika, Amal i longsleeve z modalu mają długie rękawy, więc pod płaszczem ręce są osłonięte.</span></p>",
+        "html": "<p><meta charset=\"utf-8\"><meta charset=\"utf-8\"></p>\n<h2 dir=\"ltr\"><span>Podsumowanie</span></h2>\n<p dir=\"ltr\"><span>Gdy nie wiesz, dokąd idziesz, </span><span>wybierz czarną, dopasowaną sukienkę midi z miękkiej dzianiny i jednym ciekawym detalem, a do niej marynarkę lub płaszcz, kozaki na stabilnym obcasie i jedną mocną biżuterię</span><span>. Gdy znasz plan, dobierz długość do miejsca: mini do kina i baru, midi do restauracji i na spacer, maxi do teatru. I przede wszystkim wybierz sukienkę, w której czujesz się sobą. To jest najlepszy walentynkowy dodatek.</span></p>\n<h2 dir=\"ltr\"><span>FAQ: sukienka na walentynkową randkę</span></h2>\n<h3 dir=\"ltr\"><span>Jaką sukienkę założyć na randkę-niespodziankę?</span></h3>\n<p dir=\"ltr\"><span>Najbezpieczniejsza jest czarna, dopasowana sukienka midi z miękkiej dzianiny i jednym detalem, na przykład ciekawym dekoltem. Pasuje do restauracji, teatru, kina i baru, a z marynarką, płaszczem i kozakami dopasujesz ją do każdego miejsca.</span></p>\n<h3 dir=\"ltr\"><span>Jaka sukienka na randkę w restauracji?</span></h3>\n<p dir=\"ltr\"><span>Dopasowana sukienka midi lub do kolan z ładnym dekoltem albo rękawem, bo przy stole widać głównie górę. Wybierz dzianinę, która nie gniecie się przy siedzeniu.</span></p>\n<h3 dir=\"ltr\"><span>Jaka sukienka do teatru na randkę?</span></h3>\n<p dir=\"ltr\"><span>Elegancka sukienka midi albo maxi w spokojnym kolorze, z materiału, który nie szeleści. Długie rękawy przydadzą się w chłodniejszej sali.</span></p>\n<h3 dir=\"ltr\"><span>Co założyć na randkę w kinie?</span></h3>\n<p dir=\"ltr\"><span>Wygodną sukienkę, która nie uciska na siedząco, na przykład krótszą z luźną górą, z kryjącymi rajstopami. Weź marynarkę albo sweter, bo w kinie bywa chłodno.</span></p>\n<h3 dir=\"ltr\"><span>Jaka długość sukienki na Walentynki?</span></h3>\n<p dir=\"ltr\"><span>Midi jest najbardziej uniwersalna i pasuje do każdego miejsca. Mini sprawdzi się w kinie i barze, a maxi w teatrze i na uroczystej kolacji.</span></p>\n<h3 dir=\"ltr\"><span>Co założyć na walentynkową randkę zimą?</span></h3>\n<p dir=\"ltr\"><span>Sukienkę midi z długim rękawem, kryjące rajstopy, kozaki na stabilnym obcasie i długi płaszcz. Na spacer zamiast czapki możesz założyć wiązaną balaclavę, która nie zniszczy fryzury.</span></p>\n<h3 dir=\"ltr\"><span>Jak dowiedzieć się, gdzie idziemy, nie psując niespodzianki?</span></h3>\n<p dir=\"ltr\"><span>Zapytaj o szczegóły, które nie zdradzają miejsca: czy będziecie dużo chodzić, czy ubrać się elegancko, czy wygodnie, i czy spędzicie wieczór w środku, czy na zewnątrz.</span></p>",
         "narrow_width": true,
         "disable_top_spacing": false,
         "disable_bottom_spacing": false
@@ -204,119 +204,6 @@
         "image": "shopify://shop_images/desktop-banner-hero-modelka-w-koronce.jpg",
         "image_mobile": "shopify://shop_images/mobile-banner-hero-modelka-w-koronce.jpg",
         "full_width": true,
-        "disable_top_spacing": false,
-        "disable_bottom_spacing": true
-      }
-    },
-    "blog_content_eXQFXf": {
-      "type": "blog-content",
-      "name": "Blog content",
-      "settings": {
-        "html": "<h2 dir=\"ltr\"><span style=\"color: #301C18;\">Sylwester w różnych miejscach</span></h2>\n\n<h3 dir=\"ltr\"><span style=\"color: #301C18;\">Domówka</span></h3>\n\n<p dir=\"ltr\"><span style=\"color: #301C18;\">Najwięcej swobody i ruchu. Encore lub Talika z czarnymi Mundo albo Canvas, botki na niskim obcasie, mocniejsza biżuteria. W mieszkaniu bywa bardzo ciepło, więc Praya z odkrytymi ramionami sprawdzi się tu doskonale.</span></p>\n\n<h3 dir=\"ltr\"><span style=\"color: #301C18;\">Restauracja lub kolacja</span></h3>\n\n<p dir=\"ltr\"><span style=\"color: #301C18;\">Przez większość wieczoru siedzisz, więc liczy się góra. Nisha albo Talika z Mundo w tym samym kolorze, kolczyki jako główny dodatek.</span></p>\n\n<h3 dir=\"ltr\"><span style=\"color: #301C18;\">Klub lub impreza w mieście</span></h3>\n\n<p dir=\"ltr\"><span style=\"color: #301C18;\">Spodnie zamiast spódnicy albo krótka Dancing z kozakami, wygodne buty i mała torebka na długim pasku. To najlepsza okazja na body Chalet, Amour albo top Amal.</span></p>\n\n<h3 dir=\"ltr\"><span style=\"color: #301C18;\">Bal lub uroczysta gala</span></h3>\n\n<p dir=\"ltr\"><span style=\"color: #301C18;\">Koronkowy komplet Gypsy albo Nisha z Mundo w wersji wydłużonej i szpilkami. Jeśli dress code wymaga długiej sukni, wybierz najbardziej formalny zestaw z długimi nogawkami lub spódnicą midi.</span></p>\n\n<h3 dir=\"ltr\"><span style=\"color: #301C18;\">Sylwester w górach</span></h3>\n\n<p dir=\"ltr\"><span style=\"color: #301C18;\">Ciepło na sali, mróz na zewnątrz. Body lub top z długim rękawem, szerokie spodnie z rajstopami pod spodem, śniegowce na dojście i lżejsze buty na zmianę w torbie.</span></p>\n\n<h2 dir=\"ltr\"><span style=\"color: #301C18;\">Sprawdź to dzień wcześniej</span></h2>\n\n<p dir=\"ltr\"><span style=\"color: #301C18;\">– <strong>Usiądź na dziesięć minut.</strong> Sprawdź, czy body nie ciągnie w ramionach, czy top nie podjeżdża, czy spódnica nie jest za krótka przy siadaniu. O wygodzie body przez wiele godzin piszemy w tekście <a href=\"https://nudyess.com/blogs/aktualnosci/czy-body-jest-wygodne\">czy body jest wygodne na cały dzień</a>.</span></p>\n\n<p dir=\"ltr\"><span style=\"color: #301C18;\">– <strong>Zatańcz przy jednej piosence.</strong> Unieś ręce, obróć się, schyl się. Top z odkrytymi ramionami i bielizna pod odkrytymi plecami nie powinny się przesunąć.</span></p>\n\n<p dir=\"ltr\"><span style=\"color: #301C18;\">– <strong>Zrób zdjęcie z fleszem z przodu i z tyłu,</strong> szczególnie przy siateczce i koronce.</span></p>\n\n<p dir=\"ltr\"><span style=\"color: #301C18;\">Jeśli wahasz się, który materiał wybrać na długą noc w ciepłej sali, zajrzyj do przewodnika <a href=\"https://nudyess.com/blogs/aktualnosci/z-jakiego-materialu-body\">z jakiego materiału wybrać body</a>.</span></p>\n\n<h2 dir=\"ltr\"><span style=\"color: #301C18;\">Podsumowanie</span></h2>\n\n<p dir=\"ltr\"><span style=\"color: #301C18;\">Sylwester bez sukienki to nie kompromis, tylko inny pomysł na elegancję. <strong>Dopasowane body albo top z wieczorowym detalem, szerokie spodnie albo spódnica, jeden błyszczący dodatek i przemyślane okrycie na północ.</strong> Taki zestaw wygląda dobrze przy stole, w tańcu i na zdjęciach, a po Nowym Roku nie ląduje na dnie szafy, tylko dalej pracuje w Twojej garderobie, częściami i w całości.</span></p>",
-        "narrow_width": true,
-        "disable_top_spacing": false,
-        "disable_bottom_spacing": false
-      }
-    },
-    "collapsible_content_fG9Htt": {
-      "type": "collapsible-content",
-      "blocks": {
-        "collapsible_tab_9WhFgd": {
-          "type": "collapsible_tab",
-          "settings": {
-            "heading": "Co założyć na sylwestra zamiast sukienki?",
-            "open": true,
-            "content": "<p>Dopasowane body albo elegancki top z wieczorowym detalem, na przykład dekoltem w szpic, odkrytymi plecami lub transparentnymi rękawami, w zestawie z szerokimi spodniami albo spódnicą. Taki zestaw wygląda równie elegancko jak sukienka, a jest wygodniejszy w tańcu.</p>",
-            "page": "",
-            "custom_liquid": ""
-          }
-        },
-        "collapsible_tab_PWfVLw": {
-          "type": "collapsible_tab",
-          "settings": {
-            "heading": "Body czy top na sylwestra?",
-            "open": true,
-            "content": "<p>Body zostaje na miejscu przez całą noc i daje gładką linię w talii pod spodniami z wysokim stanem. Top jest wygodniejszy w toalecie i można go nosić na wierzch. Wybierz body, jeśli dużo tańczysz, a top, jeśli liczy się swoboda.</p>",
-            "page": "",
-            "custom_liquid": ""
-          }
-        },
-        "collapsible_tab_FFtUx6": {
-          "type": "collapsible_tab",
-          "settings": {
-            "heading": "Jakie spodnie na sylwestra?",
-            "open": true,
-            "content": "<p>Szerokie, z prostymi nogawkami, z płynnego materiału, takiego jak wiskoza. Dopasowana góra i szeroki dół tworzą elegancką proporcję. Do wysokich obcasów wybierz wersję wydłużoną, która schowa but.</p>",
-            "page": "",
-            "custom_liquid": ""
-          }
-        },
-        "collapsible_tab_Ub9nER": {
-          "type": "collapsible_tab",
-          "settings": {
-            "heading": "Jak stworzyć efekt kombinezonu bez kombinezonu?",
-            "open": true,
-            "content": "<p>Połącz top i spodnie z tej samej tkaniny w tym samym kolorze. Z daleka wyglądają jak jednoczęściowy kombinezon, a w toalecie nie musisz zdejmować wszystkiego przez ramiona.</p>",
-            "page": "",
-            "custom_liquid": ""
-          }
-        },
-        "collapsible_tab_UdgPpM": {
-          "type": "collapsible_tab",
-          "settings": {
-            "heading": "Jaka spódnica na sylwestra?",
-            "open": true,
-            "content": "<p>Ołówkowa midi za kolano z rozcięciem na kolację, drapowana mini na imprezę, a koronkowa midi w komplecie z bluzką na bal. Do mini wybierz kryjące rajstopy i kozaki.</p>",
-            "page": "",
-            "custom_liquid": ""
-          }
-        },
-        "collapsible_tab_iTfwE3": {
-          "type": "collapsible_tab",
-          "settings": {
-            "heading": "Co założyć pod koronkowy komplet?",
-            "open": true,
-            "content": "<p>Gładkie, kryjące body albo bieliznę w kolorze skóry. Koronka jest półprzezroczysta, więc warstwa pod spodem decyduje o tym, jak elegancko wygląda całość.</p>",
-            "page": "",
-            "custom_liquid": ""
-          }
-        },
-        "collapsible_tab_nYxxcf": {
-          "type": "collapsible_tab",
-          "settings": {
-            "heading": "Czy body z siateczki pasuje na sylwestra?",
-            "open": true,
-            "content": "<p>Tak, to jedna z najlepszych okazji na transparentność. Połącz je z kryjącymi, matowymi spodniami lub spódnicą i przed wyjściem zrób zdjęcie z fleszem.</p>",
-            "page": "",
-            "custom_liquid": ""
-          }
-        },
-        "collapsible_tab_UzHA6k": {
-          "type": "collapsible_tab",
-          "settings": {
-            "heading": "Jak nie zmarznąć o północy?",
-            "open": true,
-            "content": "<p>Wybierz górę z długim rękawem albo zabierz szal, pod spodnie załóż cienkie rajstopy, a na wierzch długi wełniany płaszcz. Do spódnicy midi sprawdzą się kozaki do kolana.</p>",
-            "page": "",
-            "custom_liquid": ""
-          }
-        }
-      },
-      "block_order": [
-        "collapsible_tab_9WhFgd",
-        "collapsible_tab_PWfVLw",
-        "collapsible_tab_FFtUx6",
-        "collapsible_tab_Ub9nER",
-        "collapsible_tab_UdgPpM",
-        "collapsible_tab_iTfwE3",
-        "collapsible_tab_nYxxcf",
-        "collapsible_tab_UzHA6k"
-      ],
-      "name": "Collapsible content",
-      "settings": {
-        "heading": "|FAQ: kolekcja NINETIES MUSE:|",
-        "description": "",
-        "uppercase_heading": true,
         "disable_top_spacing": false,
         "disable_bottom_spacing": false
       }
@@ -374,8 +261,6 @@
     "featured_collection_jT7hqK",
     "blog_content_WfPpei",
     "shop_the_look_YKGKk4",
-    "blog_content_eXQFXf",
-    "collapsible_content_fG9Htt",
     "blog_footer_dm3wTw",
     "breadcrumbs_Tj7iPe",
     "spacer_gtBBpY"
