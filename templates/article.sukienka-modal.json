@@ -90,6 +90,23 @@
         "disable_bottom_spacing": true
       }
     },
+    "featured_collection_YgXKpA": {
+      "type": "featured-collection",
+      "name": "Featured collection",
+      "settings": {
+        "heading": "Odkryj nasze sukienki midi",
+        "description": "<p>Sprawdź nasze idealnie dopasowane sukienki o długości midi.</p>",
+        "collection": "sukienki-midi",
+        "display_type": "grid",
+        "product_limit": 4,
+        "columns_desktop": 4,
+        "show_view_all": true,
+        "mobile_swipe": false,
+        "show_progress_bar": false,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
     "featured_collection_c33q39": {
       "type": "featured-collection",
       "name": "Featured collection",
@@ -114,23 +131,6 @@
         "html": "<p><meta charset=\"utf-8\"><meta charset=\"utf-8\"></p>\n<h2 dir=\"ltr\"><span>Jaka długość sukienki na randkę</span></h2>\n<ul>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Mini</span><span> najlepiej sprawdza się w kinie, barze i na koncercie. Z kryjącymi rajstopami i botkami jest wygodna i nie wygląda na przesadzoną. W teatrze i eleganckiej restauracji może wyglądać zbyt swobodnie. Przejrzyj </span><a href=\"https://nudyess.com/collections/sukienki-mini\"><span>sukienki mini</span></a><span>.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Midi</span><span> to najbezpieczniejszy wybór, gdy nie znasz planu. Pasuje do każdego miejsca z tej listy i do kozaków na lutowy chłód. Zobacz </span><a href=\"https://nudyess.com/collections/sukienki-midi\"><span>sukienki midi</span></a><span>.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Maxi</span><span> jest idealna do teatru i na uroczystą kolację. W kinie i na spacerze bywa mniej praktyczna. Zobacz </span><a href=\"https://nudyess.com/collections/sukienki-maxi\"><span>sukienki maxi</span></a><span>.</span></p>\n</li>\n</ul>\n<h2 dir=\"ltr\"><span>Bielizna pod walentynkową sukienkę</span></h2>\n<p dir=\"ltr\"><span>Wiele walentynkowych sukienek ma odważniejszy detal: odsłonięte ramię, odkryte plecy, głęboki dekolt. Warto zaplanować bieliznę dzień wcześniej, a nie pięć minut przed wyjściem.</span></p>\n<ul>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Star</span><span> ma podwójną warstwę materiału na biuście i można ją nosić bez biustonosza.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Valentines</span><span> z odsłoniętym ramieniem wymaga biustonosza bez ramiączek, klejącego albo nakładek.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Odette</span><span> ma głębokie wycięcie na plecach, więc zwykły biustonosz będzie widoczny.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Naked</span><span> ma wbudowaną wstawkę i majtki do kompletu, więc nie wymaga dodatkowej bielizny.</span></p>\n</li>\n</ul>\n<p dir=\"ltr\"><span>Wszystkie opcje bielizny pod odkryte plecy i ramiona porównuję w przewodniku </span><a href=\"https://nudyess.com/blogs/aktualnosci/jaki-biustonosz-pod-odkryte-plecy\"><span>jaki biustonosz pod odkryte plecy</span></a><span>.</span></p>\n<h2 dir=\"ltr\"><span>Pierwsza randka czy kolejne Walentynki razem?</span></h2>\n<p dir=\"ltr\"><span>Na pierwszą randkę wybieram sukienkę, w której czuję się sobą, a nie przebrana. To nie jest moment na eksperymenty z fasonem, którego nigdy wcześniej nie nosiłam. Czarna midi z jednym detalem daje pewność, że wyglądam dobrze, i pozwala skupić się na rozmowie, a nie na poprawianiu ubrania.</span></p>\n<p dir=\"ltr\"><span>Przy kolejnych wspólnych Walentynkach można pozwolić sobie na więcej. Na kolor, na siateczkę, na sukienkę, której druga osoba jeszcze na Tobie nie widziała. Albo na odwrotność: na sukienkę, w której spędziliście ważny wieczór kilka lat temu.</span></p>",
         "narrow_width": true,
         "disable_top_spacing": true,
-        "disable_bottom_spacing": false
-      }
-    },
-    "featured_collection_YgXKpA": {
-      "type": "featured-collection",
-      "name": "Featured collection",
-      "settings": {
-        "heading": "Odkryj nasze sukienki midi",
-        "description": "<p>Sprawdź nasze idealnie dopasowane sukienki o długości midi.</p>",
-        "collection": "sukienki-midi",
-        "display_type": "grid",
-        "product_limit": 4,
-        "columns_desktop": 4,
-        "show_view_all": true,
-        "mobile_swipe": false,
-        "show_progress_bar": false,
-        "disable_top_spacing": false,
         "disable_bottom_spacing": false
       }
     },
@@ -254,9 +254,9 @@
     "blog_content_7MMNfX",
     "featured_collection_GkcmU4",
     "blog_content_QEVyx3",
-    "featured_collection_c33q39",
-    "blog_content_jgXw8m",
     "featured_collection_YgXKpA",
+    "blog_content_jgXw8m",
+    "featured_collection_c33q39",
     "blog_content_tLm4r3",
     "featured_collection_jT7hqK",
     "blog_content_WfPpei",
