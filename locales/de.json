@@ -556,6 +556,24 @@
           "first_cycles": {
             "few": "Erste %{count} Zahlungen nach %{tal_price}",
             "many": "Erste %{count} Zahlungen nach %{tal_price}"
+          },
+          "following_cycles_by_interval": {
+            "week": {
+              "few": ", dann %{total_price} alle %{count} Wochen",
+              "many": ", dann %{total_price} alle %{count} Wochen"
+            },
+            "year": {
+              "few": ", dann %{total_price} alle %{count} Jahre",
+              "many": ", anschließend %{total_price} alle %{count} Jahre"
+            },
+            "month": {
+              "few": ", dann %{total_price} alle %{count} Monate",
+              "many": ", dann %{total_price} alle %{count} Monate"
+            },
+            "day": {
+              "few": ", dann %{total_price} alle %{count} Tage",
+              "many": ", dann %{total_price} alle %{count} Tage"
+            }
           }
         },
         "recurring_total_intervals": {
@@ -580,6 +598,24 @@
           "first_cycles": {
             "few": ", dann %{count} Zahlungen bei %{tal_price}",
             "many": ", dann %{count} Zahlungen bei %{tal_price}"
+          }
+        },
+        "recurring_totals_by_interval": {
+          "day": {
+            "few": "%{total_price} alle %{count} Tage",
+            "many": "%{total_price} alle %{count} Tage"
+          },
+          "week": {
+            "few": "%{total_price} alle %{count} Wochen",
+            "many": "%{total_price} alle %{count} Wochen"
+          },
+          "year": {
+            "few": "%{total_price} alle %{count} Jahre",
+            "many": "%{total_price} alle %{count} Jahre"
+          },
+          "month": {
+            "few": "%{total_price} alle %{count} Monate",
+            "many": "%{total_price} alle %{count} Monate"
           }
         }
       },
@@ -1330,7 +1366,8 @@
           "few": "{{count}} Elemente",
           "many": "{{count}} Elemente"
         }
-      }
+      },
+      "manage_accessiblity_label": "Bestellung {{orderId}} verwalten"
     },
     "order_details": {
       "image_gallery": {
@@ -1357,7 +1394,25 @@
           "many": "Die Bestellung wurde {{count}} Mal aktualisiert"
         }
       },
-      "subtotal": "Gesamtbetrag"
+      "subtotal": "Gesamtbetrag",
+      "due_after_checkout": {
+        "day": {
+          "few": "Bezahlbar {{count}} Tage nach Abschluss des Kaufs",
+          "many": "Bezahlbar {{count}} Tage nach Abschluss des Kaufs"
+        },
+        "week": {
+          "few": "Bezahlbar {{count}} Wochen nach Abschluss des Kaufs",
+          "many": "Bezahlbar {{count}} Wochen nach Abschluss des Kaufs"
+        },
+        "month": {
+          "few": "Bezahlbar {{count}} Monate nach Abschluss des Kaufs",
+          "many": "Bezahlbar {{count}} Monate nach Abschluss des Kaufs"
+        },
+        "year": {
+          "few": "Zu zahlen {{count}} Jahre nach Abschluss des Kaufs",
+          "many": "Bezahlbar {{count}} Jahre nach Abschluss des Kaufs"
+        }
+      }
     },
     "B2B": {
       "orders": {
@@ -1387,7 +1442,31 @@
             }
           },
           "due_date": "Zahlbar bis {{date}}",
-          "total_balance": "Gesamtsaldo"
+          "total_balance": "Gesamtsaldo",
+          "draft": {
+            "submitted": {
+              "balance": {
+                "due_after_checkout": {
+                  "day": {
+                    "few": "Der Betrag ist {{count}} Tage nach Abschluss des Kaufs zu begleichen.",
+                    "many": "Der Betrag ist {{count}} Tage nach Abschluss des Kaufs zu begleichen."
+                  },
+                  "week": {
+                    "few": "Der Saldo ist {{count}} Wochen nach Abschluss des Kaufs zu begleichen.",
+                    "many": "Der Saldo ist {{count}} Wochen nach Abschluss des Kaufs zu begleichen."
+                  },
+                  "month": {
+                    "few": "Der Saldo ist {{count}} Monate nach Abschluss des Kaufs zu begleichen.",
+                    "many": "Der Saldo ist {{count}} Monate nach Abschluss des Kaufs zu begleichen."
+                  },
+                  "year": {
+                    "few": "Der Betrag ist {{count}} Jahre nach Abschluss des Kaufs zu begleichen.",
+                    "many": "Der Saldo ist {{count}} Jahre nach Abschluss des Kaufs zu begleichen."
+                  }
+                }
+              }
+            }
+          }
         }
       }
     },
