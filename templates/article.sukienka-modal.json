@@ -1,0 +1,268 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "blog_post_header_X4WwjH": {
+      "type": "blog-post-header",
+      "name": "Blog Post Header",
+      "settings": {
+        "title": "",
+        "article_show_date": true,
+        "article_show_author": true
+      }
+    },
+    "main-article": {
+      "type": "main-article",
+      "blocks": {
+        "share_iEFp4q": {
+          "type": "share",
+          "disabled": true,
+          "settings": {}
+        },
+        "content": {
+          "type": "content",
+          "settings": {}
+        },
+        "tags": {
+          "type": "tags",
+          "settings": {}
+        },
+        "post_navigation": {
+          "type": "post_navigation",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "share_iEFp4q",
+        "content",
+        "tags",
+        "post_navigation"
+      ],
+      "disabled": true,
+      "settings": {
+        "article_show_header": true,
+        "article_show_date": true,
+        "article_show_author": true,
+        "article_show_comments": true
+      }
+    },
+    "blog_content_7MMNfX": {
+      "type": "blog-content",
+      "name": "Blog content",
+      "settings": {
+        "html": "<p><meta charset=\"utf-8\"><meta charset=\"utf-8\"></p>\n<p dir=\"ltr\"><span>Walentynki mają jeden problem, o którym rzadko się mówi: najczęściej nie wiadomo dokładnie, jak będzie wyglądał wieczór. Partner zaplanował niespodziankę. Albo plan jest, ale zmienia się w trakcie: kolacja przeciąga się w spacer, a spacer kończy się w barze. Albo idziesz na pierwszą randkę i nie masz pojęcia, czy druga osoba przyjdzie w garniturze, czy w swetrze.</span></p>\n<p dir=\"ltr\"><span>Sukienka, która idealnie pasuje do jednego miejsca, w innym może wyglądać nie na miejscu. Długa wieczorowa suknia w kinie. Krótka mini w teatrze. Cienka sukienka na lutowym spacerze. Dlatego zamiast szukać sukienki na konkretne miejsce, proponuję zacząć od sukienki, która dopasuje się do każdego z nich. A potem pokazuję, jak ją zmienić, kiedy już wiesz, dokąd idziesz.</span></p>\n<h2 dir=\"ltr\"><span>Gdy nie wiesz, dokąd idziesz: sukienka uniwersalna</span></h2>\n<p dir=\"ltr\"><span>Jeśli miałabym wybrać jedną sukienkę na walentynkową niespodziankę, byłaby to </span><span>czarna, dopasowana sukienka midi z miękkiej dzianiny, z jednym ciekawym detalem</span><span>. Każdy z tych elementów ma swój powód.</span></p>\n<ul>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Czerń</span><span> jest odpowiednia wszędzie: w eleganckiej restauracji, w teatrze, w kinie i w barze. Nigdy nie wygląda na przesadzoną ani zbyt swobodną.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Długość midi</span><span> jest elegancka w teatrze, a jednocześnie nie przeszkadza w kinie i na spacerze. Pasuje do kozaków, więc w lutym nie zmarzniesz.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Miękka dzianina z elastanem</span><span> nie gniecie się przy siedzeniu, a przez kilka godzin w kinowym fotelu czy przy stole wciąż wygląda dobrze.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Jeden detal</span><span>, na przykład kopertowy dekolt, odsłonięte ramię albo asymetryczny dekolt, sprawia, że sukienka jest wieczorowa, ale nie krzykliwa.</span></p>\n</li>\n</ul>\n<p dir=\"ltr\"><span>W kolekcji Nudyess takie są </span><a href=\"https://nudyess.com/products/star-elegancka-sukienka-midi-z-dekoltem-v-z-modalu-black\"><span>Star</span></a><span> z głębokim, kopertowym dekoltem w szpic i </span><a href=\"https://nudyess.com/products/valentines-czarna-sukienka-midi-z-asymetrycznym-dekoltem\"><span>Valentines</span></a><span> z asymetrycznym dekoltem na jedno ramię i wycięciem w kształcie łezki. Obie są uszyte z miękkiego mikromodalu, a Star ma podwójną warstwę materiału na biuście, więc nie potrzebuje biustonosza. Wszystkie sukienki o tej długości znajdziesz w kolekcji </span><a href=\"https://nudyess.com/collections/sukienki-midi\"><span>sukienek midi</span></a><span>.</span></p>\n<h3 dir=\"ltr\"><span>Zestaw na każdą okoliczność</span></h3>\n<p dir=\"ltr\"><span>Uniwersalna sukienka działa najlepiej z trzema dodatkami, które w ciągu wieczoru możesz założyć albo zdjąć:</span></p>\n<ol>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Oversizowa marynarka albo długi płaszcz.</span><span> Na sukienkę w restauracji i teatrze dodaje elegancji, w kinie i na spacerze ciepła.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Kozaki na stabilnym obcasie.</span><span> Wyglądają dobrze w teatrze, nie męczą w kinie i nie ślizgają się na lutowym chodniku.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Jedna mocna biżuteria,</span><span> na przykład duże kolczyki. Jeśli okaże się, że idziesz do kina albo na spacer, możesz je zdjąć i schować do torebki.</span></p>\n</li>\n</ol>\n<p dir=\"ltr\"><span>Z takim zestawem w ciągu pięciu minut zmienisz stylizację z teatralnej na kinową i z restauracyjnej na barową.</span></p>\n<h2 dir=\"ltr\"><span>Jak delikatnie wybadać plan, nie psując niespodzianki</span></h2>\n<p dir=\"ltr\"><span>Nie musisz pytać wprost, dokąd idziecie. Wystarczy jedno z tych pytań, żeby wiedzieć, jaką sukienkę założyć:</span></p>\n<ul>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>„Czy będziemy dużo chodzić?” Odpowiedź od razu mówi, czy wybrać płaskie buty i ciepły płaszcz.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>„Czy mam się ubrać elegancko, czy wygodnie?” To pytanie o dress code bez pytania o miejsce.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>„Czy będziemy siedzieć w środku, czy na zewnątrz?” Pomaga zdecydować, ile warstw zabrać.</span></p>\n</li>\n</ul>\n<p> </p>",
+        "narrow_width": true,
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": false
+      }
+    },
+    "featured_collection_GkcmU4": {
+      "type": "featured-collection",
+      "name": "Featured collection",
+      "settings": {
+        "heading": "Odkryj nasze walentynkowe sukienki",
+        "description": "<p>Znajdź swoją idealną sukienkę na walentynkowy wieczór.</p>",
+        "collection": "kolekcja-walentynkowa",
+        "display_type": "grid",
+        "product_limit": 4,
+        "columns_desktop": 4,
+        "show_view_all": true,
+        "mobile_swipe": false,
+        "show_progress_bar": false,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "blog_content_QEVyx3": {
+      "type": "blog-content",
+      "name": "Blog content",
+      "settings": {
+        "html": "<p><meta charset=\"utf-8\"><meta charset=\"utf-8\"></p>\n<h2 dir=\"ltr\"><span>Gdy wiesz, dokąd idziesz: sukienka do miejsca</span></h2>\n<div dir=\"ltr\" align=\"left\">\n<table>\n<colgroup>\n<col width=\"133\">\n<col width=\"113\">\n<col width=\"202\">\n<col width=\"153\">\n</colgroup>\n<thead>\n<tr>\n<th scope=\"col\">\n<p dir=\"ltr\"><span>Miejsce</span></p>\n</th>\n<th scope=\"col\">\n<p dir=\"ltr\"><span>Długość</span></p>\n</th>\n<th scope=\"col\">\n<p dir=\"ltr\"><span>Na co zwrócić uwagę</span></p>\n</th>\n<th scope=\"col\">\n<p dir=\"ltr\"><span>Moje propozycje</span></p>\n</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>\n<p dir=\"ltr\"><span>Restauracja</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Midi lub do kolan</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Przy stole widać górę: liczy się dekolt i rękaw</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Star, Valentines, Cassie</span></p>\n</td>\n</tr>\n<tr>\n<td>\n<p dir=\"ltr\"><span>Teatr, opera, filharmonia</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Midi lub maxi</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Elegancja, cisza materiału, ciepło w sali</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Raya, Devi, Neil, Star</span></p>\n</td>\n</tr>\n<tr>\n<td>\n<p dir=\"ltr\"><span>Kino</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Mini lub midi</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Wygoda przez 2–3 godziny w fotelu, klimatyzacja</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Odette, Shila, Cassie</span></p>\n</td>\n</tr>\n<tr>\n<td>\n<p dir=\"ltr\"><span>Bar, koktajle, koncert</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Mini lub midi</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Odrobina odwagi, swoboda ruchu</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Naked, Dalaja, Odette</span></p>\n</td>\n</tr>\n<tr>\n<td>\n<p dir=\"ltr\"><span>Kolacja w domu</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Dowolna</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Miękkość i wygoda</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Star, Neil</span></p>\n</td>\n</tr>\n<tr>\n<td>\n<p dir=\"ltr\"><span>Zimowy spacer</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Midi</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Kozaki, płaszcz, ciepłe warstwy</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Cassie, Valentines z płaszczem</span></p>\n</td>\n</tr>\n</tbody>\n</table>\n</div>\n<h3 dir=\"ltr\"><span>Restauracja</span></h3>\n<p dir=\"ltr\"><span>Przy kolacji przez większość wieczoru siedzisz naprzeciwko drugiej osoby, więc widać głównie górę sukienki. To moment na ładny dekolt i dobrze dopasowane ramiona. Poza Star i Valentines sprawdzi się </span><a href=\"https://nudyess.com/products/cassie-czarna-sukienka-do-kolan-z-asymetrycznym-dekoltem\"><span>Cassie</span></a><span>, czarna sukienka do kolan z długimi, dopasowanymi rękawami i asymetrycznym dekoltem, który odsłania jeden obojczyk. Rękawy są tu atutem: w lutym w restauracji przy oknie bywa chłodno, a Ty nie musisz siedzieć w marynarce.</span></p>\n<h3 dir=\"ltr\"><span>Teatr, opera, filharmonia</span></h3>\n<p dir=\"ltr\"><span>Na wieczór w teatrze pozwalam sobie na najbardziej elegancką wersję. Długość maxi albo midi, spokojny kolor i materiał, który nie szeleści przy każdym ruchu, bo w cichej sali słychać więcej, niż się wydaje. Burgundowa </span><a href=\"https://nudyess.com/products/raya-burgundowa-sukienka-maxi-z-wiskozy\"><span>Raya</span></a><span> z płynnej wiskozy wygląda w teatrze wyjątkowo, a czerwona </span><a href=\"https://nudyess.com/products/devi-czerwona-bawelniana-sukienka-maxi-z-poduszkami\"><span>Devi</span></a><span> z długimi rękawami i odpinanymi poduszkami na ramionach to propozycja dla tych, które lubią mocniejszą sylwetkę. Jeśli wolisz jaśniejszy kolor, sprawdzi się beżowa, asymetryczna </span><a href=\"https://nudyess.com/products/bezowa-asymetryczna-sukienka-maxi-z-modalu\"><span>Neil</span></a><span> z mikromodalu. Więcej długich fasonów znajdziesz w kolekcji </span><a href=\"https://nudyess.com/collections/sukienki-maxi\"><span>sukienek maxi</span></a><span>.</span></p>\n<h3 dir=\"ltr\"><span>Kino</span></h3>\n<p dir=\"ltr\"><span>Kino to dwie albo trzy godziny w fotelu, często w chłodnej sali. Tu najważniejsza jest wygoda. Sukienka nie powinna uciskać w talii na siedząco ani podjeżdżać przy każdym poruszeniu. Najlepiej sprawdza się krótsza, swobodna sukienka z kryjącymi rajstopami. </span><a href=\"https://nudyess.com/products/odette-czarna-sukienka-mini-tunika-z-wiskozy\"><span>Odette</span></a><span> ma luźną górę w kroju kimono z szerokimi rękawami i dopasowany dół, a </span><a href=\"https://nudyess.com/products/shila-czarna-prazkowana-sukienka-mini-kimono\"><span>Shila</span></a><span> to prążkowana sukienka mini w podobnym kroju. Obie są wygodne na siedząco i nie wymagają poprawiania. Krótkie fasony znajdziesz w kolekcji </span><a href=\"https://nudyess.com/collections/sukienki-mini\"><span>sukienek mini</span></a><span>.</span></p>\n<h3 dir=\"ltr\"><span>Bar, koktajle, koncert</span></h3>\n<p dir=\"ltr\"><span>Wieczór w barze albo na koncercie to najlepsza okazja na odrobinę odwagi. Moja propozycja to sukienka z siateczki Naked w kolorze </span><a href=\"https://nudyess.com/products/naked-cielista-sukienka-midi-black\"><span>czarnym</span></a><span> albo </span><a href=\"https://nudyess.com/products/naked-sukienka-midi-tan\"><span>cielistym</span></a><span>. Ma długość midi, marszczenia na całej długości, wbudowaną nieprześwitującą wstawkę przy dekolcie i majtki do kompletu, więc transparentność jest przemyślana i nie wymaga szukania bielizny. Jak ją nosić i jak zrobić test z fleszem przed wyjściem, piszę w tekście </span><a href=\"https://nudyess.com/blogs/aktualnosci/sukienka-z-siateczki-co-pod-spod\"><span>sukienka z siateczki: co pod spód</span></a><span>.</span></p>\n<p dir=\"ltr\"><span>Jeśli wolisz kryjący materiał, wybierz </span><a href=\"https://nudyess.com/products/dalaja-czarna-sukienka-do-kolan-z-poduszkami\"><span>Dalaję</span></a><span>: dopasowaną sukienkę do kolan z bocznym rozcięciem i poduszkami na ramionach.</span></p>\n<h3 dir=\"ltr\"><span>Kolacja w domu</span></h3>\n<p dir=\"ltr\"><span>Walentynki w domu nie znaczą, że trzeba zostać w dresie. To dobra okazja na sukienkę, która jest jednocześnie elegancka i bardzo wygodna. Miękki mikromodal, z którego są uszyte Star i Neil, jest w dotyku podobny do jedwabiu i świetnie sprawdza się na wieczór na kanapie. Jak dbać o tę dzianinę, piszę w poradniku </span><a href=\"https://nudyess.com/blogs/aktualnosci/jak-prac-mikromodal\"><span>jak prać mikromodal</span></a><span>.</span></p>\n<h3 dir=\"ltr\"><span>Zimowy spacer</span></h3>\n<p dir=\"ltr\"><span>14 lutego to wciąż zima. Jeśli randka zakłada spacer po starówce albo nad rzeką, wybierz sukienkę midi z długim rękawem, kryjące rajstopy 60–80 den, kozaki i długi płaszcz. Na głowę zamiast czapki, która niszczy fryzurę przed kolacją, sprawdzi się wiązana balaclava z kolekcji </span><a href=\"https://nudyess.com/collections/balaclava-damska\"><span>balaclav Nudyess</span></a><span>. Jeśli chcesz nosić siateczkę zimą, podpowiadam, jak to zrobić, w tekście </span><a href=\"https://nudyess.com/blogs/aktualnosci/siateczka-zima-jak-nosic\"><span>siateczka zimą</span></a><span>.</span></p>\n<p> </p>",
+        "narrow_width": true,
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true
+      }
+    },
+    "featured_collection_c33q39": {
+      "type": "featured-collection",
+      "name": "Featured collection",
+      "settings": {
+        "heading": "Odkryj nasze sukienki mini",
+        "description": "<p>Sprawdź nasze eleganckie sukienki o długości mini.</p>",
+        "collection": "sukienki-mini",
+        "display_type": "grid",
+        "product_limit": 4,
+        "columns_desktop": 4,
+        "show_view_all": true,
+        "mobile_swipe": false,
+        "show_progress_bar": false,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "blog_content_jgXw8m": {
+      "type": "blog-content",
+      "name": "Blog content",
+      "settings": {
+        "html": "<p><meta charset=\"utf-8\"><meta charset=\"utf-8\"></p>\n<h2 dir=\"ltr\"><span>Jaka długość sukienki na randkę</span></h2>\n<ul>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Mini</span><span> najlepiej sprawdza się w kinie, barze i na koncercie. Z kryjącymi rajstopami i botkami jest wygodna i nie wygląda na przesadzoną. W teatrze i eleganckiej restauracji może wyglądać zbyt swobodnie. Przejrzyj </span><a href=\"https://nudyess.com/collections/sukienki-mini\"><span>sukienki mini</span></a><span>.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Midi</span><span> to najbezpieczniejszy wybór, gdy nie znasz planu. Pasuje do każdego miejsca z tej listy i do kozaków na lutowy chłód. Zobacz </span><a href=\"https://nudyess.com/collections/sukienki-midi\"><span>sukienki midi</span></a><span>.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Maxi</span><span> jest idealna do teatru i na uroczystą kolację. W kinie i na spacerze bywa mniej praktyczna. Zobacz </span><a href=\"https://nudyess.com/collections/sukienki-maxi\"><span>sukienki maxi</span></a><span>.</span></p>\n</li>\n</ul>\n<h2 dir=\"ltr\"><span>Bielizna pod walentynkową sukienkę</span></h2>\n<p dir=\"ltr\"><span>Wiele walentynkowych sukienek ma odważniejszy detal: odsłonięte ramię, odkryte plecy, głęboki dekolt. Warto zaplanować bieliznę dzień wcześniej, a nie pięć minut przed wyjściem.</span></p>\n<ul>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Star</span><span> ma podwójną warstwę materiału na biuście i można ją nosić bez biustonosza.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Valentines</span><span> z odsłoniętym ramieniem wymaga biustonosza bez ramiączek, klejącego albo nakładek.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Odette</span><span> ma głębokie wycięcie na plecach, więc zwykły biustonosz będzie widoczny.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Naked</span><span> ma wbudowaną wstawkę i majtki do kompletu, więc nie wymaga dodatkowej bielizny.</span></p>\n</li>\n</ul>\n<p dir=\"ltr\"><span>Wszystkie opcje bielizny pod odkryte plecy i ramiona porównuję w przewodniku </span><a href=\"https://nudyess.com/blogs/aktualnosci/jaki-biustonosz-pod-odkryte-plecy\"><span>jaki biustonosz pod odkryte plecy</span></a><span>.</span></p>\n<h2 dir=\"ltr\"><span>Pierwsza randka czy kolejne Walentynki razem?</span></h2>\n<p dir=\"ltr\"><span>Na pierwszą randkę wybieram sukienkę, w której czuję się sobą, a nie przebrana. To nie jest moment na eksperymenty z fasonem, którego nigdy wcześniej nie nosiłam. Czarna midi z jednym detalem daje pewność, że wyglądam dobrze, i pozwala skupić się na rozmowie, a nie na poprawianiu ubrania.</span></p>\n<p dir=\"ltr\"><span>Przy kolejnych wspólnych Walentynkach można pozwolić sobie na więcej. Na kolor, na siateczkę, na sukienkę, której druga osoba jeszcze na Tobie nie widziała. Albo na odwrotność: na sukienkę, w której spędziliście ważny wieczór kilka lat temu.</span></p>",
+        "narrow_width": true,
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": false
+      }
+    },
+    "featured_collection_YgXKpA": {
+      "type": "featured-collection",
+      "name": "Featured collection",
+      "settings": {
+        "heading": "Odkryj nasze sukienki midi",
+        "description": "<p>Sprawdź nasze idealnie dopasowane sukienki o długości midi.</p>",
+        "collection": "sukienki-midi",
+        "display_type": "grid",
+        "product_limit": 4,
+        "columns_desktop": 4,
+        "show_view_all": true,
+        "mobile_swipe": false,
+        "show_progress_bar": false,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "blog_content_tLm4r3": {
+      "type": "blog-content",
+      "name": "Blog content",
+      "settings": {
+        "html": "<p><meta charset=\"utf-8\"><meta charset=\"utf-8\"></p>\n<h2 dir=\"ltr\"><span>Szybki test przed wyjściem</span></h2>\n<ol>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Usiądź na dziesięć minut.</span><span> Tak jak w kinie albo przy stole. Sukienka nie powinna uciskać ani podjeżdżać.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Przejdź się w butach po schodach.</span><span> Jeśli randka zakłada spacer, buty muszą to wytrzymać.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Zrób zdjęcie z fleszem.</span><span> Szczególnie przy siateczce i cienkich dzianinach. Walentynkowe zdjęcia zostają na długo.</span></p>\n</li>\n</ol>\n<h2 dir=\"ltr\"><span>Sukienki Nudyess na Walentynki</span></h2>\n<p dir=\"ltr\"><span>Projektując sukienki, myślę o tym, żeby każda z nich miała więcej niż jedną okazję. Ta, którą założysz na walentynkową kolację, powinna sprawdzić się też na weselu, w teatrze czy na wiosennym wyjściu z przyjaciółkami. Jeśli szukasz sukienki również na inne okazje, przeczytaj, jak wybrać </span><a href=\"https://nudyess.com/blogs/aktualnosci/sukienka-na-sylwestra\"><span>sukienkę na sylwestra, którą założysz jeszcze nie raz</span></a><span>. Wszystkie modele znajdziesz w kolekcji </span><a href=\"https://nudyess.com/collections/sukienki\"><span>sukienek damskich</span></a><span>.</span></p>\n<p> </p>",
+        "narrow_width": true,
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": false
+      }
+    },
+    "featured_collection_jT7hqK": {
+      "type": "featured-collection",
+      "name": "Featured collection",
+      "settings": {
+        "heading": "Odkryj nasze sukienki maxi",
+        "description": "<p>Sprawdź nasze idealnie dopasowane sukienki o długości maxi.</p>",
+        "collection": "sukienki-maxi",
+        "display_type": "grid",
+        "product_limit": 4,
+        "columns_desktop": 4,
+        "show_view_all": true,
+        "mobile_swipe": false,
+        "show_progress_bar": false,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": true
+      }
+    },
+    "blog_content_WfPpei": {
+      "type": "blog-content",
+      "name": "Blog content",
+      "settings": {
+        "html": "<p><meta charset=\"utf-8\"><meta charset=\"utf-8\"></p>\n<h2 dir=\"ltr\"><span>Podsumowanie</span></h2>\n<p dir=\"ltr\"><span>Gdy nie wiesz, dokąd idziesz, </span><span>wybierz czarną, dopasowaną sukienkę midi z miękkiej dzianiny i jednym ciekawym detalem, a do niej marynarkę lub płaszcz, kozaki na stabilnym obcasie i jedną mocną biżuterię</span><span>. Gdy znasz plan, dobierz długość do miejsca: mini do kina i baru, midi do restauracji i na spacer, maxi do teatru. I przede wszystkim wybierz sukienkę, w której czujesz się sobą. To jest najlepszy walentynkowy dodatek.</span></p>\n<h2 dir=\"ltr\"><span>FAQ: sukienka na walentynkową randkę</span></h2>\n<h3 dir=\"ltr\"><span>Jaką sukienkę założyć na randkę-niespodziankę?</span></h3>\n<p dir=\"ltr\"><span>Najbezpieczniejsza jest czarna, dopasowana sukienka midi z miękkiej dzianiny i jednym detalem, na przykład ciekawym dekoltem. Pasuje do restauracji, teatru, kina i baru, a z marynarką, płaszczem i kozakami dopasujesz ją do każdego miejsca.</span></p>\n<h3 dir=\"ltr\"><span>Jaka sukienka na randkę w restauracji?</span></h3>\n<p dir=\"ltr\"><span>Dopasowana sukienka midi lub do kolan z ładnym dekoltem albo rękawem, bo przy stole widać głównie górę. Wybierz dzianinę, która nie gniecie się przy siedzeniu.</span></p>\n<h3 dir=\"ltr\"><span>Jaka sukienka do teatru na randkę?</span></h3>\n<p dir=\"ltr\"><span>Elegancka sukienka midi albo maxi w spokojnym kolorze, z materiału, który nie szeleści. Długie rękawy przydadzą się w chłodniejszej sali.</span></p>\n<h3 dir=\"ltr\"><span>Co założyć na randkę w kinie?</span></h3>\n<p dir=\"ltr\"><span>Wygodną sukienkę, która nie uciska na siedząco, na przykład krótszą z luźną górą, z kryjącymi rajstopami. Weź marynarkę albo sweter, bo w kinie bywa chłodno.</span></p>\n<h3 dir=\"ltr\"><span>Jaka długość sukienki na Walentynki?</span></h3>\n<p dir=\"ltr\"><span>Midi jest najbardziej uniwersalna i pasuje do każdego miejsca. Mini sprawdzi się w kinie i barze, a maxi w teatrze i na uroczystej kolacji.</span></p>\n<h3 dir=\"ltr\"><span>Co założyć na walentynkową randkę zimą?</span></h3>\n<p dir=\"ltr\"><span>Sukienkę midi z długim rękawem, kryjące rajstopy, kozaki na stabilnym obcasie i długi płaszcz. Na spacer zamiast czapki możesz założyć wiązaną balaclavę, która nie zniszczy fryzury.</span></p>\n<h3 dir=\"ltr\"><span>Jak dowiedzieć się, gdzie idziemy, nie psując niespodzianki?</span></h3>\n<p dir=\"ltr\"><span>Zapytaj o szczegóły, które nie zdradzają miejsca: czy będziecie dużo chodzić, czy ubrać się elegancko, czy wygodnie, i czy spędzicie wieczór w środku, czy na zewnątrz.</span></p>",
+        "narrow_width": true,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "shop_the_look_YKGKk4": {
+      "type": "shop-the-look",
+      "blocks": {
+        "product_ExWgnA": {
+          "type": "product",
+          "settings": {
+            "product_handle": "gypsy-koronkowa-spodnica-midi-bezowa",
+            "x_position": 51,
+            "y_position": 60,
+            "x_position_mobile": 65,
+            "y_position_mobile": 85
+          }
+        },
+        "product_dYweWT": {
+          "type": "product",
+          "settings": {
+            "product_handle": "gypsy-koronkowa-bluzka-z-golfem-bezowa",
+            "x_position": 67,
+            "y_position": 37,
+            "x_position_mobile": 45,
+            "y_position_mobile": 49
+          }
+        }
+      },
+      "block_order": [
+        "product_ExWgnA",
+        "product_dYweWT"
+      ],
+      "name": "Shop the look",
+      "settings": {
+        "image": "shopify://shop_images/desktop-banner-hero-modelka-w-koronce.jpg",
+        "image_mobile": "shopify://shop_images/mobile-banner-hero-modelka-w-koronce.jpg",
+        "full_width": true,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "blog_footer_dm3wTw": {
+      "type": "blog-footer",
+      "blocks": {
+        "tags_aGczmy": {
+          "type": "tags",
+          "settings": {}
+        },
+        "post_navigation_iEkbij": {
+          "type": "post_navigation",
+          "settings": {}
+        },
+        "comments_tkQ3rN": {
+          "type": "comments",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "tags_aGczmy",
+        "post_navigation_iEkbij",
+        "comments_tkQ3rN"
+      ],
+      "name": "Blog Footer",
+      "settings": {}
+    },
+    "breadcrumbs_Tj7iPe": {
+      "type": "breadcrumbs",
+      "name": "Breadcrumbs",
+      "settings": {}
+    },
+    "spacer_gtBBpY": {
+      "type": "spacer",
+      "name": "Spacer",
+      "settings": {
+        "spacer_mobile": 20,
+        "spacer_desktop": 30,
+        "border_separator": false,
+        "border_separator_full": false
+      }
+    }
+  },
+  "order": [
+    "blog_post_header_X4WwjH",
+    "main-article",
+    "blog_content_7MMNfX",
+    "featured_collection_GkcmU4",
+    "blog_content_QEVyx3",
+    "featured_collection_c33q39",
+    "blog_content_jgXw8m",
+    "featured_collection_YgXKpA",
+    "blog_content_tLm4r3",
+    "featured_collection_jT7hqK",
+    "blog_content_WfPpei",
+    "shop_the_look_YKGKk4",
+    "blog_footer_dm3wTw",
+    "breadcrumbs_Tj7iPe",
+    "spacer_gtBBpY"
+  ]
+}
