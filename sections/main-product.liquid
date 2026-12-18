@@ -52,6 +52,7 @@
               {%- endif -%}
             </product-slider>
             {%- render 'pre-order-gallery-label', section: section, product: product -%}
+            {%- render 'product-gallery-badges', section: section, product: product -%}
             {%- if product.media.size > 1 -%}
               {%- liquid
                 assign thumbnail_count = product.media.size | at_most: 4
@@ -1228,6 +1229,200 @@
 					"id": "show_custom_badges",
 					"default": true,
 					"label": "Show custom badges"
+				},
+				{
+					"type": "header",
+					"content": "Gallery badges"
+				},
+				{
+					"type": "checkbox",
+					"id": "gallery_badges_enable",
+					"default": true,
+					"label": "Show badges on product image"
+				},
+				{
+					"type": "checkbox",
+					"id": "gallery_badges_hide_price",
+					"default": true,
+					"label": "Hide badges next to price",
+					"info": "Prevents badges from showing twice when gallery badges are enabled."
+				},
+				{
+					"type": "select",
+					"id": "gallery_badges_position",
+					"options": [
+						{ "value": "top_left", "label": "Top left" },
+						{ "value": "top_right", "label": "Top right" },
+						{ "value": "bottom_left", "label": "Bottom left" },
+						{ "value": "bottom_right", "label": "Bottom right" }
+					],
+					"default": "top_left",
+					"label": "Position",
+					"info": "Bottom left is used by the pre-order label on mobile, bottom right by thumbnails on desktop."
+				},
+				{
+					"type": "checkbox",
+					"id": "gallery_badges_show_sale",
+					"default": true,
+					"label": "Show sale badge"
+				},
+				{
+					"type": "checkbox",
+					"id": "gallery_badges_show_soldout",
+					"default": true,
+					"label": "Show sold out badge"
+				},
+				{
+					"type": "checkbox",
+					"id": "gallery_badges_show_preorder",
+					"default": true,
+					"label": "Show pre-order badge"
+				},
+				{
+					"type": "checkbox",
+					"id": "gallery_badges_show_custom",
+					"default": true,
+					"label": "Show custom tag badges",
+					"info": "Tags are set in Theme settings > Badges."
+				},
+				{
+					"type": "color",
+					"id": "gallery_badges_text_color",
+					"default": "#301C18",
+					"label": "Text color"
+				},
+				{
+					"type": "color",
+					"id": "gallery_badges_sale_bg",
+					"default": "#FAF8F6",
+					"label": "Sale background"
+				},
+				{
+					"type": "color",
+					"id": "gallery_badges_soldout_bg",
+					"default": "#FAF8F6",
+					"label": "Sold out background"
+				},
+				{
+					"type": "color",
+					"id": "gallery_badges_preorder_bg",
+					"default": "#FAF8F6",
+					"label": "Pre-order background"
+				},
+				{
+					"type": "color",
+					"id": "gallery_badges_group_1_bg",
+					"default": "#FAF8F6",
+					"label": "Custom badge group 1 background"
+				},
+				{
+					"type": "color",
+					"id": "gallery_badges_group_2_bg",
+					"default": "#FAF8F6",
+					"label": "Custom badge group 2 background"
+				},
+				{
+					"type": "color",
+					"id": "gallery_badges_group_3_bg",
+					"default": "#FAF8F6",
+					"label": "Custom badge group 3 background"
+				},
+				{
+					"type": "color",
+					"id": "gallery_badges_group_4_bg",
+					"default": "#FAF8F6",
+					"label": "Custom badge group 4 background"
+				},
+				{
+					"type": "range",
+					"id": "gallery_badges_size_desktop",
+					"min": 8,
+					"max": 20,
+					"step": 1,
+					"unit": "px",
+					"label": "Font size (desktop)",
+					"default": 12
+				},
+				{
+					"type": "range",
+					"id": "gallery_badges_size_mobile",
+					"min": 8,
+					"max": 20,
+					"step": 1,
+					"unit": "px",
+					"label": "Font size (mobile)",
+					"default": 11
+				},
+				{
+					"type": "checkbox",
+					"id": "gallery_badges_uppercase",
+					"default": true,
+					"label": "Uppercase"
+				},
+				{
+					"type": "checkbox",
+					"id": "gallery_badges_bold",
+					"default": false,
+					"label": "Bold"
+				},
+				{
+					"type": "range",
+					"id": "gallery_badges_letter_spacing",
+					"min": 0,
+					"max": 30,
+					"step": 1,
+					"label": "Letter spacing",
+					"default": 6
+				},
+				{
+					"type": "range",
+					"id": "gallery_badges_padding_y",
+					"min": 0,
+					"max": 20,
+					"step": 1,
+					"unit": "px",
+					"label": "Vertical padding",
+					"default": 5
+				},
+				{
+					"type": "range",
+					"id": "gallery_badges_padding_x",
+					"min": 0,
+					"max": 30,
+					"step": 1,
+					"unit": "px",
+					"label": "Horizontal padding",
+					"default": 10
+				},
+				{
+					"type": "range",
+					"id": "gallery_badges_radius",
+					"min": 0,
+					"max": 30,
+					"step": 1,
+					"unit": "px",
+					"label": "Corner radius",
+					"default": 0
+				},
+				{
+					"type": "range",
+					"id": "gallery_badges_offset_desktop",
+					"min": 0,
+					"max": 60,
+					"step": 2,
+					"unit": "px",
+					"label": "Distance from image edge (desktop)",
+					"default": 20
+				},
+				{
+					"type": "range",
+					"id": "gallery_badges_offset_mobile",
+					"min": 0,
+					"max": 40,
+					"step": 2,
+					"unit": "px",
+					"label": "Distance from image edge (mobile)",
+					"default": 12
 				}
 			]
     },

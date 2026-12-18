@@ -1,0 +1,156 @@
+{%- comment -%}
+	Renders product badges (sale, sold out, pre-order, custom tag badges) over the
+	main product gallery. Configured in the Title block ("Gallery badges").
+	The wrapper id is refreshed on variant change (see getSectionsToRender in product.js).
+
+	Accepts:
+	- section: {Object} The main product section.
+	- product: {Object} Product object.
+
+	Usage:
+	{% render 'product-gallery-badges', section: section, product: product %}
+{%- endcomment -%}
+{%- liquid
+	assign title_block = section.blocks | where: 'type', 'title' | first
+	assign gb = title_block.settings
+	assign gb_enabled = false
+	if title_block != blank and gb.gallery_badges_enable
+		assign gb_enabled = true
+	endif
+-%}
+{%- if gb_enabled -%}
+	{%- liquid
+		assign target = product.selected_or_first_available_variant
+		assign compare_at_price = target.compare_at_price
+		assign price = target.price
+
+		assign gb_text = gb.gallery_badges_text_color | default: settings.color_badge_text
+		assign gb_sale_bg = gb.gallery_badges_sale_bg | default: settings.color_badge_sale
+		assign gb_soldout_bg = gb.gallery_badges_soldout_bg | default: settings.color_badge_soldout
+		assign gb_preorder_bg = gb.gallery_badges_preorder_bg | default: settings.color_badge_preorder
+
+		assign gb_position = gb.gallery_badges_position | default: 'top_left'
+		assign gb_position_class = gb_position | replace: '_', ' '
+
+		assign gb_html = ''
+	-%}
+	{%- capture gb_html -%}
+		{%- if gb.gallery_badges_show_sale and compare_at_price > price -%}
+			{%- liquid
+				if settings.sale_badge_type == 'save_amount'
+					assign saved_amount = compare_at_price | minus: price | money
+				elsif settings.sale_badge_type == 'save_percentage'
+					assign saved_amount = compare_at_price | minus: price | times: 100.0 | divided_by: compare_at_price | round | append: '%'
+				endif
+			-%}
+			<span class="product-gallery-badge product-gallery-badge--sale">
+				{%- if settings.sale_badge_type == 'sale' -%}
+					{{- 'products.product.on_sale' | t -}}
+				{%- else -%}
+					{{- 'products.product.save_html' | t: saved_amount: saved_amount -}}
+				{%- endif -%}
+			</span>
+		{%- endif -%}
+		{%- if gb.gallery_badges_show_soldout and target.available == false -%}
+			<span class="product-gallery-badge product-gallery-badge--soldout">{{- 'products.product.sold_out' | t -}}</span>
+		{%- endif -%}
+		{%- if gb.gallery_badges_show_preorder and product.metafields.theme.preorder and product.available -%}
+			<span class="product-gallery-badge product-gallery-badge--preorder">{{- 'products.product.pre_order' | t -}}</span>
+		{%- endif -%}
+		{%- if gb.gallery_badges_show_custom -%}
+			{%- for group in (1..4) -%}
+				{%- liquid
+					assign tags_key = 'custom_product_badge_group_' | append: group | append: '_tag_names'
+					assign group_tags = settings[tags_key] | split: ', '
+				-%}
+				{%- for badge_tag in group_tags -%}
+					{%- assign badge_tag_lower = badge_tag | downcase | strip -%}
+					{%- for product_tag in product.tags -%}
+						{%- assign product_tag_lower = product_tag | downcase | strip -%}
+						{%- if product_tag_lower == badge_tag_lower and badge_tag_lower != blank -%}
+							<span class="product-gallery-badge product-gallery-badge--group-{{ group }} product-gallery-badge--{{ badge_tag_lower | handleize }}">{{- badge_tag | strip -}}</span>
+						{%- endif -%}
+					{%- endfor -%}
+				{%- endfor -%}
+			{%- endfor -%}
+		{%- endif -%}
+	{%- endcapture -%}
+	{%- liquid
+		assign group_1_bg = gb.gallery_badges_group_1_bg | default: settings.custom_product_badge_group_1_color
+		assign group_2_bg = gb.gallery_badges_group_2_bg | default: settings.custom_product_badge_group_2_color
+		assign group_3_bg = gb.gallery_badges_group_3_bg | default: settings.custom_product_badge_group_3_color
+		assign group_4_bg = gb.gallery_badges_group_4_bg | default: settings.custom_product_badge_group_4_color
+	-%}
+	{%- style -%}
+		.product-gallery-badges {
+			position: absolute;
+			z-index: 10;
+			display: flex;
+			flex-wrap: wrap;
+			gap: 6px;
+			max-width: calc(100% - (var(--gb-offset-mobile) * 2));
+			pointer-events: none;
+		}
+		.product-gallery-badges.top { top: var(--gb-offset-mobile); }
+		.product-gallery-badges.bottom { bottom: var(--gb-offset-mobile); }
+		.product-gallery-badges.left { left: var(--gb-offset-mobile); justify-content: flex-start; }
+		.product-gallery-badges.right { right: var(--gb-offset-mobile); justify-content: flex-end; }
+		.product-gallery-badge {
+			display: inline-flex;
+			align-items: center;
+			padding: var(--gb-padding-y) var(--gb-padding-x);
+			border-radius: var(--gb-radius);
+			font-size: var(--gb-size-mobile);
+			font-weight: var(--gb-weight);
+			line-height: 1.2;
+			letter-spacing: var(--gb-letter-spacing);
+			color: var(--gb-text);
+			background: var(--gb-bg, transparent);
+		}
+		.product-gallery-badges--uppercase .product-gallery-badge { text-transform: uppercase; }
+		.product-gallery-badge--sale { --gb-bg: var(--gb-sale-bg); }
+		.product-gallery-badge--soldout { --gb-bg: var(--gb-soldout-bg); }
+		.product-gallery-badge--preorder { --gb-bg: var(--gb-preorder-bg); }
+		.product-gallery-badge--group-1 { --gb-bg: var(--gb-group-1-bg); }
+		.product-gallery-badge--group-2 { --gb-bg: var(--gb-group-2-bg); }
+		.product-gallery-badge--group-3 { --gb-bg: var(--gb-group-3-bg); }
+		.product-gallery-badge--group-4 { --gb-bg: var(--gb-group-4-bg); }
+		[dir="rtl"] .product-gallery-badges.left { left: auto; right: var(--gb-offset-mobile); }
+		[dir="rtl"] .product-gallery-badges.right { right: auto; left: var(--gb-offset-mobile); }
+		@media only screen and (min-width: 768px) {
+			.product-gallery-badges { max-width: calc(100% - (var(--gb-offset-desktop) * 2)); }
+			.product-gallery-badges.top { top: var(--gb-offset-desktop); }
+			.product-gallery-badges.bottom { bottom: var(--gb-offset-desktop); }
+			.product-gallery-badges.left { left: var(--gb-offset-desktop); }
+			.product-gallery-badges.right { right: var(--gb-offset-desktop); }
+			[dir="rtl"] .product-gallery-badges.left { right: var(--gb-offset-desktop); }
+			[dir="rtl"] .product-gallery-badges.right { left: var(--gb-offset-desktop); }
+			.product-gallery-badge { font-size: var(--gb-size-desktop); }
+		}
+	{%- endstyle -%}
+	<div
+		id="gallery-badges-{{ section.id }}"
+		class="product-gallery-badges {{ gb_position_class }}{% if gb.gallery_badges_uppercase %} product-gallery-badges--uppercase{% endif %}"
+		style="
+			--gb-text: {{ gb_text }};
+			--gb-sale-bg: {{ gb_sale_bg }};
+			--gb-soldout-bg: {{ gb_soldout_bg }};
+			--gb-preorder-bg: {{ gb_preorder_bg }};
+			--gb-group-1-bg: {{ group_1_bg }};
+			--gb-group-2-bg: {{ group_2_bg }};
+			--gb-group-3-bg: {{ group_3_bg }};
+			--gb-group-4-bg: {{ group_4_bg }};
+			--gb-size-mobile: {{ gb.gallery_badges_size_mobile | default: 11 }}px;
+			--gb-size-desktop: {{ gb.gallery_badges_size_desktop | default: 12 }}px;
+			--gb-offset-mobile: {{ gb.gallery_badges_offset_mobile | default: 12 }}px;
+			--gb-offset-desktop: {{ gb.gallery_badges_offset_desktop | default: 20 }}px;
+			--gb-radius: {{ gb.gallery_badges_radius | default: 0 }}px;
+			--gb-padding-y: {{ gb.gallery_badges_padding_y | default: 5 }}px;
+			--gb-padding-x: {{ gb.gallery_badges_padding_x | default: 10 }}px;
+			--gb-weight: {% if gb.gallery_badges_bold %}700{% else %}400{% endif %};
+			--gb-letter-spacing: {{ gb.gallery_badges_letter_spacing | default: 0 | divided_by: 100.0 }}em;
+		"
+	>
+		{{- gb_html | strip -}}
+	</div>
+{%- endif -%}
