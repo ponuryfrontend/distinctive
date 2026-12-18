@@ -60,7 +60,7 @@
             "gallery_badges_preorder_bg": "rgba(0,0,0,0)",
             "gallery_badges_group_1_bg": "rgba(0,0,0,0)",
             "gallery_badges_group_2_bg": "rgba(0,0,0,0)",
-            "gallery_badges_group_3_bg": "rgba(0,0,0,0)",
+            "gallery_badges_group_3_bg": "#FAF8F6",
             "gallery_badges_group_4_bg": "rgba(0,0,0,0)",
             "gallery_badges_size_desktop": 12,
             "gallery_badges_size_mobile": 11,
