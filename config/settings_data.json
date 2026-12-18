@@ -85,6 +85,7 @@
     "custom_product_badge_group_1_color": "rgba(0,0,0,0)",
     "custom_product_badge_group_2_tag_names": "Sales",
     "custom_product_badge_group_2_color": "rgba(0,0,0,0)",
+    "custom_product_badge_group_3_tag_names": "Wysyłka 4-5 dni roboczych",
     "color_swatches": "Tan: #BA9066\nEcru: #F7F4F2\nBeige: #C9BCA9\nLight Beige: #E4DBDA\nChocolate: #765442\nRed: #b32219\nBlack: #000000\nNavy Blue: #1F2639\nNavy: #3f5068\nToupe: #a98e73\nRed Wine: #771307\nPastel Pink: #FFD9EA\nPink: #D796B5\nMagenta: #BA005D\nOlive: #715D07\nGray: #9E9C9B\nLilac: #B5A3B4\nOrange: #FC7747\nLimon: #E0DD12\nMint: #D9E3CF\nBaby Blue: #7CA3D6\nCamel: #C68044\nGrafit: #5B4F4F\nLight Sand: #e7d7be\nPelican: #9e9986\nLight Melange: #d2d2d2\nDark Melange: #9b9b9b\nMelange: #726D6E\nWarm: #d8b9a7\nCappuccino: #9d8475\nYellow: #f6db8a\nPeach: #f0817f\nStone: #cbb9a5\nBrown: #543a29\nPurple: #6D5E83\nSand: #BCA99A\nAlmond: #d4b5a6\nSage: #7e8270\nBlack Stripes: black-stripes.jpg\nSapphire: #1653bd\nDark Chocolate: #33282e\nWarm Toupe: #ad8c83\nBurgund: #5A2B3B\nEspresso: #2B1F1D\nAqua Sky: #A3DAD4",
     "sibling_style": "swatch",
     "cart_terms_conditions_enable": true,
