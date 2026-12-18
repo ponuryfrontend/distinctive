@@ -1257,8 +1257,21 @@
 						{ "value": "bottom_right", "label": "Bottom right" }
 					],
 					"default": "top_left",
-					"label": "Position",
-					"info": "Bottom left is used by the pre-order label on mobile, bottom right by thumbnails on desktop."
+					"label": "Position (desktop)",
+					"info": "Desktop starts at 1068px. Bottom right is used by thumbnails."
+				},
+				{
+					"type": "select",
+					"id": "gallery_badges_position_mobile",
+					"options": [
+						{ "value": "top_left", "label": "Top left" },
+						{ "value": "top_right", "label": "Top right" },
+						{ "value": "bottom_left", "label": "Bottom left" },
+						{ "value": "bottom_right", "label": "Bottom right" }
+					],
+					"default": "top_left",
+					"label": "Position (mobile and tablet)",
+					"info": "Below 1068px. Bottom left is used by the pre-order label."
 				},
 				{
 					"type": "checkbox",
@@ -1350,7 +1363,7 @@
 					"max": 20,
 					"step": 1,
 					"unit": "px",
-					"label": "Font size (mobile)",
+					"label": "Font size (mobile and tablet)",
 					"default": 11
 				},
 				{
@@ -1421,7 +1434,7 @@
 					"max": 40,
 					"step": 2,
 					"unit": "px",
-					"label": "Distance from image edge (mobile)",
+					"label": "Distance from image edge (mobile and tablet)",
 					"default": 12
 				}
 			]
