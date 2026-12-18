@@ -232,7 +232,8 @@
       "material_and_care": {
         "title": "SKŁAD I PIELĘGNACJA",
         "material": "Skład:",
-        "care": "Pielęgnacja:"
+        "care": "Pielęgnacja:",
+        "production": "Produkcja:"
       },
       "pre_order_countdown": {
         "days": "d",

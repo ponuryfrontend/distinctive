@@ -113,7 +113,8 @@
       "material_and_care": {
         "title": "Matières et entretien",
         "material": "Composition :",
-        "care": "Entretien :"
+        "care": "Entretien :",
+        "production": "Fabrication :"
       },
       "pre_order_countdown": {
         "days": "j",

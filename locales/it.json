@@ -112,7 +112,8 @@
       "material_and_care": {
         "title": "Materiali e cura",
         "material": "Composizione:",
-        "care": "Cura:"
+        "care": "Cura:",
+        "production": "Produzione:"
       },
       "pre_order_countdown": {
         "days": "g",

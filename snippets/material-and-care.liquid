@@ -11,6 +11,7 @@
 	assign material_and_care = product.metafields.custom.material_and_care.value
 	assign material = material_and_care.material.value
 	assign description = material_and_care.description
+	assign production = material_and_care.production.value
 	assign care_items = material_and_care.care.value
 -%}
 {%- comment -%}
@@ -22,6 +23,10 @@
 {%- if material != blank -%}
 	<h4 class="material-care__subheading">{{ 'products.product.material_and_care.material' | t }}</h4>
 	<p class="material-care__material">{{ material }}</p>
+{%- endif -%}
+{%- if production != blank -%}
+	<h4 class="material-care__subheading">{{ 'products.product.material_and_care.production' | t }}</h4>
+	<p class="material-care__material material-care__production">{{ production }}</p>
 {%- endif -%}
 {%- if description != blank or care_items.size > 0 -%}
 	<h4 class="material-care__subheading">{{ 'products.product.material_and_care.care' | t }}</h4>

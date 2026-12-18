@@ -112,7 +112,8 @@
       "material_and_care": {
         "title": "Malzeme ve bakım",
         "material": "Kompozisyon:",
-        "care": "Bakım:"
+        "care": "Bakım:",
+        "production": "Üretim:"
       },
       "pre_order_countdown": {
         "days": "g",

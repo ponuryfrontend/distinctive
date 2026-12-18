@@ -111,7 +111,8 @@
       "material_and_care": {
         "title": "Materiaal en onderhoud",
         "material": "Samenstelling:",
-        "care": "Onderhoud:"
+        "care": "Onderhoud:",
+        "production": "Productie:"
       },
       "pre_order_countdown": {
         "days": "d",
