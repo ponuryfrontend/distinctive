@@ -586,6 +586,7 @@
   },
   "size_guide": {
     "trigger": "Sprawdź rozmiar",
+    "size_chart": "Tabela rozmiarów",
     "close": "Zamknij",
     "title": "Rozmiarówka",
     "bust": "Biust",

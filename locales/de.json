@@ -1580,6 +1580,7 @@
   },
   "size_guide": {
     "trigger": "Größentabelle",
+    "size_chart": "Größentabelle",
     "close": "Schließen",
     "title": "Größentabelle",
     "bust": "Brustumfang",

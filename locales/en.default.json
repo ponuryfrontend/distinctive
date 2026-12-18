@@ -1616,6 +1616,7 @@
   },
   "size_guide": {
     "trigger": "Size guide",
+    "size_chart": "Size chart",
     "close": "Close",
     "title": "Size guide",
     "bust": "Bust",

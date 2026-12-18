@@ -1928,3 +1928,26 @@
       color: var(--color-accent); }
       .side-panel-links--link:hover svg {
         fill: var(--color-accent); }
+
+.product-size-chart-link {
+  display: flex;
+  justify-content: flex-end; }
+  .product-size-chart-link__button {
+    background: none;
+    border: 0;
+    padding: 0;
+    margin: 0;
+    font-family: inherit;
+    font-weight: 400;
+    font-size: 0.8125rem;
+    line-height: 1.4;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--color-body);
+    cursor: pointer; }
+    .product-size-chart-link__button:hover {
+      text-decoration: underline;
+      text-underline-offset: 3px; }
+
+body:not(:has(.sg[data-size-guide])) .product-size-chart-link {
+  display: none; }

@@ -299,6 +299,23 @@
             -%}
             {% render 'product-option', option_type: option_type, color_picker_size: color_picker_size, color_picker_use_variants: color_picker_use_variants, product: product, option: option, forloop: forloop, product_form_id: product_form_id, sizing_link: sizing_link, inventory_block: option_inventory_block, section: section %}
           {%- endfor -%}
+          {%- liquid
+            assign size_chart_option = block.settings.sizing_guide_variant | default: 'Size' | downcase | strip
+            assign has_size_option = false
+            for option in product.options_with_values
+              assign option_slug = option.name | downcase | strip
+              if option_slug == size_chart_option
+                assign has_size_option = true
+              endif
+            endfor
+          -%}
+          {%- if has_size_option -%}
+            <div class="product-form__input product-size-chart-link">
+              <button type="button" class="product-size-chart-link__button" data-size-guide-open="{{ product.id }}" aria-haspopup="dialog">
+                {{- 'size_guide.size_chart' | t -}}
+              </button>
+            </div>
+          {%- endif -%}
         </div>
         <span
           id="SelectedVariant-{{ section.id }}"
