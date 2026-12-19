@@ -270,63 +270,7 @@
       "type": "blog-content",
       "name": "Blog content",
       "settings": {
-        "html": "<p><meta charset=\"utf-8\"><meta charset=\"utf-8\"></p>\n<h2 dir=\"ltr\"><span>Longsleeve z modalu zimą: cztery sposoby</span></h2>\n<p dir=\"ltr\"><a href=\"https://nudyess.com/products/klasyczna-bluzka-longsleeve-z-modalu\"><span>Longsleeve z mikromodalu</span></a><span> to dopasowana czarna bluzka z okrągłym dekoltem i długim rękawem. Zimą noszę go częściej niż latem, bo to najbardziej uniwersalna pierwsza warstwa, jaką mam w szafie.</span></p>\n<h3 dir=\"ltr\"><span>1. Pod moherowy sweter</span></h3>\n<p dir=\"ltr\"><span>Moher grzeje jak mało co, ale u wielu kobiet drapie przy szyi i na nadgarstkach. Longsleeve pod spodem rozwiązuje ten problem: skóra dotyka gładkiego modalu, a moher pracuje na wierzchu. Bonus: czarny longsleeve wystający spod rękawa swetra wygląda celowo, nie jak przypadek. Jeśli Twój sweter zostawia włoski na wszystkim dookoła, zajrzyj do tekstu o tym, </span><a href=\"https://nudyess.com/blogs/aktualnosci/dlaczego-moherowy-sweter-gubi-wlokna\"><span>dlaczego moherowy sweter gubi włókna</span></a><span>.</span></p>\n<h3 dir=\"ltr\"><span>2. Pod sukienkę na ramiączkach lub z siateczki</span></h3>\n<p dir=\"ltr\"><span>Letnią sukienkę na ramiączkach możesz nosić w grudniu, jeśli założysz pod nią dopasowany longsleeve. To stylizacja prosto z lat 90.: gładki czarny rękaw, sukienka na wierzch, kryjące rajstopy i ciężkie buty. Podobnie działa z siateczką, o czym piszę szerzej w tekście </span><a href=\"https://nudyess.com/blogs/aktualnosci/siateczka-zima-jak-nosic\"><span>siateczka zimą</span></a><span>.</span></p>\n<h3 dir=\"ltr\"><span>3. Z marynarką do pracy</span></h3>\n<p dir=\"ltr\"><span>Pod marynarką longsleeve zastępuje koszulę, która się gniecie i wychodzi ze spodni. Gładki modal nie tworzy zgrubień pod rękawami marynarki, a okrągły dekolt wygląda schludnie. Jeśli wolisz, żeby nic się nie wysuwało, rozważ też </span><a href=\"https://nudyess.com/blogs/aktualnosci/body-do-pracy-pod-marynarke\"><span>body do pracy</span></a><span>.</span></p>\n<h3 dir=\"ltr\"><span>4. W komplecie ze spódnicą Dancing</span></h3>\n<p dir=\"ltr\"><span>Longsleeve i spódnica z tego samego mikromodalu tworzą spójny czarny komplet, który z daleka wygląda jak sukienka. Pełną stylizację znajdziesz niżej.</span></p>",
-        "narrow_width": true,
-        "disable_top_spacing": true,
-        "disable_bottom_spacing": false
-      }
-    },
-    "featured_collection_c33q39": {
-      "type": "featured-collection",
-      "disabled": true,
-      "name": "Featured collection",
-      "settings": {
-        "heading": "Odkryj nasze sukienki do pracy",
-        "description": "<p>Sprawdź nasze eleganckie sukienki, które będą idealne do pracy i do biura.</p>",
-        "collection": "sukienki-do-pracy",
-        "display_type": "grid",
-        "product_limit": 4,
-        "columns_desktop": 4,
-        "show_view_all": true,
-        "mobile_swipe": false,
-        "show_progress_bar": false,
-        "disable_top_spacing": false,
-        "disable_bottom_spacing": false
-      }
-    },
-    "featured_collection_YgXKpA": {
-      "type": "featured-collection",
-      "disabled": true,
-      "name": "Featured collection",
-      "settings": {
-        "heading": "Odkryj nasze sukienki",
-        "description": "<p>Sprawdź nasze idealnie dopasowane sukienki o różnych długościach i dekoltach, uszytych z różnych naturalnych materiałów.</p>",
-        "collection": "sukienki",
-        "display_type": "grid",
-        "product_limit": 4,
-        "columns_desktop": 4,
-        "show_view_all": true,
-        "mobile_swipe": false,
-        "show_progress_bar": false,
-        "disable_top_spacing": false,
-        "disable_bottom_spacing": true
-      }
-    },
-    "blog_content_QHXqh9": {
-      "type": "blog-content",
-      "name": "Blog content",
-      "settings": {
-        "html": "<p><meta charset=\"utf-8\"><meta charset=\"utf-8\"></p>\n<h2 dir=\"ltr\"><span>Spódnica Dancing zimą: mini, która nie marznie</span></h2>\n<p dir=\"ltr\"><a href=\"https://nudyess.com/products/czarna-drapowana-spodnica-mini-z-modalu\"><span>Dancing</span></a><span> to marszczona spódnica mini z wysokim stanem i szerokim pasem w talii. Ma drapowania z przodu i wzdłuż boków oraz asymetryczny dół z efektem kopertowego przełożenia. Mini zimą wymaga trzech decyzji: rajstopy, buty i długość okrycia.</span></p>\n<ul>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Rajstopy kryjące.</span><span> Przy mini najlepiej sprawdzają się czarne kryjące, mniej więcej od 60 den wzwyż. Tworzą jednolitą linię z czarną spódnicą i dają więcej ciepła niż cienkie, a nogi wyglądają spójnie z resztą stylizacji.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Wysokie kozaki.</span><span> Zostawiają między dołem spódnicy a cholewką tylko kawałek nogi i chronią przed wiatrem. Przy płaskiej podeszwie stylizacja jest dzienna, przy obcasie wieczorowa.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Płaszcz dłuższy niż spódnica.</span><span> Długi płaszcz zakrywa mini w całości i wizualnie porządkuje proporcje: z zewnątrz widać tylko płaszcz i kozaki, a efekt odsłaniasz dopiero w środku.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Góra: krótko lub wpuszczona.</span><span> Szeroki pas w talii jest ozdobą spódnicy, więc warto go pokazać. Sweter wpuść do środka albo wybierz krótszy krój. Długi sweter oversize przykryje pas i drapowania.</span></p>\n</li>\n</ul>\n<p dir=\"ltr\"><span>Przy rajstopach pod modalem zimą może pojawić się elektryzowanie i spódnica zaczyna przylegać do nóg. Jak temu zapobiec, opisuję w tekście o tym, </span><a href=\"https://nudyess.com/blogs/aktualnosci/sukienka-z-modalu-co-pod-spod\"><span>co założyć pod sukienkę z modalu</span></a><span>.</span></p>",
-        "narrow_width": true,
-        "disable_top_spacing": true,
-        "disable_bottom_spacing": false
-      }
-    },
-    "blog_content_w4k6Rk": {
-      "type": "blog-content",
-      "name": "Blog content",
-      "settings": {
-        "html": "<p><meta charset=\"utf-8\"><meta charset=\"utf-8\"></p>\n<h2 dir=\"ltr\"><span>Sukienka Star zimą: od świątecznego stołu po styczniową kolację</span></h2>\n<p dir=\"ltr\"><a href=\"https://nudyess.com/products/star-elegancka-sukienka-midi-z-dekoltem-v-z-modalu-black\"><span>Star</span></a><span> to dopasowana sukienka midi z kopertowym dekoltem w kształcie litery V. Na biuście ma podwójną warstwę materiału i przeszycie tuż pod nim, więc dobrze trzyma biust i można ją nosić bez stanika. Nie ma żadnych zapięć, suwaków ani haftek. Zimą ważny jest jeszcze jeden detal: marszczenia wzdłuż bocznych szwów pozwalają samodzielnie regulować długość.</span></p>\n<p dir=\"ltr\"><span>W praktyce oznacza to, że jedną sukienkę możesz nosić na dwa sposoby. Podciągnięta nieco wyżej odsłania cholewkę kozaków i wygląda bardziej dziennie. Opuszczona do pełnej długości midi zakrywa łydki i daje więcej ciepła w drodze na kolację.</span></p>\n<h3 dir=\"ltr\"><span>Jak ubrać Star, gdy jest zimno</span></h3>\n<ul>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Na wieczór:</span><span> czarne rajstopy, botki lub szpilki, długi wełniany płaszcz i duży szal. W restauracji zostajesz w samej sukience, a dekolt i dopasowany krój robią całą robotę.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Na dzień:</span><span> gruby sweter narzucony na ramiona albo krótki kardigan zapięty na jeden guzik, do tego kozaki na płaskiej podeszwie. Sukienka przestaje być „wieczorowa” i nadaje się na rodzinny obiad albo spotkanie.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Na imprezę:</span><span> sama sukienka, cieliste lub czarne rajstopy i okrycie, które łatwo zostawić w szatni. Jeśli planujesz kilka wyjść w sezonie, zajrzyj do tekstu o tym, jak </span><a href=\"https://nudyess.com/blogs/aktualnosci/karnawal-sukienka-czy-spodnie\"><span>przejść cały karnawał w kilku rzeczach</span></a><span>.</span></p>\n</li>\n</ul>",
+        "html": "<p><meta charset=\"utf-8\"><meta charset=\"utf-8\"></p>\n<h2 dir=\"ltr\"><span>Ojos: top, który sama wiążesz</span></h2>\n<p dir=\"ltr\"><a href=\"https://nudyess.com/products/ojos-top-z-odkrytymi-plecami-prazkowana-bawelna\"><span>Ojos</span></a><span> to czarny top z prążkowanej bawełny z okrągłym dekoltem i długimi, dopasowanymi rękawami. Z tyłu ma asymetryczne wycięcie spięte cienkim sznurkiem z tej samej dzianiny, który wiążesz samodzielnie. Kończy się tuż nad linią bioder, więc najlepiej wygląda ze spodniami lub spódnicą z wysokim stanem.</span></p>\n<p dir=\"ltr\"><span>Zimą wiązanie ma praktyczną zaletę: to Ty decydujesz, jak mocno je ściągnąć i jak bardzo wycięcie się otworzy. Ojos z szerokimi czarnymi spodniami daje spójny komplet, w którym całą robotę robią plecy. Na drogę wystarczy płaszcz, a w środku top zostaje sam.</span></p>",
         "narrow_width": true,
         "disable_top_spacing": true,
         "disable_bottom_spacing": false
@@ -391,7 +335,7 @@
       ],
       "name": "Featured product",
       "settings": {
-        "product": "star-elegancka-sukienka-midi-z-dekoltem-v-z-modalu-black",
+        "product": "ojos-prazkowana-bluzka-damska-z-odkrytymi-plecami-i-wiazaniem-burgundowa",
         "show_taxes_included": false,
         "enable_sticky_info": false,
         "display_slider_pagination": true,
@@ -402,6 +346,62 @@
         "enable_video_looping": false,
         "disable_top_spacing": false,
         "disable_bottom_spacing": true
+      }
+    },
+    "featured_collection_c33q39": {
+      "type": "featured-collection",
+      "disabled": true,
+      "name": "Featured collection",
+      "settings": {
+        "heading": "Odkryj nasze sukienki do pracy",
+        "description": "<p>Sprawdź nasze eleganckie sukienki, które będą idealne do pracy i do biura.</p>",
+        "collection": "sukienki-do-pracy",
+        "display_type": "grid",
+        "product_limit": 4,
+        "columns_desktop": 4,
+        "show_view_all": true,
+        "mobile_swipe": false,
+        "show_progress_bar": false,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "featured_collection_YgXKpA": {
+      "type": "featured-collection",
+      "disabled": true,
+      "name": "Featured collection",
+      "settings": {
+        "heading": "Odkryj nasze sukienki",
+        "description": "<p>Sprawdź nasze idealnie dopasowane sukienki o różnych długościach i dekoltach, uszytych z różnych naturalnych materiałów.</p>",
+        "collection": "sukienki",
+        "display_type": "grid",
+        "product_limit": 4,
+        "columns_desktop": 4,
+        "show_view_all": true,
+        "mobile_swipe": false,
+        "show_progress_bar": false,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": true
+      }
+    },
+    "blog_content_QHXqh9": {
+      "type": "blog-content",
+      "name": "Blog content",
+      "settings": {
+        "html": "<p><meta charset=\"utf-8\"><meta charset=\"utf-8\"></p>\n<h2 dir=\"ltr\"><span>Spódnica Dancing zimą: mini, która nie marznie</span></h2>\n<p dir=\"ltr\"><a href=\"https://nudyess.com/products/czarna-drapowana-spodnica-mini-z-modalu\"><span>Dancing</span></a><span> to marszczona spódnica mini z wysokim stanem i szerokim pasem w talii. Ma drapowania z przodu i wzdłuż boków oraz asymetryczny dół z efektem kopertowego przełożenia. Mini zimą wymaga trzech decyzji: rajstopy, buty i długość okrycia.</span></p>\n<ul>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Rajstopy kryjące.</span><span> Przy mini najlepiej sprawdzają się czarne kryjące, mniej więcej od 60 den wzwyż. Tworzą jednolitą linię z czarną spódnicą i dają więcej ciepła niż cienkie, a nogi wyglądają spójnie z resztą stylizacji.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Wysokie kozaki.</span><span> Zostawiają między dołem spódnicy a cholewką tylko kawałek nogi i chronią przed wiatrem. Przy płaskiej podeszwie stylizacja jest dzienna, przy obcasie wieczorowa.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Płaszcz dłuższy niż spódnica.</span><span> Długi płaszcz zakrywa mini w całości i wizualnie porządkuje proporcje: z zewnątrz widać tylko płaszcz i kozaki, a efekt odsłaniasz dopiero w środku.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Góra: krótko lub wpuszczona.</span><span> Szeroki pas w talii jest ozdobą spódnicy, więc warto go pokazać. Sweter wpuść do środka albo wybierz krótszy krój. Długi sweter oversize przykryje pas i drapowania.</span></p>\n</li>\n</ul>\n<p dir=\"ltr\"><span>Przy rajstopach pod modalem zimą może pojawić się elektryzowanie i spódnica zaczyna przylegać do nóg. Jak temu zapobiec, opisuję w tekście o tym, </span><a href=\"https://nudyess.com/blogs/aktualnosci/sukienka-z-modalu-co-pod-spod\"><span>co założyć pod sukienkę z modalu</span></a><span>.</span></p>",
+        "narrow_width": true,
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": false
+      }
+    },
+    "blog_content_w4k6Rk": {
+      "type": "blog-content",
+      "name": "Blog content",
+      "settings": {
+        "html": "<p><meta charset=\"utf-8\"><meta charset=\"utf-8\"></p>\n<h2 dir=\"ltr\"><span>Sukienka Star zimą: od świątecznego stołu po styczniową kolację</span></h2>\n<p dir=\"ltr\"><a href=\"https://nudyess.com/products/star-elegancka-sukienka-midi-z-dekoltem-v-z-modalu-black\"><span>Star</span></a><span> to dopasowana sukienka midi z kopertowym dekoltem w kształcie litery V. Na biuście ma podwójną warstwę materiału i przeszycie tuż pod nim, więc dobrze trzyma biust i można ją nosić bez stanika. Nie ma żadnych zapięć, suwaków ani haftek. Zimą ważny jest jeszcze jeden detal: marszczenia wzdłuż bocznych szwów pozwalają samodzielnie regulować długość.</span></p>\n<p dir=\"ltr\"><span>W praktyce oznacza to, że jedną sukienkę możesz nosić na dwa sposoby. Podciągnięta nieco wyżej odsłania cholewkę kozaków i wygląda bardziej dziennie. Opuszczona do pełnej długości midi zakrywa łydki i daje więcej ciepła w drodze na kolację.</span></p>\n<h3 dir=\"ltr\"><span>Jak ubrać Star, gdy jest zimno</span></h3>\n<ul>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Na wieczór:</span><span> czarne rajstopy, botki lub szpilki, długi wełniany płaszcz i duży szal. W restauracji zostajesz w samej sukience, a dekolt i dopasowany krój robią całą robotę.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Na dzień:</span><span> gruby sweter narzucony na ramiona albo krótki kardigan zapięty na jeden guzik, do tego kozaki na płaskiej podeszwie. Sukienka przestaje być „wieczorowa” i nadaje się na rodzinny obiad albo spotkanie.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Na imprezę:</span><span> sama sukienka, cieliste lub czarne rajstopy i okrycie, które łatwo zostawić w szatni. Jeśli planujesz kilka wyjść w sezonie, zajrzyj do tekstu o tym, jak </span><a href=\"https://nudyess.com/blogs/aktualnosci/karnawal-sukienka-czy-spodnie\"><span>przejść cały karnawał w kilku rzeczach</span></a><span>.</span></p>\n</li>\n</ul>",
+        "narrow_width": true,
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": false
       }
     },
     "blog_content_UKX9q6": {
@@ -593,11 +593,11 @@
     "blog_content_jgXw8m",
     "featured_product_YXgMy8",
     "blog_content_tLm4r3",
+    "featured_product_jcRqyh",
     "featured_collection_c33q39",
     "featured_collection_YgXKpA",
     "blog_content_QHXqh9",
     "blog_content_w4k6Rk",
-    "featured_product_jcRqyh",
     "blog_content_UKX9q6",
     "featured_product_mQYUfw",
     "blog_content_tNWrxK",
