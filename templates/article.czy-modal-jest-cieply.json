@@ -1,0 +1,257 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "blog_post_header_X4WwjH": {
+      "type": "blog-post-header",
+      "name": "Blog Post Header",
+      "settings": {
+        "title": "",
+        "article_show_date": true,
+        "article_show_author": true
+      }
+    },
+    "main-article": {
+      "type": "main-article",
+      "blocks": {
+        "share_iEFp4q": {
+          "type": "share",
+          "disabled": true,
+          "settings": {}
+        },
+        "content": {
+          "type": "content",
+          "settings": {}
+        },
+        "tags": {
+          "type": "tags",
+          "settings": {}
+        },
+        "post_navigation": {
+          "type": "post_navigation",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "share_iEFp4q",
+        "content",
+        "tags",
+        "post_navigation"
+      ],
+      "disabled": true,
+      "settings": {
+        "article_show_header": true,
+        "article_show_date": true,
+        "article_show_author": true,
+        "article_show_comments": true
+      }
+    },
+    "blog_content_7MMNfX": {
+      "type": "blog-content",
+      "name": "Blog content",
+      "settings": {
+        "html": "<p><meta charset=\"utf-8\"><meta charset=\"utf-8\"></p>\n<p dir=\"ltr\"><span>Ta sytuacja zdarza się bardzo wielu kobietom. W przymierzalni sukienka wygląda idealnie. Wieczorem, w innym świetle, nagle widać krawędź majtek na biodrach, linię biustonosza na plecach i każde miejsce, w którym bielizna lekko się wcina. Pierwsza myśl brzmi zwykle: „to coś ze mną nie tak”. Nie, to nie Ty. To fizyka cienkiej, miękkiej dzianiny.</span></p>\n<p dir=\"ltr\"><span>Od razu chcę powiedzieć jedno: ten tekst nie jest o ukrywaniu ciała. Ciało ma kształty, fałdki i krągłości, i dopasowana sukienka ma prawo je pokazywać. Chodzi o coś innego: o to, żeby sukienka układała się gładko, a jedyną linią, którą widać, była linia Twojej sylwetki, a nie krawędź bielizny czy naciągnięty materiał. O tym, jak budować spokojniejszą relację z własnym ciałem, piszę w osobnym tekście </span><a href=\"https://nudyess.com/blogs/aktualnosci/body-positivity-a-body-neutrality\"><span>body positivity a body neutrality</span></a><span>.</span></p>\n<h2 dir=\"ltr\"><span>Dlaczego modal pokazuje więcej niż bawełna</span></h2>\n<p dir=\"ltr\"><span>Mikromodal, z którego szyję sukienki Star i Valentines oraz spódnicę Dancing, ma trzy cechy, które sprawiają, że jest jednocześnie piękny i wymagający.</span></p>\n<ul>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Jest cienki i lejący.</span><span> Bardzo cienkie włókna tworzą dzianinę, która nie ma własnej sztywności. Nie „stoi” nad ciałem jak gruba bawełna czy prążek, tylko opada i przylega.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Jest gładki i lekko odbija światło.</span><span> Na gładkiej powierzchni każde wybrzuszenie rzuca cień. Krawędź bielizny, która pod matową, grubą dzianiną byłaby niewidoczna, na mikromodalu tworzy wyraźną linię światła i cienia.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Ma domieszkę lycry.</span><span> Dzianina przylega do ciała i dopasowuje się do niego, więc odwzorowuje wszystko, co jest pod spodem, łącznie ze szwami i gumkami.</span></p>\n</li>\n</ul>\n<p dir=\"ltr\"><span>Dla porównania: gruba dzianina prążkowana działa odwrotnie. Pionowe prążki rozpraszają światło i maskują drobne nierówności. Szerzej porównuję materiały w przewodniku </span><a href=\"https://nudyess.com/blogs/aktualnosci/z-jakiego-materialu-body\"><span>z jakiego materiału wybrać body</span></a><span>.</span></p>\n<h2 dir=\"ltr\"><span>Test bocznego światła: sprawdź sukienkę tak, jak zobaczą ją inni</span></h2>\n<p dir=\"ltr\"><span>Lustro w przymierzalni albo w łazience zwykle oświetla Cię od przodu. Światło padające na wprost spłaszcza obraz i ukrywa linie. W prawdziwym życiu światło pada z boku: z okna w restauracji, z lampy w kącie pokoju, z witryny sklepowej. To ono wydobywa każdą krawędź.</span></p>\n<ol>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Stań bokiem do okna</span><span> w ciągu dnia albo bokiem do jedynej zapalonej lampy wieczorem.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Spójrz w lustro na biodra, pośladki i plecy.</span><span> To miejsca, w których bielizna zostawia linie najczęściej.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Obróć się powoli o 360 stopni.</span><span> Linia, której nie widać z przodu, może być wyraźna z tyłu albo z boku.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Usiądź i wstań.</span><span> Przy siadaniu dzianina naciąga się na biodrach i udach, więc pokazuje więcej niż na stojąco.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Zrób zdjęcie telefonem z boku.</span><span> Zdjęcie jest bardziej bezlitosne niż lustro i dokładnie pokaże to, co zobaczą inni.</span></p>\n</li>\n</ol>\n<p dir=\"ltr\"><span>Jeśli test wypada dobrze, sukienka jest gotowa. Jeśli widzisz linie, przyczyna prawie zawsze leży w jednym z trzech miejsc: w bieliźnie, w rozmiarze albo w kroju.</span></p>",
+        "narrow_width": true,
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": false
+      }
+    },
+    "featured_collection_GkcmU4": {
+      "type": "featured-collection",
+      "name": "Featured collection",
+      "settings": {
+        "heading": "Odkryj nasze ubrania z modalu",
+        "description": "<p>Znajdź swoją idealną sukienkę uszytą ze szlachetnego modalu.&nbsp;</p>",
+        "collection": "ubrania-damskie-z-modalu",
+        "display_type": "grid",
+        "product_limit": 4,
+        "columns_desktop": 4,
+        "show_view_all": true,
+        "mobile_swipe": false,
+        "show_progress_bar": false,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "blog_content_QEVyx3": {
+      "type": "blog-content",
+      "name": "Blog content",
+      "settings": {
+        "html": "<h2 dir=\"ltr\"><span>Przyczyna 1: bielizna</span></h2>\n<h3 dir=\"ltr\"><span>Majtki: liczy się krawędź, nie krój</span></h3>\n<p dir=\"ltr\"><span>Najczęstszy błąd to myślenie, że wystarczą stringi. Stringi usuwają linię na pośladkach, ale zostawiają gumkę na biodrach i na brzuchu, która pod cienkim modalem bywa równie widoczna. Pod dopasowaną sukienkę najważniejsze jest to, jak zakończona jest krawędź bielizny.</span></p>\n<ul>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Bielizna bezszwowa z wycinanymi krawędziami,</span><span> bez gumki i bez obszycia, leży płasko na skórze. To jedyne rozwiązanie, które pod mikromodalem jest naprawdę niewidoczne.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Wysoki stan zamiast niskiego.</span><span> Majtki kończące się w talii przenoszą krawędź w miejsce, w którym sukienka i tak jest najbardziej dopasowana i gdzie linia jest mniej widoczna niż na środku bioder.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Właściwy rozmiar bielizny.</span><span> Za małe majtki wcinają się w skórę i tworzą wałeczek nad krawędzią, który widać przez każdą dzianinę. Bielizna o rozmiar większa niż zwykle, ale bezszwowa, często daje gładszą linię.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Kolor dopasowany do skóry albo do sukienki.</span><span> Pod czarną sukienką z mikromodalu czarna bezszwowa bielizna jest najmniej widoczna. Pod beżową, taką jak Neil, wybierz odcień zbliżony do skóry, a nie białą.</span></p>\n</li>\n</ul>\n<h3 dir=\"ltr\"><span>Biustonosz: gładka miseczka albo brak</span></h3>\n<p dir=\"ltr\"><span>Koronka, szwy na miseczce i haftki na plecach odciskają się przez cienką dzianinę. Pod dopasowaną sukienkę z modalu najlepiej sprawdza się biustonosz z gładką, formowaną miseczką bez szwów i z szerokim, miękkim pasem na plecach. Wąski pas wcina się w skórę i tworzy poziomą linię na plecach, którą widać najczęściej.</span></p>\n<p dir=\"ltr\"><span>Część sukienek rozwiązuje ten problem w samym kroju. </span><a href=\"https://nudyess.com/products/star-elegancka-sukienka-midi-z-dekoltem-v-z-modalu-black\"><span>Star</span></a><span> ma podwójną warstwę materiału na biuście i szew tuż pod nim, dzięki czemu można ją nosić bez biustonosza. </span><a href=\"https://nudyess.com/products/valentines-czarna-sukienka-midi-z-asymetrycznym-dekoltem\"><span>Valentines</span></a><span> z asymetrycznym dekoltem na jedno ramię wymaga biustonosza bez ramiączek, klejącego albo nakładek. Wszystkie te opcje porównuję w przewodniku </span><a href=\"https://nudyess.com/blogs/aktualnosci/jaki-biustonosz-pod-odkryte-plecy\"><span>jaki biustonosz pod odkryte plecy i ramiona</span></a><span>.</span></p>\n<h3 dir=\"ltr\"><span>Body zamiast dwóch części</span></h3>\n<p dir=\"ltr\"><span>Gładkie, cienkie body pod sukienką zastępuje jednocześnie majtki i biustonosz. Nie ma gumki w talii ani na biodrach, więc znika najczęstsza linia. Ważne, żeby było cienkie, gładkie i w kolorze sukienki albo skóry. Grube, prążkowane body pod mikromodal doda objętości. Body z różnych materiałów znajdziesz w </span><a href=\"https://nudyess.com/collections/body\"><span>kolekcji body</span></a><span>.</span></p>\n<h3 dir=\"ltr\"><span>Halka z elastycznej dzianiny</span></h3>\n<p dir=\"ltr\"><span>Cienka halka z gładkiej dzianiny z elastanem tworzy dodatkową warstwę między ciałem a sukienką. Modal ślizga się po niej, zamiast przylegać do każdej krawędzi bielizny. Halka musi być elastyczna i dopasowana. Sztywna satyna pod dzianiną będzie się marszczyć. Szerzej o halkach piszę w tekście </span><a href=\"https://nudyess.com/blogs/aktualnosci/sukienka-z-siateczki-co-pod-spod\"><span>sukienka z siateczki: co pod spód</span></a><span>.</span></p>\n<h2 dir=\"ltr\"><span>Przyczyna 2: rozmiar</span></h2>\n<p dir=\"ltr\"><span>Dzianina z lycrą w odpowiednim rozmiarze lekko przylega. W za małym rozmiarze jest naciągnięta, a naciągnięta dzianina staje się cieńsza i gładsza, więc pokazuje więcej. Przy mikromodalu różnica między „dopasowana” a „naciągnięta” jest szczególnie widoczna.</span></p>\n<ul>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Jeśli jesteś pomiędzy rozmiarami, wybierz większy.</span><span> Sukienka z modalu w większym rozmiarze nadal będzie dopasowana, bo dzianina układa się blisko ciała, ale nie będzie naciągnięta.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Kieruj się obwodem bioder.</span><span> W dopasowanej sukience najwięcej naciągu jest na biodrach i pośladkach. To tam najszybciej pojawiają się linie.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Sprawdź na siedząco.</span><span> Jeśli przy siadaniu dzianina na udach i biodrach wyraźnie się rozciąga i jaśnieje, rozmiar jest za mały.</span></p>\n</li>\n</ul>\n<p dir=\"ltr\"><span>Sukienki Nudyess mają dwa rozmiary, XS/S i M/L. Obwody dla obu znajdziesz w </span><a href=\"https://nudyess.com/pages/tabela-rozmiarow\"><span>tabeli rozmiarów</span></a><span>.</span></p>\n<h2 dir=\"ltr\"><span>Przyczyna 3: krój</span></h2>\n<p dir=\"ltr\"><span>Projektując sukienki z mikromodalu, zawsze myślę o tym, jak dzianina zachowa się na prawdziwym ciele, a nie na manekinie. Kilka detali kroju robi ogromną różnicę.</span></p>\n<ul>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Marszczenia.</span><span> Tam, gdzie dzianina jest marszczona, nakłada się kilka warstw materiału, więc linie bielizny znikają w fałdach. Star jest marszczona na biodrach, a spódnica </span><a href=\"https://nudyess.com/products/czarna-drapowana-spodnica-mini-z-modalu\"><span>Dancing</span></a><span> ma marszczenia z przodu i po bokach. To nie przypadek.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Drapowanie i asymetria.</span><span> Ukośne linie i fałdy przyciągają wzrok i rozbijają gładką powierzchnię, na której każda krawędź byłaby widoczna. Taka jest asymetryczna sukienka maxi </span><a href=\"https://nudyess.com/products/bezowa-asymetryczna-sukienka-maxi-z-modalu\"><span>Neil</span></a><span>.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Podwójna warstwa w newralgicznych miejscach,</span><span> jak na biuście w Star, sprawia, że dzianina jest tam grubsza i mniej przezroczysta dla linii.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Ciemny kolor.</span><span> Czerń pochłania światło, więc cienie od krawędzi bielizny są na niej najmniej widoczne. Jasne kolory odbijają światło i pokazują więcej.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Bez zamków i haftek.</span><span> Star nie ma żadnych zapięć, więc nie ma też twardych elementów, które odznaczałyby się na plecach czy boku.</span></p>\n</li>\n</ul>",
+        "narrow_width": true,
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true
+      }
+    },
+    "featured_collection_YgXKpA": {
+      "type": "featured-collection",
+      "name": "Featured collection",
+      "settings": {
+        "heading": "Odkryj nasze sukienki",
+        "description": "<p>Sprawdź nasze idealnie dopasowane sukienki o różnych długościach i dekoltach, uszytych z różnych naturalnych materiałów.</p>",
+        "collection": "sukienki",
+        "display_type": "grid",
+        "product_limit": 4,
+        "columns_desktop": 4,
+        "show_view_all": true,
+        "mobile_swipe": false,
+        "show_progress_bar": false,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "blog_content_jgXw8m": {
+      "type": "blog-content",
+      "name": "Blog content",
+      "settings": {
+        "html": "<h2 dir=\"ltr\"><span>Najczęstsze problemy i ich rozwiązania</span></h2>\n<div dir=\"ltr\" align=\"left\">\n<table>\n<colgroup>\n<col width=\"140\">\n<col width=\"133\">\n<col width=\"167\">\n<col width=\"162\">\n</colgroup>\n<thead>\n<tr>\n<th scope=\"col\">\n<p dir=\"ltr\"><span>Co widać</span></p>\n</th>\n<th scope=\"col\">\n<p dir=\"ltr\"><span>Przyczyna</span></p>\n</th>\n<th scope=\"col\">\n<p dir=\"ltr\"><span>Rozwiązanie</span></p>\n</th>\n<th scope=\"col\">\n<p dir=\"ltr\"><span>Na co jeszcze zwrócić uwagę</span></p>\n</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>\n<p dir=\"ltr\"><span>Linia majtek na biodrach</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Gumka lub obszyta krawędź</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Bezszwowa bielizna z wycinanymi krawędziami</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Rozmiar bielizny, nie za mały</span></p>\n</td>\n</tr>\n<tr>\n<td>\n<p dir=\"ltr\"><span>Pozioma linia na plecach</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Wąski pas biustonosza</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Szeroki, miękki pas albo body</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Haftki w kolorze sukienki</span></p>\n</td>\n</tr>\n<tr>\n<td>\n<p dir=\"ltr\"><span>Zarys koronki lub szwów na biuście</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Koronkowa lub szyta miseczka</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Gładka, formowana miseczka</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Sukienka z podwójną warstwą na biuście</span></p>\n</td>\n</tr>\n<tr>\n<td>\n<p dir=\"ltr\"><span>Wałeczek nad krawędzią bielizny</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Za mała bielizna</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Bielizna o rozmiar większa, wysoki stan</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Halka z elastycznej dzianiny</span></p>\n</td>\n</tr>\n<tr>\n<td>\n<p dir=\"ltr\"><span>Dzianina jaśnieje na biodrach</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Za mały rozmiar sukienki</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Większy rozmiar</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Test na siedząco</span></p>\n</td>\n</tr>\n<tr>\n<td>\n<p dir=\"ltr\"><span>Sukienka klei się do rajstop</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Elektryzowanie</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Nawilżona skóra, halka</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Rajstopy z naturalną domieszką</span></p>\n</td>\n</tr>\n</tbody>\n</table>\n</div>\n<h2 dir=\"ltr\"><span>Zimą: elektryzowanie, które podkreśla każdą linię</span></h2>\n<p dir=\"ltr\"><span>W suchym, ogrzewanym powietrzu sukienka potrafi przykleić się do rajstop i do ciała. Przyklejona dzianina odwzorowuje bieliznę jeszcze dokładniej. Pomaga kilka prostych rzeczy: balsam nałożony na nogi pół godziny przed ubraniem się, halka między rajstopami a sukienką, rajstopy z domieszką bawełny albo wełny oraz nawilżacz powietrza w domu. W ostateczności możesz delikatnie przesunąć po wewnętrznej stronie sukienki metalowym wieszakiem, żeby rozładować napięcie.</span></p>\n<h2 dir=\"ltr\"><span>Pielęgnacja ma znaczenie</span></h2>\n<p dir=\"ltr\"><span>Dzianina z mikromodalu, która straciła sprężystość po praniu w zbyt wysokiej temperaturze albo suszeniu w suszarce, przestaje gładko przylegać. Tworzy drobne fałdki i nierówności, które wyglądają jak linie bielizny, choć nimi nie są. Dlatego warto prać ją w 30°C, na lewej stronie i suszyć na płasko. Wszystko o tym piszę w poradniku </span><a href=\"https://nudyess.com/blogs/aktualnosci/jak-prac-mikromodal\"><span>jak prać mikromodal</span></a><span>.</span></p>\n<h2 dir=\"ltr\"><span>Zanim wyjdziesz: krótka lista</span></h2>\n<ul>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Bielizna bezszwowa, w kolorze sukienki lub skóry, nie za mała.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Biustonosz z gładką miseczką i szerokim pasem albo body.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Sukienka w rozmiarze, który przylega, ale nie jest naciągnięty.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Test bocznego światła i zdjęcie z boku.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Zimą balsam i halka przeciw elektryzowaniu.</span></p>\n</li>\n</ul>\n<h2 dir=\"ltr\"><span>Sukienki z mikromodalu w Nudyess</span></h2>\n<p dir=\"ltr\"><span>Mikromodal wybieram do rzeczy, które mają być miękkie i blisko ciała, ale projektuję je tak, żeby gładko się układały: z marszczeniami, drapowaniem i podwójną warstwą tam, gdzie trzeba. Wieczorowa Star, asymetryczna Valentines, długa Neil, drapowana spódnica Dancing i bazowy </span><a href=\"https://nudyess.com/products/klasyczna-bluzka-longsleeve-z-modalu\"><span>longsleeve</span></a><span> należą do kolekcji </span><a href=\"https://nudyess.com/collections/ubrania-z-modalu\"><span>ubrań z modalu</span></a><span>.</span></p>\n<h2 dir=\"ltr\"><span>Podsumowanie</span></h2>\n<p dir=\"ltr\"><span>Dopasowana sukienka z modalu pokazuje więcej niż bawełna, bo jest cienka, gładka i przylega do ciała. </span><span>Zrób test bocznego światła, wybierz bezszwową bieliznę z wycinanymi krawędziami i biustonosz z gładką miseczką albo body, nie bierz za małego rozmiaru i szukaj krojów z marszczeniami i drapowaniem.</span><span> Wtedy jedyną linią, którą widać, będzie linia Twojej sylwetki, a sukienka będzie wyglądać tak, jak powinna: miękko, płynnie i elegancko.</span></p>",
+        "narrow_width": true,
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": false
+      }
+    },
+    "featured_collection_c33q39": {
+      "type": "featured-collection",
+      "name": "Featured collection",
+      "settings": {
+        "heading": "Odkryj nasze sukienki do pracy",
+        "description": "<p>Sprawdź nasze eleganckie sukienki, które będą idealne do pracy i do biura.</p>",
+        "collection": "sukienki-do-pracy",
+        "display_type": "grid",
+        "product_limit": 4,
+        "columns_desktop": 4,
+        "show_view_all": true,
+        "mobile_swipe": false,
+        "show_progress_bar": false,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "blog_content_tLm4r3": {
+      "type": "blog-content",
+      "name": "Blog content",
+      "settings": {
+        "html": "<h2 dir=\"ltr\"><span>FAQ: sukienka z modalu i bielizna</span></h2>\n<h3 dir=\"ltr\"><span>Dlaczego przez sukienkę z modalu widać bieliznę?</span></h3>\n<p dir=\"ltr\"><span>Modal jest cienki, gładki i lejący, a domieszka lycry sprawia, że przylega do ciała. Na gładkiej powierzchni każda krawędź bielizny rzuca cień, który pod grubszą, matową dzianiną byłby niewidoczny.</span></p>\n<h3 dir=\"ltr\"><span>Jaka bielizna pod dopasowaną sukienkę z modalu?</span></h3>\n<p dir=\"ltr\"><span>Bezszwowa, z wycinanymi krawędziami bez gumek, w kolorze sukienki lub skóry, najlepiej z wysokim stanem. Do tego biustonosz z gładką, formowaną miseczką i szerokim pasem albo cienkie, gładkie body.</span></p>\n<h3 dir=\"ltr\"><span>Czy stringi wystarczą pod obcisłą sukienkę?</span></h3>\n<p dir=\"ltr\"><span>Nie zawsze. Stringi usuwają linię na pośladkach, ale gumka na biodrach i brzuchu pod cienkim modalem nadal może być widoczna. Bezszwowa bielizna z wycinanymi krawędziami daje gładszą linię.</span></p>\n<h3 dir=\"ltr\"><span>Jaki rozmiar sukienki z modalu wybrać?</span></h3>\n<p dir=\"ltr\"><span>Taki, w którym dzianina przylega, ale nie jest naciągnięta. Jeśli jesteś pomiędzy rozmiarami, wybierz większy i kieruj się obwodem bioder, bo tam naciąg jest największy.</span></p>\n<h3 dir=\"ltr\"><span>Jak sprawdzić, czy przez sukienkę widać bieliznę?</span></h3>\n<p dir=\"ltr\"><span>Stań bokiem do okna lub lampy i spójrz w lustro na biodra, pośladki i plecy. Usiądź i wstań, a na koniec zrób zdjęcie z boku. Światło padające z boku pokazuje linie, których nie widać w świetle z przodu.</span></p>\n<h3 dir=\"ltr\"><span>Czy można nosić sukienkę z modalu bez biustonosza?</span></h3>\n<p dir=\"ltr\"><span>To zależy od kroju. Sukienki z podwójną warstwą materiału na biuście, takie jak Star, można nosić bez biustonosza. Przy pojedynczej warstwie warto wybrać nakładki albo biustonosz z gładką miseczką.</span></p>\n<h3 dir=\"ltr\"><span>Dlaczego sukienka z modalu klei się do rajstop?</span></h3>\n<p dir=\"ltr\"><span>Zimą suche, ogrzewane powietrze sprzyja elektryzowaniu. Pomaga balsam na nogi, halka między rajstopami a sukienką, rajstopy z naturalną domieszką i nawilżacz powietrza.</span></p>\n<h3 dir=\"ltr\"><span>Jak sprawić, żeby sukienka z modalu długo gładko się układała?</span></h3>\n<p dir=\"ltr\"><span>Pierz ją w 30°C na lewej stronie, z niskim wirowaniem, i susz na płasko. Dzianina, która straciła sprężystość przez gorące pranie lub suszarkę, tworzy fałdki i przestaje gładko przylegać.</span></p>",
+        "narrow_width": true,
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": false
+      }
+    },
+    "featured_collection_jT7hqK": {
+      "type": "featured-collection",
+      "name": "Featured collection",
+      "settings": {
+        "heading": "Odkryj nasze sukienki maxi",
+        "description": "<p>Sprawdź nasze idealnie dopasowane sukienki o długości maxi.</p>",
+        "collection": "sukienki-maxi",
+        "display_type": "grid",
+        "product_limit": 4,
+        "columns_desktop": 4,
+        "show_view_all": true,
+        "mobile_swipe": false,
+        "show_progress_bar": false,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": true
+      }
+    },
+    "shop_the_look_YKGKk4": {
+      "type": "shop-the-look",
+      "blocks": {
+        "product_ExWgnA": {
+          "type": "product",
+          "settings": {
+            "product_handle": "gypsy-koronkowa-spodnica-midi-bezowa",
+            "x_position": 51,
+            "y_position": 60,
+            "x_position_mobile": 65,
+            "y_position_mobile": 85
+          }
+        },
+        "product_dYweWT": {
+          "type": "product",
+          "settings": {
+            "product_handle": "gypsy-koronkowa-bluzka-z-golfem-bezowa",
+            "x_position": 67,
+            "y_position": 37,
+            "x_position_mobile": 45,
+            "y_position_mobile": 49
+          }
+        }
+      },
+      "block_order": [
+        "product_ExWgnA",
+        "product_dYweWT"
+      ],
+      "name": "Shop the look",
+      "settings": {
+        "image": "shopify://shop_images/desktop-banner-hero-modelka-w-koronce.jpg",
+        "image_mobile": "shopify://shop_images/mobile-banner-hero-modelka-w-koronce.jpg",
+        "full_width": true,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "blog_footer_dm3wTw": {
+      "type": "blog-footer",
+      "blocks": {
+        "tags_aGczmy": {
+          "type": "tags",
+          "settings": {}
+        },
+        "post_navigation_iEkbij": {
+          "type": "post_navigation",
+          "settings": {}
+        },
+        "comments_tkQ3rN": {
+          "type": "comments",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "tags_aGczmy",
+        "post_navigation_iEkbij",
+        "comments_tkQ3rN"
+      ],
+      "name": "Blog Footer",
+      "settings": {}
+    },
+    "breadcrumbs_Tj7iPe": {
+      "type": "breadcrumbs",
+      "name": "Breadcrumbs",
+      "settings": {}
+    },
+    "spacer_gtBBpY": {
+      "type": "spacer",
+      "name": "Spacer",
+      "settings": {
+        "spacer_mobile": 20,
+        "spacer_desktop": 30,
+        "border_separator": false,
+        "border_separator_full": false
+      }
+    }
+  },
+  "order": [
+    "blog_post_header_X4WwjH",
+    "main-article",
+    "blog_content_7MMNfX",
+    "featured_collection_GkcmU4",
+    "blog_content_QEVyx3",
+    "featured_collection_YgXKpA",
+    "blog_content_jgXw8m",
+    "featured_collection_c33q39",
+    "blog_content_tLm4r3",
+    "featured_collection_jT7hqK",
+    "shop_the_look_YKGKk4",
+    "blog_footer_dm3wTw",
+    "breadcrumbs_Tj7iPe",
+    "spacer_gtBBpY"
+  ]
+}
