@@ -462,22 +462,14 @@
         "disable_bottom_spacing": true
       }
     },
-    "featured_collection_jT7hqK": {
-      "type": "featured-collection",
-      "disabled": true,
-      "name": "Featured collection",
+    "blog_content_tNWrxK": {
+      "type": "blog-content",
+      "name": "Blog content",
       "settings": {
-        "heading": "Odkryj nasze sukienki maxi",
-        "description": "<p>Sprawdź nasze idealnie dopasowane sukienki o długości maxi.</p>",
-        "collection": "sukienki-maxi",
-        "display_type": "grid",
-        "product_limit": 4,
-        "columns_desktop": 4,
-        "show_view_all": true,
-        "mobile_swipe": false,
-        "show_progress_bar": false,
-        "disable_top_spacing": false,
-        "disable_bottom_spacing": true
+        "html": "<p><meta charset=\"utf-8\"><meta charset=\"utf-8\"></p>\n<h2 dir=\"ltr\"><span>Cztery rzeczy, cztery zimowe stylizacje</span></h2>\n<p dir=\"ltr\"><span>Longsleeve, Dancing, Star i Valentines to mała kapsuła, z której zbudujesz całe zimowe tygodnie. O tym, jak myśleć o szafie w ten sposób, piszę w przewodniku po </span><a href=\"https://nudyess.com/blogs/aktualnosci/minimalistyczna-garderoba-jak-zbudowac-bazowa-szafe\"><span>minimalistycznej garderobie</span></a><span>.</span></p>\n<div dir=\"ltr\" align=\"left\">\n<table>\n<colgroup>\n<col width=\"127\">\n<col width=\"153\">\n<col width=\"160\">\n<col width=\"162\">\n</colgroup>\n<thead>\n<tr>\n<th scope=\"col\">\n<p dir=\"ltr\"><span>Okazja</span></p>\n</th>\n<th scope=\"col\">\n<p dir=\"ltr\"><span>Pierwsza warstwa</span></p>\n</th>\n<th scope=\"col\">\n<p dir=\"ltr\"><span>Ciepło</span></p>\n</th>\n<th scope=\"col\">\n<p dir=\"ltr\"><span>Okrycie i dodatki</span></p>\n</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>\n<p dir=\"ltr\"><span>Biuro</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Longsleeve i spódnica Dancing</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Marynarka lub kardigan</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Kryjące rajstopy, kozaki, długi płaszcz</span></p>\n</td>\n</tr>\n<tr>\n<td>\n<p dir=\"ltr\"><span>Kolacja</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Sukienka Star</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Szal lub sweter na ramiona</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Botki lub szpilki, wełniany płaszcz</span></p>\n</td>\n</tr>\n<tr>\n<td>\n<p dir=\"ltr\"><span>Randka lub teatr</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Sukienka Valentines</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Kardigan narzucony na ramiona</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Płaszcz pod szyję, duży szal, botki na obcasie</span></p>\n</td>\n</tr>\n<tr>\n<td>\n<p dir=\"ltr\"><span>Weekend</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Longsleeve i jeansy</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Moherowy sweter</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Płaszcz, balaclava lub komin, sneakersy</span></p>\n</td>\n</tr>\n</tbody>\n</table>\n</div>\n<p dir=\"ltr\"><span>Przy mrozie największą różnicę robi to, co masz na głowie i szyi. Jeśli zastanawiasz się, co wybrać, porównałam </span><a href=\"https://nudyess.com/blogs/aktualnosci/co-wybrac-komin-szalik-czy-balaclava\"><span>komin, szalik i balaclavę</span></a><span>.</span></p>\n<h2 dir=\"ltr\"><span>Czego unikać, nosząc modal zimą</span></h2>\n<ul>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Modalu jako jedynej warstwy na mróz.</span><span> Cienka dzianina bez swetra i płaszcza nie zatrzyma ciepła. To pierwsza warstwa, nie okrycie.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Za małego rozmiaru pod sweter.</span><span> Naciągnięta dzianina jest cieńsza i odkształca się szybciej. Pod swetrem modal ma przylegać, ale bez naciągu.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Suszenia na kaloryferze.</span><span> Wysoka temperatura osłabia lycrę, a dzianina traci sprężystość i zaczyna się marszczyć w złych miejscach.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Ciągłego tarcia w jednym miejscu.</span><span> Pasek torebki noszonej na ramieniu albo szorstka podszewka płaszcza ścierają powierzchnię dzianiny. Zimą warto zmieniać ramię i zwracać uwagę na podszewkę.</span></p>\n</li>\n</ul>\n<h2 dir=\"ltr\"><span>Pielęgnacja modalu zimą</span></h2>\n<p dir=\"ltr\"><span>Zimą modal pierzesz częściej, bo nosisz go przy skórze pod swetrem. Zasady są proste: pranie ręczne lub w pralce do 30°C, na lewej stronie, z delikatnym detergentem i wirowaniem do 600 obrotów. Bez suszarki bębnowej i bez kaloryfera: susz na płasko, z dala od źródła ciepła. Jeśli trzeba, prasuj w niskiej temperaturze. Wszystkie szczegóły, łącznie z tym, co zrobić, gdy dzianina zaczyna się mechacić, znajdziesz w poradniku </span><a href=\"https://nudyess.com/blogs/aktualnosci/jak-prac-mikromodal\"><span>jak prać mikromodal</span></a><span>.</span></p>\n<h2 dir=\"ltr\"><span>Modal w Nudyess</span></h2>\n<p dir=\"ltr\"><span>Wszystkie cztery rzeczy są uszyte z mikromodalu z domieszką lycry, a longsleeve, spódnica Dancing i sukienka Valentines powstają w lokalnej szwalni pod Warszawą. Lycra sprawia, że dzianina wraca do kształtu po całym dniu noszenia, także pod swetrem i płaszczem. Komplet znajdziesz w kolekcji </span><a href=\"https://nudyess.com/collections/ubrania-z-modalu\"><span>ubrania z modalu</span></a><span>.</span></p>\n<h2 dir=\"ltr\"><span>Podsumowanie</span></h2>\n<p dir=\"ltr\"><span>Modal nie jest ciepły i nie musi być. Zimą jego zadanie jest inne: ma być miękką, gładką warstwą przy skórze, która nie drapie, nie robi się lepka w przegrzanym wnętrzu i wygląda dobrze, kiedy zdejmiesz płaszcz i sweter. Ciepło zostaw wełnie, płaszczowi i rajstopom. Wtedy longsleeve, spódnica mini i sukienki midi z modalu działają w grudniu tak samo dobrze jak w maju.</span></p>",
+        "narrow_width": true,
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": false
       }
     },
     "shop_the_look_YKGKk4": {
@@ -508,12 +500,21 @@
         "product_ExWgnA",
         "product_dYweWT"
       ],
-      "disabled": true,
       "name": "Shop the look",
       "settings": {
         "image": "shopify://shop_images/desktop-banner-hero-modelka-w-koronce.jpg",
         "image_mobile": "shopify://shop_images/mobile-banner-hero-modelka-w-koronce.jpg",
         "full_width": true,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": true
+      }
+    },
+    "blog_content_dRrbRq": {
+      "type": "blog-content",
+      "name": "Blog content",
+      "settings": {
+        "html": "<p><meta charset=\"utf-8\"><meta charset=\"utf-8\"></p>\n<h2 dir=\"ltr\"><span>FAQ: modal zimą</span></h2>\n<h3 dir=\"ltr\"><span>Czy modal jest ciepły?</span></h3>\n<p dir=\"ltr\"><span>Sam w sobie nie. To cienka, gładka dzianina, która zatrzymuje mało powietrza, więc słabo izoluje. Zimą sprawdza się jako warstwa przy skórze pod swetrem i płaszczem.</span></p>\n<h3 dir=\"ltr\"><span>Czy modal nadaje się na zimę?</span></h3>\n<p dir=\"ltr\"><span>Tak, jako pierwsza warstwa. Jest miękki, nie drapie i dobrze chłonie wilgoć, więc dobrze znosi przejścia z mrozu do przegrzanych wnętrz. Na zewnątrz potrzebuje swetra i ciepłego okrycia.</span></p>\n<h3 dir=\"ltr\"><span>Co jest cieplejsze: modal czy bawełna?</span></h3>\n<p dir=\"ltr\"><span>Przy tej samej grubości różnica jest niewielka. Gruba bawełniana dzianina, na przykład prążek, zatrzymuje więcej powietrza niż cienki mikromodal, więc grzeje trochę lepiej. Modal szybciej radzi sobie z wilgocią.</span></p>\n<h3 dir=\"ltr\"><span>Dlaczego modal jest zimny w dotyku?</span></h3>\n<p dir=\"ltr\"><span>Gładka powierzchnia przylega do skóry na dużej płaszczyźnie i w pierwszej chwili szybko odbiera trochę ciepła. Po kilku minutach dzianina przyjmuje temperaturę ciała i uczucie chłodu znika.</span></p>\n<h3 dir=\"ltr\"><span>Jakie rajstopy do spódnicy mini z modalu zimą?</span></h3>\n<p dir=\"ltr\"><span>Czarne kryjące, mniej więcej od 60 den wzwyż. Dają ciepło i tworzą jednolitą linię z czarną spódnicą. Do tego wysokie kozaki i płaszcz dłuższy niż spódnica.</span></p>\n<h3 dir=\"ltr\"><span>Czy można nosić modal pod wełniany sweter?</span></h3>\n<p dir=\"ltr\"><span>Tak i to jedno z najlepszych zastosowań modalu zimą. Gładka dzianina oddziela skórę od wełny lub moheru, więc sweter nie drapie, a wilgoć nie zostaje przy ciele.</span></p>\n<h3 dir=\"ltr\"><span>Czy sukienkę z odkrytym ramieniem można nosić zimą?</span></h3>\n<p dir=\"ltr\"><span>Tak, jeśli zadbasz o drogę. Długi płaszcz zapinany pod szyję i duży szal chronią ramiona na zewnątrz, a w ciepłej restauracji czy teatrze zostajesz w samej sukience. Na chłodniejsze wnętrza wystarczy kardigan narzucony na ramiona.</span></p>\n<h3 dir=\"ltr\"><span>Czy modal mechaci się zimą?</span></h3>\n<p dir=\"ltr\"><span>Najczęściej w miejscach stałego tarcia, na przykład pod paskiem torebki albo przy szorstkiej podszewce płaszcza. Pomaga pranie na lewej stronie w 30°C, niskie wirowanie i zmienianie ramienia, na którym nosisz torbę.</span></p>",
+        "narrow_width": true,
         "disable_top_spacing": false,
         "disable_bottom_spacing": false
       }
@@ -539,19 +540,16 @@
         "post_navigation_iEkbij",
         "comments_tkQ3rN"
       ],
-      "disabled": true,
       "name": "Blog Footer",
       "settings": {}
     },
     "breadcrumbs_Tj7iPe": {
       "type": "breadcrumbs",
-      "disabled": true,
       "name": "Breadcrumbs",
       "settings": {}
     },
     "spacer_gtBBpY": {
       "type": "spacer",
-      "disabled": true,
       "name": "Spacer",
       "settings": {
         "spacer_mobile": 20,
@@ -578,8 +576,9 @@
     "featured_product_jcRqyh",
     "blog_content_UKX9q6",
     "featured_product_mQYUfw",
-    "featured_collection_jT7hqK",
+    "blog_content_tNWrxK",
     "shop_the_look_YKGKk4",
+    "blog_content_dRrbRq",
     "blog_footer_dm3wTw",
     "breadcrumbs_Tj7iPe",
     "spacer_gtBBpY"
