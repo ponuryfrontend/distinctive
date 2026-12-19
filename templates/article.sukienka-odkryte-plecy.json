@@ -188,62 +188,7 @@
       "type": "blog-content",
       "name": "Blog content",
       "settings": {
-        "html": "<p><meta charset=\"utf-8\"><meta charset=\"utf-8\"></p>\n<h2 dir=\"ltr\"><span>Modal, bawełna, wiskoza i wełna zimą: porównanie</span></h2>\n<p dir=\"ltr\"><span>Żeby łatwiej było zdecydować, co gdzie założyć, zebrałam najważniejsze różnice w jednej tabeli.</span></p>\n<div dir=\"ltr\" align=\"left\">\n<table>\n<colgroup>\n<col width=\"127\">\n<col width=\"153\">\n<col width=\"160\">\n<col width=\"162\">\n</colgroup>\n<thead>\n<tr>\n<th scope=\"col\">\n<p dir=\"ltr\"><span>Materiał</span></p>\n</th>\n<th scope=\"col\">\n<p dir=\"ltr\"><span>Ile grzeje sam</span></p>\n</th>\n<th scope=\"col\">\n<p dir=\"ltr\"><span>Przy skórze</span></p>\n</th>\n<th scope=\"col\">\n<p dir=\"ltr\"><span>Zimą najlepiej jako</span></p>\n</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>\n<p dir=\"ltr\"><span>Mikromodal</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Mało, jest cienki i gładki</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Miękki, chłonie wilgoć, nie drapie</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Warstwa przy skórze, sukienka pod płaszcz</span></p>\n</td>\n</tr>\n<tr>\n<td>\n<p dir=\"ltr\"><span>Bawełna</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Mało lub średnio, zależy od grubości</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Przyjemna, ale wilgoć schnie wolno</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Codzienna baza, gruby prążek na dzień</span></p>\n</td>\n</tr>\n<tr>\n<td>\n<p dir=\"ltr\"><span>Wiskoza</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Mało, jest lejąca</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Gładka, ale łatwiej się gniecie</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Sukienki i spodnie na wieczór do wnętrz</span></p>\n</td>\n</tr>\n<tr>\n<td>\n<p dir=\"ltr\"><span>Wełna, moher, merino</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Dużo, zatrzymuje powietrze</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Bywa gryząca, merino najmniej</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Środkowa warstwa: sweter, kardigan</span></p>\n</td>\n</tr>\n</tbody>\n</table>\n</div>\n<p dir=\"ltr\"><span>Wniosek jest prosty: modal i wełna nie konkurują ze sobą, tylko się uzupełniają. Szczegółowo o różnicach między moherem, alpaką, kaszmirem i merino piszę w osobnym </span><a href=\"https://nudyess.com/blogs/aktualnosci/moher-alpaka-kaszmir-merino-porownanie\"><span>porównaniu wełen</span></a><span>.</span></p>\n<h2 dir=\"ltr\"><span>Trzy warstwy w wersji miejskiej</span></h2>\n<p dir=\"ltr\"><span>Sportowcy mówią o systemie trzech warstw. W mieście działa to samo, tylko w eleganckiej wersji:</span></p>\n<ol>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Przy skórze: cienko i gładko.</span><span> Longsleeve, sukienka lub spódnica z modalu, body. Ta warstwa odpowiada za komfort i za to, żeby nic nie drapało ani się nie kleiło.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Środek: ciepło.</span><span> Moherowy lub wełniany sweter, kardigan, marynarka. To ona zatrzymuje powietrze i grzeje. W biurze lub restauracji zdejmujesz właśnie ją.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Na zewnątrz: osłona.</span><span> Płaszcz, kryjące rajstopy, kozaki, szal albo balaclava. Chronią przed wiatrem i mrozem w drodze.</span></p>\n</li>\n</ol>\n<p dir=\"ltr\"><span>Najważniejsze jest to, że pierwsza warstwa ma wyglądać dobrze sama. Kiedy zdejmiesz płaszcz i sweter, ma zostać kompletna stylizacja, a nie „coś pod spodem”. I tu mikromodal wygrywa, bo gładka, lekko połyskująca czerń wygląda elegancko także bez dodatków.</span></p>",
-        "narrow_width": true,
-        "disable_top_spacing": true,
-        "disable_bottom_spacing": false
-      }
-    },
-    "featured_collection_c33q39": {
-      "type": "featured-collection",
-      "name": "Featured collection",
-      "settings": {
-        "heading": "Odkryj nasze sukienki do pracy",
-        "description": "<p>Sprawdź nasze eleganckie sukienki, które będą idealne do pracy i do biura.</p>",
-        "collection": "sukienki-do-pracy",
-        "display_type": "grid",
-        "product_limit": 4,
-        "columns_desktop": 4,
-        "show_view_all": true,
-        "mobile_swipe": false,
-        "show_progress_bar": false,
-        "disable_top_spacing": false,
-        "disable_bottom_spacing": false
-      }
-    },
-    "blog_content_tLm4r3": {
-      "type": "blog-content",
-      "name": "Blog content",
-      "settings": {
-        "html": "<p><meta charset=\"utf-8\"><meta charset=\"utf-8\"></p>\n<h2 dir=\"ltr\"><span>Longsleeve z modalu zimą: cztery sposoby</span></h2>\n<p dir=\"ltr\"><a href=\"https://nudyess.com/products/klasyczna-bluzka-longsleeve-z-modalu\"><span>Longsleeve z mikromodalu</span></a><span> to dopasowana czarna bluzka z okrągłym dekoltem i długim rękawem. Zimą noszę go częściej niż latem, bo to najbardziej uniwersalna pierwsza warstwa, jaką mam w szafie.</span></p>\n<h3 dir=\"ltr\"><span>1. Pod moherowy sweter</span></h3>\n<p dir=\"ltr\"><span>Moher grzeje jak mało co, ale u wielu kobiet drapie przy szyi i na nadgarstkach. Longsleeve pod spodem rozwiązuje ten problem: skóra dotyka gładkiego modalu, a moher pracuje na wierzchu. Bonus: czarny longsleeve wystający spod rękawa swetra wygląda celowo, nie jak przypadek. Jeśli Twój sweter zostawia włoski na wszystkim dookoła, zajrzyj do tekstu o tym, </span><a href=\"https://nudyess.com/blogs/aktualnosci/dlaczego-moherowy-sweter-gubi-wlokna\"><span>dlaczego moherowy sweter gubi włókna</span></a><span>.</span></p>\n<h3 dir=\"ltr\"><span>2. Pod sukienkę na ramiączkach lub z siateczki</span></h3>\n<p dir=\"ltr\"><span>Letnią sukienkę na ramiączkach możesz nosić w grudniu, jeśli założysz pod nią dopasowany longsleeve. To stylizacja prosto z lat 90.: gładki czarny rękaw, sukienka na wierzch, kryjące rajstopy i ciężkie buty. Podobnie działa z siateczką, o czym piszę szerzej w tekście </span><a href=\"https://nudyess.com/blogs/aktualnosci/siateczka-zima-jak-nosic\"><span>siateczka zimą</span></a><span>.</span></p>\n<h3 dir=\"ltr\"><span>3. Z marynarką do pracy</span></h3>\n<p dir=\"ltr\"><span>Pod marynarką longsleeve zastępuje koszulę, która się gniecie i wychodzi ze spodni. Gładki modal nie tworzy zgrubień pod rękawami marynarki, a okrągły dekolt wygląda schludnie. Jeśli wolisz, żeby nic się nie wysuwało, rozważ też </span><a href=\"https://nudyess.com/blogs/aktualnosci/body-do-pracy-pod-marynarke\"><span>body do pracy</span></a><span>.</span></p>\n<h3 dir=\"ltr\"><span>4. W komplecie ze spódnicą Dancing</span></h3>\n<p dir=\"ltr\"><span>Longsleeve i spódnica z tego samego mikromodalu tworzą spójny czarny komplet, który z daleka wygląda jak sukienka. Pełną stylizację znajdziesz niżej.</span></p>",
-        "narrow_width": true,
-        "disable_top_spacing": true,
-        "disable_bottom_spacing": false
-      }
-    },
-    "featured_collection_YgXKpA": {
-      "type": "featured-collection",
-      "disabled": true,
-      "name": "Featured collection",
-      "settings": {
-        "heading": "Odkryj nasze sukienki",
-        "description": "<p>Sprawdź nasze idealnie dopasowane sukienki o różnych długościach i dekoltach, uszytych z różnych naturalnych materiałów.</p>",
-        "collection": "sukienki",
-        "display_type": "grid",
-        "product_limit": 4,
-        "columns_desktop": 4,
-        "show_view_all": true,
-        "mobile_swipe": false,
-        "show_progress_bar": false,
-        "disable_top_spacing": false,
-        "disable_bottom_spacing": true
-      }
-    },
-    "blog_content_QHXqh9": {
-      "type": "blog-content",
-      "name": "Blog content",
-      "settings": {
-        "html": "<p><meta charset=\"utf-8\"><meta charset=\"utf-8\"></p>\n<h2 dir=\"ltr\"><span>Spódnica Dancing zimą: mini, która nie marznie</span></h2>\n<p dir=\"ltr\"><a href=\"https://nudyess.com/products/czarna-drapowana-spodnica-mini-z-modalu\"><span>Dancing</span></a><span> to marszczona spódnica mini z wysokim stanem i szerokim pasem w talii. Ma drapowania z przodu i wzdłuż boków oraz asymetryczny dół z efektem kopertowego przełożenia. Mini zimą wymaga trzech decyzji: rajstopy, buty i długość okrycia.</span></p>\n<ul>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Rajstopy kryjące.</span><span> Przy mini najlepiej sprawdzają się czarne kryjące, mniej więcej od 60 den wzwyż. Tworzą jednolitą linię z czarną spódnicą i dają więcej ciepła niż cienkie, a nogi wyglądają spójnie z resztą stylizacji.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Wysokie kozaki.</span><span> Zostawiają między dołem spódnicy a cholewką tylko kawałek nogi i chronią przed wiatrem. Przy płaskiej podeszwie stylizacja jest dzienna, przy obcasie wieczorowa.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Płaszcz dłuższy niż spódnica.</span><span> Długi płaszcz zakrywa mini w całości i wizualnie porządkuje proporcje: z zewnątrz widać tylko płaszcz i kozaki, a efekt odsłaniasz dopiero w środku.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Góra: krótko lub wpuszczona.</span><span> Szeroki pas w talii jest ozdobą spódnicy, więc warto go pokazać. Sweter wpuść do środka albo wybierz krótszy krój. Długi sweter oversize przykryje pas i drapowania.</span></p>\n</li>\n</ul>\n<p dir=\"ltr\"><span>Przy rajstopach pod modalem zimą może pojawić się elektryzowanie i spódnica zaczyna przylegać do nóg. Jak temu zapobiec, opisuję w tekście o tym, </span><a href=\"https://nudyess.com/blogs/aktualnosci/sukienka-z-modalu-co-pod-spod\"><span>co założyć pod sukienkę z modalu</span></a><span>.</span></p>",
+        "html": "<p><meta charset=\"utf-8\"><meta charset=\"utf-8\"></p>\n<h2 dir=\"ltr\"><span>Encore: body z odkrytymi plecami w dwóch trybach</span></h2>\n<p dir=\"ltr\"><a href=\"https://nudyess.com/products/encore-czarne-body-z-odkrytymi-plecami-damskie\"><span>Encore</span></a><span> to czarne body z prążkowanej bawełnianej dzianiny. Z przodu ma szeroki dekolt w łódkę i długie, wąskie rękawy. Z tyłu plecy są głęboko wycięte, w łagodnym łuku schodzącym niemal do talii. Nogawki są wycięte wysoko przy biodrze.</span></p>\n<p dir=\"ltr\"><span>Encore pokazuje, że odkryte plecy nie muszą być tylko wieczorowe. Rano zakładasz je pod marynarkę, z prostymi spodniami, i idziesz do biura. Z przodu widać schludny dekolt w łódkę, a plecy zostają zakryte. Wieczorem zdejmujesz marynarkę i to samo body staje się wieczorowym topem. O tym, jak dobrać body do pracy, piszę w osobnym tekście o </span><a href=\"https://nudyess.com/blogs/aktualnosci/body-do-pracy-pod-marynarke\"><span>body pod marynarkę</span></a><span>.</span></p>\n<p dir=\"ltr\"><span>Na wieczór połącz Encore z wysoką spódnicą ołówkową albo z szerokimi spodniami z wysokim stanem. Długość nogawki ma tu znaczenie, bo przy botkach i szpilkach spodnie układają się inaczej. Wszystko o tym znajdziesz w tekście o </span><a href=\"https://nudyess.com/blogs/aktualnosci/spodnie-z-szeroka-nogawka-jaka-dlugosc\"><span>długości szerokich spodni</span></a><span>.</span></p>",
         "narrow_width": true,
         "disable_top_spacing": true,
         "disable_bottom_spacing": false
@@ -308,7 +253,7 @@
       ],
       "name": "Featured product",
       "settings": {
-        "product": "czarna-drapowana-spodnica-mini-z-modalu",
+        "product": "encore-czarne-body-z-odkrytymi-plecami-damskie",
         "show_taxes_included": false,
         "enable_sticky_info": false,
         "display_slider_pagination": true,
@@ -319,6 +264,62 @@
         "enable_video_looping": false,
         "disable_top_spacing": false,
         "disable_bottom_spacing": true
+      }
+    },
+    "blog_content_tLm4r3": {
+      "type": "blog-content",
+      "name": "Blog content",
+      "settings": {
+        "html": "<p><meta charset=\"utf-8\"><meta charset=\"utf-8\"></p>\n<h2 dir=\"ltr\"><span>Longsleeve z modalu zimą: cztery sposoby</span></h2>\n<p dir=\"ltr\"><a href=\"https://nudyess.com/products/klasyczna-bluzka-longsleeve-z-modalu\"><span>Longsleeve z mikromodalu</span></a><span> to dopasowana czarna bluzka z okrągłym dekoltem i długim rękawem. Zimą noszę go częściej niż latem, bo to najbardziej uniwersalna pierwsza warstwa, jaką mam w szafie.</span></p>\n<h3 dir=\"ltr\"><span>1. Pod moherowy sweter</span></h3>\n<p dir=\"ltr\"><span>Moher grzeje jak mało co, ale u wielu kobiet drapie przy szyi i na nadgarstkach. Longsleeve pod spodem rozwiązuje ten problem: skóra dotyka gładkiego modalu, a moher pracuje na wierzchu. Bonus: czarny longsleeve wystający spod rękawa swetra wygląda celowo, nie jak przypadek. Jeśli Twój sweter zostawia włoski na wszystkim dookoła, zajrzyj do tekstu o tym, </span><a href=\"https://nudyess.com/blogs/aktualnosci/dlaczego-moherowy-sweter-gubi-wlokna\"><span>dlaczego moherowy sweter gubi włókna</span></a><span>.</span></p>\n<h3 dir=\"ltr\"><span>2. Pod sukienkę na ramiączkach lub z siateczki</span></h3>\n<p dir=\"ltr\"><span>Letnią sukienkę na ramiączkach możesz nosić w grudniu, jeśli założysz pod nią dopasowany longsleeve. To stylizacja prosto z lat 90.: gładki czarny rękaw, sukienka na wierzch, kryjące rajstopy i ciężkie buty. Podobnie działa z siateczką, o czym piszę szerzej w tekście </span><a href=\"https://nudyess.com/blogs/aktualnosci/siateczka-zima-jak-nosic\"><span>siateczka zimą</span></a><span>.</span></p>\n<h3 dir=\"ltr\"><span>3. Z marynarką do pracy</span></h3>\n<p dir=\"ltr\"><span>Pod marynarką longsleeve zastępuje koszulę, która się gniecie i wychodzi ze spodni. Gładki modal nie tworzy zgrubień pod rękawami marynarki, a okrągły dekolt wygląda schludnie. Jeśli wolisz, żeby nic się nie wysuwało, rozważ też </span><a href=\"https://nudyess.com/blogs/aktualnosci/body-do-pracy-pod-marynarke\"><span>body do pracy</span></a><span>.</span></p>\n<h3 dir=\"ltr\"><span>4. W komplecie ze spódnicą Dancing</span></h3>\n<p dir=\"ltr\"><span>Longsleeve i spódnica z tego samego mikromodalu tworzą spójny czarny komplet, który z daleka wygląda jak sukienka. Pełną stylizację znajdziesz niżej.</span></p>",
+        "narrow_width": true,
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": false
+      }
+    },
+    "featured_collection_c33q39": {
+      "type": "featured-collection",
+      "disabled": true,
+      "name": "Featured collection",
+      "settings": {
+        "heading": "Odkryj nasze sukienki do pracy",
+        "description": "<p>Sprawdź nasze eleganckie sukienki, które będą idealne do pracy i do biura.</p>",
+        "collection": "sukienki-do-pracy",
+        "display_type": "grid",
+        "product_limit": 4,
+        "columns_desktop": 4,
+        "show_view_all": true,
+        "mobile_swipe": false,
+        "show_progress_bar": false,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "featured_collection_YgXKpA": {
+      "type": "featured-collection",
+      "disabled": true,
+      "name": "Featured collection",
+      "settings": {
+        "heading": "Odkryj nasze sukienki",
+        "description": "<p>Sprawdź nasze idealnie dopasowane sukienki o różnych długościach i dekoltach, uszytych z różnych naturalnych materiałów.</p>",
+        "collection": "sukienki",
+        "display_type": "grid",
+        "product_limit": 4,
+        "columns_desktop": 4,
+        "show_view_all": true,
+        "mobile_swipe": false,
+        "show_progress_bar": false,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": true
+      }
+    },
+    "blog_content_QHXqh9": {
+      "type": "blog-content",
+      "name": "Blog content",
+      "settings": {
+        "html": "<p><meta charset=\"utf-8\"><meta charset=\"utf-8\"></p>\n<h2 dir=\"ltr\"><span>Spódnica Dancing zimą: mini, która nie marznie</span></h2>\n<p dir=\"ltr\"><a href=\"https://nudyess.com/products/czarna-drapowana-spodnica-mini-z-modalu\"><span>Dancing</span></a><span> to marszczona spódnica mini z wysokim stanem i szerokim pasem w talii. Ma drapowania z przodu i wzdłuż boków oraz asymetryczny dół z efektem kopertowego przełożenia. Mini zimą wymaga trzech decyzji: rajstopy, buty i długość okrycia.</span></p>\n<ul>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Rajstopy kryjące.</span><span> Przy mini najlepiej sprawdzają się czarne kryjące, mniej więcej od 60 den wzwyż. Tworzą jednolitą linię z czarną spódnicą i dają więcej ciepła niż cienkie, a nogi wyglądają spójnie z resztą stylizacji.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Wysokie kozaki.</span><span> Zostawiają między dołem spódnicy a cholewką tylko kawałek nogi i chronią przed wiatrem. Przy płaskiej podeszwie stylizacja jest dzienna, przy obcasie wieczorowa.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Płaszcz dłuższy niż spódnica.</span><span> Długi płaszcz zakrywa mini w całości i wizualnie porządkuje proporcje: z zewnątrz widać tylko płaszcz i kozaki, a efekt odsłaniasz dopiero w środku.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Góra: krótko lub wpuszczona.</span><span> Szeroki pas w talii jest ozdobą spódnicy, więc warto go pokazać. Sweter wpuść do środka albo wybierz krótszy krój. Długi sweter oversize przykryje pas i drapowania.</span></p>\n</li>\n</ul>\n<p dir=\"ltr\"><span>Przy rajstopach pod modalem zimą może pojawić się elektryzowanie i spódnica zaczyna przylegać do nóg. Jak temu zapobiec, opisuję w tekście o tym, </span><a href=\"https://nudyess.com/blogs/aktualnosci/sukienka-z-modalu-co-pod-spod\"><span>co założyć pod sukienkę z modalu</span></a><span>.</span></p>",
+        "narrow_width": true,
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": false
       }
     },
     "blog_content_w4k6Rk": {
@@ -590,11 +591,11 @@
     "blog_content_QEVyx3",
     "featured_product_YK9Jwn",
     "blog_content_jgXw8m",
-    "featured_collection_c33q39",
+    "featured_product_YXgMy8",
     "blog_content_tLm4r3",
+    "featured_collection_c33q39",
     "featured_collection_YgXKpA",
     "blog_content_QHXqh9",
-    "featured_product_YXgMy8",
     "blog_content_w4k6Rk",
     "featured_product_jcRqyh",
     "blog_content_UKX9q6",
