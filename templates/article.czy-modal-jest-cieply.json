@@ -144,6 +144,83 @@
         "disable_bottom_spacing": false
       }
     },
+    "featured_product_YK9Jwn": {
+      "type": "featured-product",
+      "blocks": {
+        "title_WHn48g": {
+          "type": "title",
+          "settings": {
+            "uppercase": false,
+            "title_font_size_desktop": 0,
+            "title_font_size_mobile": 0,
+            "title_font_desktop": "",
+            "title_font_desktop_picker": "archivo_narrow_n4",
+            "title_font_mobile": "",
+            "title_font_mobile_picker": "archivo_narrow_n4",
+            "title_case_desktop": "",
+            "title_case_mobile": "",
+            "title_margin_top_desktop": 0,
+            "title_margin_bottom_desktop": 0,
+            "title_margin_top_mobile": 0,
+            "title_margin_bottom_mobile": 0,
+            "show_products_rating": true,
+            "show_custom_badges": true
+          }
+        },
+        "variant_picker_riQgiX": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "color_picker": true,
+            "color_picker_size": "regular",
+            "color_picker_use_variants": false,
+            "variant_is_disabled": true,
+            "sizing_guide_variant": "Size",
+            "sizing_guide_text": "Sizing guide",
+            "sizing_guide_icon": "ruler",
+            "sizing_guide_page": ""
+          }
+        },
+        "buy_buttons_QQW8WD": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_quantity_selector": true,
+            "outline_button": true,
+            "show_dynamic_checkout": true,
+            "show_gift_card_recipient": false
+          }
+        }
+      },
+      "block_order": [
+        "title_WHn48g",
+        "variant_picker_riQgiX",
+        "buy_buttons_QQW8WD"
+      ],
+      "name": "Featured product",
+      "settings": {
+        "product": "klasyczna-bluzka-longsleeve-z-modalu",
+        "show_taxes_included": false,
+        "enable_sticky_info": false,
+        "display_slider_pagination": true,
+        "media_aspect_ratio": "portrait",
+        "display_captions": false,
+        "hide_variants": false,
+        "lightbox": false,
+        "enable_video_looping": false,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": true
+      }
+    },
+    "blog_content_QHXqh9": {
+      "type": "blog-content",
+      "name": "Blog content",
+      "settings": {
+        "html": "<p><meta charset=\"utf-8\"><meta charset=\"utf-8\"></p>\n<h2 dir=\"ltr\"><span>Spódnica Dancing zimą: mini, która nie marznie</span></h2>\n<p dir=\"ltr\"><a href=\"https://nudyess.com/products/czarna-drapowana-spodnica-mini-z-modalu\"><span>Dancing</span></a><span> to marszczona spódnica mini z wysokim stanem i szerokim pasem w talii. Ma drapowania z przodu i wzdłuż boków oraz asymetryczny dół z efektem kopertowego przełożenia. Mini zimą wymaga trzech decyzji: rajstopy, buty i długość okrycia.</span></p>\n<ul>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Rajstopy kryjące.</span><span> Przy mini najlepiej sprawdzają się czarne kryjące, mniej więcej od 60 den wzwyż. Tworzą jednolitą linię z czarną spódnicą i dają więcej ciepła niż cienkie, a nogi wyglądają spójnie z resztą stylizacji.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Wysokie kozaki.</span><span> Zostawiają między dołem spódnicy a cholewką tylko kawałek nogi i chronią przed wiatrem. Przy płaskiej podeszwie stylizacja jest dzienna, przy obcasie wieczorowa.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Płaszcz dłuższy niż spódnica.</span><span> Długi płaszcz zakrywa mini w całości i wizualnie porządkuje proporcje: z zewnątrz widać tylko płaszcz i kozaki, a efekt odsłaniasz dopiero w środku.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Góra: krótko lub wpuszczona.</span><span> Szeroki pas w talii jest ozdobą spódnicy, więc warto go pokazać. Sweter wpuść do środka albo wybierz krótszy krój. Długi sweter oversize przykryje pas i drapowania.</span></p>\n</li>\n</ul>\n<p dir=\"ltr\"><span>Przy rajstopach pod modalem zimą może pojawić się elektryzowanie i spódnica zaczyna przylegać do nóg. Jak temu zapobiec, opisuję w tekście o tym, </span><a href=\"https://nudyess.com/blogs/aktualnosci/sukienka-z-modalu-co-pod-spod\"><span>co założyć pod sukienkę z modalu</span></a><span>.</span></p>",
+        "narrow_width": true,
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": false
+      }
+    },
     "featured_collection_jT7hqK": {
       "type": "featured-collection",
       "disabled": true,
@@ -241,73 +318,6 @@
         "border_separator": false,
         "border_separator_full": false
       }
-    },
-    "featured_product_YK9Jwn": {
-      "type": "featured-product",
-      "blocks": {
-        "title_WHn48g": {
-          "type": "title",
-          "settings": {
-            "uppercase": false,
-            "title_font_size_desktop": 0,
-            "title_font_size_mobile": 0,
-            "title_font_desktop": "",
-            "title_font_desktop_picker": "archivo_narrow_n4",
-            "title_font_mobile": "",
-            "title_font_mobile_picker": "archivo_narrow_n4",
-            "title_case_desktop": "",
-            "title_case_mobile": "",
-            "title_margin_top_desktop": 0,
-            "title_margin_bottom_desktop": 0,
-            "title_margin_top_mobile": 0,
-            "title_margin_bottom_mobile": 0,
-            "show_products_rating": true,
-            "show_custom_badges": true
-          }
-        },
-        "variant_picker_riQgiX": {
-          "type": "variant_picker",
-          "settings": {
-            "picker_type": "button",
-            "color_picker": true,
-            "color_picker_size": "regular",
-            "color_picker_use_variants": false,
-            "variant_is_disabled": true,
-            "sizing_guide_variant": "Size",
-            "sizing_guide_text": "Sizing guide",
-            "sizing_guide_icon": "ruler",
-            "sizing_guide_page": ""
-          }
-        },
-        "buy_buttons_QQW8WD": {
-          "type": "buy_buttons",
-          "settings": {
-            "show_quantity_selector": true,
-            "outline_button": true,
-            "show_dynamic_checkout": true,
-            "show_gift_card_recipient": false
-          }
-        }
-      },
-      "block_order": [
-        "title_WHn48g",
-        "variant_picker_riQgiX",
-        "buy_buttons_QQW8WD"
-      ],
-      "name": "Featured product",
-      "settings": {
-        "product": "klasyczna-bluzka-longsleeve-z-modalu",
-        "show_taxes_included": false,
-        "enable_sticky_info": false,
-        "display_slider_pagination": true,
-        "media_aspect_ratio": "portrait",
-        "display_captions": false,
-        "hide_variants": false,
-        "lightbox": false,
-        "enable_video_looping": false,
-        "disable_top_spacing": false,
-        "disable_bottom_spacing": false
-      }
     }
   },
   "order": [
@@ -320,11 +330,12 @@
     "blog_content_jgXw8m",
     "featured_collection_c33q39",
     "blog_content_tLm4r3",
+    "featured_product_YK9Jwn",
+    "blog_content_QHXqh9",
     "featured_collection_jT7hqK",
     "shop_the_look_YKGKk4",
     "blog_footer_dm3wTw",
     "breadcrumbs_Tj7iPe",
-    "spacer_gtBBpY",
-    "featured_product_YK9Jwn"
+    "spacer_gtBBpY"
   ]
 }
