@@ -348,76 +348,20 @@
         "disable_bottom_spacing": true
       }
     },
-    "featured_collection_c33q39": {
-      "type": "featured-collection",
-      "disabled": true,
-      "name": "Featured collection",
-      "settings": {
-        "heading": "Odkryj nasze sukienki do pracy",
-        "description": "<p>Sprawdź nasze eleganckie sukienki, które będą idealne do pracy i do biura.</p>",
-        "collection": "sukienki-do-pracy",
-        "display_type": "grid",
-        "product_limit": 4,
-        "columns_desktop": 4,
-        "show_view_all": true,
-        "mobile_swipe": false,
-        "show_progress_bar": false,
-        "disable_top_spacing": false,
-        "disable_bottom_spacing": false
-      }
-    },
-    "featured_collection_YgXKpA": {
-      "type": "featured-collection",
-      "disabled": true,
-      "name": "Featured collection",
-      "settings": {
-        "heading": "Odkryj nasze sukienki",
-        "description": "<p>Sprawdź nasze idealnie dopasowane sukienki o różnych długościach i dekoltach, uszytych z różnych naturalnych materiałów.</p>",
-        "collection": "sukienki",
-        "display_type": "grid",
-        "product_limit": 4,
-        "columns_desktop": 4,
-        "show_view_all": true,
-        "mobile_swipe": false,
-        "show_progress_bar": false,
-        "disable_top_spacing": false,
-        "disable_bottom_spacing": true
-      }
-    },
     "blog_content_QHXqh9": {
       "type": "blog-content",
       "name": "Blog content",
       "settings": {
-        "html": "<p><meta charset=\"utf-8\"><meta charset=\"utf-8\"></p>\n<h2 dir=\"ltr\"><span>Spódnica Dancing zimą: mini, która nie marznie</span></h2>\n<p dir=\"ltr\"><a href=\"https://nudyess.com/products/czarna-drapowana-spodnica-mini-z-modalu\"><span>Dancing</span></a><span> to marszczona spódnica mini z wysokim stanem i szerokim pasem w talii. Ma drapowania z przodu i wzdłuż boków oraz asymetryczny dół z efektem kopertowego przełożenia. Mini zimą wymaga trzech decyzji: rajstopy, buty i długość okrycia.</span></p>\n<ul>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Rajstopy kryjące.</span><span> Przy mini najlepiej sprawdzają się czarne kryjące, mniej więcej od 60 den wzwyż. Tworzą jednolitą linię z czarną spódnicą i dają więcej ciepła niż cienkie, a nogi wyglądają spójnie z resztą stylizacji.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Wysokie kozaki.</span><span> Zostawiają między dołem spódnicy a cholewką tylko kawałek nogi i chronią przed wiatrem. Przy płaskiej podeszwie stylizacja jest dzienna, przy obcasie wieczorowa.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Płaszcz dłuższy niż spódnica.</span><span> Długi płaszcz zakrywa mini w całości i wizualnie porządkuje proporcje: z zewnątrz widać tylko płaszcz i kozaki, a efekt odsłaniasz dopiero w środku.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Góra: krótko lub wpuszczona.</span><span> Szeroki pas w talii jest ozdobą spódnicy, więc warto go pokazać. Sweter wpuść do środka albo wybierz krótszy krój. Długi sweter oversize przykryje pas i drapowania.</span></p>\n</li>\n</ul>\n<p dir=\"ltr\"><span>Przy rajstopach pod modalem zimą może pojawić się elektryzowanie i spódnica zaczyna przylegać do nóg. Jak temu zapobiec, opisuję w tekście o tym, </span><a href=\"https://nudyess.com/blogs/aktualnosci/sukienka-z-modalu-co-pod-spod\"><span>co założyć pod sukienkę z modalu</span></a><span>.</span></p>",
+        "html": "<p><meta charset=\"utf-8\"><meta charset=\"utf-8\"></p>\n<h2 dir=\"ltr\"><span>Amour: odkryte plecy w wersji z siateczki</span></h2>\n<p dir=\"ltr\"><span>Jeśli wolisz efekt subtelniejszy niż głębokie wycięcie, jest jeszcze </span><a href=\"https://nudyess.com/products/body-z-siateczki\"><span>body Amour</span></a><span> z siateczki z długim rękawem i okrągłym dekoltem na plecach. Transparentny materiał odsłania ciało, ale ciągle je okrywa, więc zimą sprawdza się zaskakująco dobrze. Jak nosić siateczkę, gdy jest zimno, opisałam w tekście </span><a href=\"https://nudyess.com/blogs/aktualnosci/siateczka-zima-jak-nosic\"><span>siateczka zimą</span></a><span>. Wszystkie modele body znajdziesz w kolekcji </span><a href=\"https://nudyess.com/collections/body\"><span>body</span></a><span>.</span></p>",
         "narrow_width": true,
         "disable_top_spacing": true,
         "disable_bottom_spacing": false
       }
     },
-    "blog_content_w4k6Rk": {
-      "type": "blog-content",
-      "name": "Blog content",
-      "settings": {
-        "html": "<p><meta charset=\"utf-8\"><meta charset=\"utf-8\"></p>\n<h2 dir=\"ltr\"><span>Sukienka Star zimą: od świątecznego stołu po styczniową kolację</span></h2>\n<p dir=\"ltr\"><a href=\"https://nudyess.com/products/star-elegancka-sukienka-midi-z-dekoltem-v-z-modalu-black\"><span>Star</span></a><span> to dopasowana sukienka midi z kopertowym dekoltem w kształcie litery V. Na biuście ma podwójną warstwę materiału i przeszycie tuż pod nim, więc dobrze trzyma biust i można ją nosić bez stanika. Nie ma żadnych zapięć, suwaków ani haftek. Zimą ważny jest jeszcze jeden detal: marszczenia wzdłuż bocznych szwów pozwalają samodzielnie regulować długość.</span></p>\n<p dir=\"ltr\"><span>W praktyce oznacza to, że jedną sukienkę możesz nosić na dwa sposoby. Podciągnięta nieco wyżej odsłania cholewkę kozaków i wygląda bardziej dziennie. Opuszczona do pełnej długości midi zakrywa łydki i daje więcej ciepła w drodze na kolację.</span></p>\n<h3 dir=\"ltr\"><span>Jak ubrać Star, gdy jest zimno</span></h3>\n<ul>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Na wieczór:</span><span> czarne rajstopy, botki lub szpilki, długi wełniany płaszcz i duży szal. W restauracji zostajesz w samej sukience, a dekolt i dopasowany krój robią całą robotę.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Na dzień:</span><span> gruby sweter narzucony na ramiona albo krótki kardigan zapięty na jeden guzik, do tego kozaki na płaskiej podeszwie. Sukienka przestaje być „wieczorowa” i nadaje się na rodzinny obiad albo spotkanie.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Na imprezę:</span><span> sama sukienka, cieliste lub czarne rajstopy i okrycie, które łatwo zostawić w szatni. Jeśli planujesz kilka wyjść w sezonie, zajrzyj do tekstu o tym, jak </span><a href=\"https://nudyess.com/blogs/aktualnosci/karnawal-sukienka-czy-spodnie\"><span>przejść cały karnawał w kilku rzeczach</span></a><span>.</span></p>\n</li>\n</ul>",
-        "narrow_width": true,
-        "disable_top_spacing": true,
-        "disable_bottom_spacing": false
-      }
-    },
-    "blog_content_UKX9q6": {
-      "type": "blog-content",
-      "name": "Blog content",
-      "settings": {
-        "html": "<p><meta charset=\"utf-8\"><meta charset=\"utf-8\"></p>\n<h2 dir=\"ltr\"><span>Sukienka Valentines zimą: jedno ramię i ciepła droga</span></h2>\n<p dir=\"ltr\"><a href=\"https://nudyess.com/products/valentines-czarna-sukienka-midi-z-asymetrycznym-dekoltem\"><span>Valentines</span></a><span> to czarna sukienka midi z asymetrycznym dekoltem, który odsłania jedno ramię, i z wycięciem w kształcie łezki. Dół ma ołówkowy krój, więc efektowna góra jest zrównoważona spokojną, prostą linią. To sukienka na randkę, kolację we dwoje albo wieczór w teatrze, czyli na okazje, które zimą zdarzają się w ciepłych wnętrzach.</span></p>\n<p dir=\"ltr\"><span>Odsłonięte ramię zimą wydaje się ryzykowne, ale w praktyce problemem jest tylko droga. Wystarczy pomyśleć o niej osobno.</span></p>\n<ul>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>W drodze:</span><span> długi płaszcz zapinany pod szyję i duży szal albo komin, który zakrywa ramiona. Po zdjęciu okrycia w szatni zostaje sama sukienka i cały efekt dekoltu.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Na nogi:</span><span> czarne rajstopy i botki na obcasie. Ołówkowy krój midi kończy się poniżej kolan, więc kozaki z wysoką cholewką też będą wyglądać spójnie, a nogi zostaną osłonięte.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Gdy we wnętrzu jest chłodno:</span><span> krótki kardigan lub marynarka narzucona na ramiona. Asymetria dekoltu i wycięcie nadal są widoczne, bo żadna z tych warstw ich nie zasłania, jeśli zostawisz okrycie rozpięte.</span></p>\n</li>\n</ul>\n<p dir=\"ltr\"><span>Jedna uwaga: dekolt na jedno ramię wymaga przemyślanej bielizny. Jeśli zastanawiasz się, co założyć pod spód, odsyłam do tekstu o </span><a href=\"https://nudyess.com/blogs/aktualnosci/sukienka-z-modalu-co-pod-spod\"><span>bieliźnie pod sukienkę z modalu</span></a><span>.</span></p>",
-        "narrow_width": true,
-        "disable_top_spacing": true,
-        "disable_bottom_spacing": false
-      }
-    },
-    "featured_product_mQYUfw": {
+    "featured_product_yYrmtK": {
       "type": "featured-product",
       "blocks": {
-        "title_KBjHdW": {
+        "title_C9pCKj": {
           "type": "title",
           "settings": {
             "uppercase": false,
@@ -437,7 +381,7 @@
             "show_custom_badges": true
           }
         },
-        "variant_picker_6jiMUW": {
+        "variant_picker_9ATBtf": {
           "type": "variant_picker",
           "settings": {
             "picker_type": "button",
@@ -451,7 +395,7 @@
             "sizing_guide_page": ""
           }
         },
-        "buy_buttons_EjtdtU": {
+        "buy_buttons_D8BkTy": {
           "type": "buy_buttons",
           "settings": {
             "show_quantity_selector": true,
@@ -460,20 +404,20 @@
             "show_gift_card_recipient": false
           }
         },
-        "description_TdYWxr": {
+        "description_eVwtHJ": {
           "type": "description",
           "settings": {}
         }
       },
       "block_order": [
-        "title_KBjHdW",
-        "variant_picker_6jiMUW",
-        "buy_buttons_EjtdtU",
-        "description_TdYWxr"
+        "title_C9pCKj",
+        "variant_picker_9ATBtf",
+        "buy_buttons_D8BkTy",
+        "description_eVwtHJ"
       ],
       "name": "Featured product",
       "settings": {
-        "product": "valentines-czarna-sukienka-midi-z-asymetrycznym-dekoltem",
+        "product": "body-z-siateczki",
         "show_taxes_included": false,
         "enable_sticky_info": false,
         "display_slider_pagination": true,
@@ -486,11 +430,11 @@
         "disable_bottom_spacing": true
       }
     },
-    "blog_content_tNWrxK": {
+    "blog_content_w4k6Rk": {
       "type": "blog-content",
       "name": "Blog content",
       "settings": {
-        "html": "<p><meta charset=\"utf-8\"><meta charset=\"utf-8\"></p>\n<h2 dir=\"ltr\"><span>Cztery rzeczy, cztery zimowe stylizacje</span></h2>\n<p dir=\"ltr\"><span>Longsleeve, Dancing, Star i Valentines to mała kapsuła, z której zbudujesz całe zimowe tygodnie. O tym, jak myśleć o szafie w ten sposób, piszę w przewodniku po </span><a href=\"https://nudyess.com/blogs/aktualnosci/minimalistyczna-garderoba-jak-zbudowac-bazowa-szafe\"><span>minimalistycznej garderobie</span></a><span>.</span></p>\n<div dir=\"ltr\" align=\"left\">\n<table>\n<colgroup>\n<col width=\"127\">\n<col width=\"153\">\n<col width=\"160\">\n<col width=\"162\">\n</colgroup>\n<thead>\n<tr>\n<th scope=\"col\">\n<p dir=\"ltr\"><span>Okazja</span></p>\n</th>\n<th scope=\"col\">\n<p dir=\"ltr\"><span>Pierwsza warstwa</span></p>\n</th>\n<th scope=\"col\">\n<p dir=\"ltr\"><span>Ciepło</span></p>\n</th>\n<th scope=\"col\">\n<p dir=\"ltr\"><span>Okrycie i dodatki</span></p>\n</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>\n<p dir=\"ltr\"><span>Biuro</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Longsleeve i spódnica Dancing</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Marynarka lub kardigan</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Kryjące rajstopy, kozaki, długi płaszcz</span></p>\n</td>\n</tr>\n<tr>\n<td>\n<p dir=\"ltr\"><span>Kolacja</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Sukienka Star</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Szal lub sweter na ramiona</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Botki lub szpilki, wełniany płaszcz</span></p>\n</td>\n</tr>\n<tr>\n<td>\n<p dir=\"ltr\"><span>Randka lub teatr</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Sukienka Valentines</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Kardigan narzucony na ramiona</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Płaszcz pod szyję, duży szal, botki na obcasie</span></p>\n</td>\n</tr>\n<tr>\n<td>\n<p dir=\"ltr\"><span>Weekend</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Longsleeve i jeansy</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Moherowy sweter</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Płaszcz, balaclava lub komin, sneakersy</span></p>\n</td>\n</tr>\n</tbody>\n</table>\n</div>\n<p dir=\"ltr\"><span>Przy mrozie największą różnicę robi to, co masz na głowie i szyi. Jeśli zastanawiasz się, co wybrać, porównałam </span><a href=\"https://nudyess.com/blogs/aktualnosci/co-wybrac-komin-szalik-czy-balaclava\"><span>komin, szalik i balaclavę</span></a><span>.</span></p>\n<h2 dir=\"ltr\"><span>Czego unikać, nosząc modal zimą</span></h2>\n<ul>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Modalu jako jedynej warstwy na mróz.</span><span> Cienka dzianina bez swetra i płaszcza nie zatrzyma ciepła. To pierwsza warstwa, nie okrycie.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Za małego rozmiaru pod sweter.</span><span> Naciągnięta dzianina jest cieńsza i odkształca się szybciej. Pod swetrem modal ma przylegać, ale bez naciągu.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Suszenia na kaloryferze.</span><span> Wysoka temperatura osłabia lycrę, a dzianina traci sprężystość i zaczyna się marszczyć w złych miejscach.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Ciągłego tarcia w jednym miejscu.</span><span> Pasek torebki noszonej na ramieniu albo szorstka podszewka płaszcza ścierają powierzchnię dzianiny. Zimą warto zmieniać ramię i zwracać uwagę na podszewkę.</span></p>\n</li>\n</ul>\n<h2 dir=\"ltr\"><span>Pielęgnacja modalu zimą</span></h2>\n<p dir=\"ltr\"><span>Zimą modal pierzesz częściej, bo nosisz go przy skórze pod swetrem. Zasady są proste: pranie ręczne lub w pralce do 30°C, na lewej stronie, z delikatnym detergentem i wirowaniem do 600 obrotów. Bez suszarki bębnowej i bez kaloryfera: susz na płasko, z dala od źródła ciepła. Jeśli trzeba, prasuj w niskiej temperaturze. Wszystkie szczegóły, łącznie z tym, co zrobić, gdy dzianina zaczyna się mechacić, znajdziesz w poradniku </span><a href=\"https://nudyess.com/blogs/aktualnosci/jak-prac-mikromodal\"><span>jak prać mikromodal</span></a><span>.</span></p>\n<h2 dir=\"ltr\"><span>Modal w Nudyess</span></h2>\n<p dir=\"ltr\"><span>Wszystkie cztery rzeczy są uszyte z mikromodalu z domieszką lycry, a longsleeve, spódnica Dancing i sukienka Valentines powstają w lokalnej szwalni pod Warszawą. Lycra sprawia, że dzianina wraca do kształtu po całym dniu noszenia, także pod swetrem i płaszczem. Komplet znajdziesz w kolekcji </span><a href=\"https://nudyess.com/collections/ubrania-z-modalu\"><span>ubrania z modalu</span></a><span>.</span></p>\n<h2 dir=\"ltr\"><span>Podsumowanie</span></h2>\n<p dir=\"ltr\"><span>Modal nie jest ciepły i nie musi być. Zimą jego zadanie jest inne: ma być miękką, gładką warstwą przy skórze, która nie drapie, nie robi się lepka w przegrzanym wnętrzu i wygląda dobrze, kiedy zdejmiesz płaszcz i sweter. Ciepło zostaw wełnie, płaszczowi i rajstopom. Wtedy longsleeve, spódnica mini i sukienki midi z modalu działają w grudniu tak samo dobrze jak w maju.</span></p>",
+        "html": "<p><meta charset=\"utf-8\"><meta charset=\"utf-8\"></p>\n<h2 dir=\"ltr\"><span>Włosy i biżuteria: pokaż to, co odsłaniasz</span></h2>\n<p dir=\"ltr\"><span>Rozpuszczone długie włosy potrafią zasłonić wycięcie skuteczniej niż kardigan. Przy odkrytych plecach warto je upiąć: w niski kok, w kucyk albo przynajmniej zaczesać na jedno ramię. Długie kolczyki prowadzą wzrok wzdłuż szyi w dół, w stronę pleców. Naszyjnik możesz założyć odwrotnie, tak żeby wisiorek opadał na plecy, ale tylko przy płynnym, gładkim materiale, który go nie zaczepi.</span></p>\n<p dir=\"ltr\"><span>Upięte włosy mają też zimą zaletę praktyczną: łatwiej je schować pod balaclavę lub komin w drodze i nie zniszczyć fryzury przed wejściem.</span></p>\n<h2 dir=\"ltr\"><span>Przed wyjściem: krótka lista</span></h2>\n<ol>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Sprawdź w lustrze z tyłu, czy bielizna nie wystaje przy pochylaniu się i siadaniu.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Wybierz płaszcz luźny w ramionach i dłuższy niż sukienka.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Spakuj do torebki warstwę na wnętrze, która nie zakryje wycięcia, na przykład krótkie bolerko.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Załóż kryjące rajstopy i ciepłe buty na drogę, a szpilki weź ze sobą.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Upnij włosy albo zaczesz je na jedno ramię.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>W szatni zostaw płaszcz i szal. Plecy mają być widoczne tam, gdzie spędzasz wieczór.</span></p>\n</li>\n</ol>\n<h2 dir=\"ltr\"><span>Podsumowanie</span></h2>\n<p dir=\"ltr\"><span>Odkryte plecy zimą to nie kwestia odwagi, tylko planu. Rozdziel wieczór na drogę i wnętrze, zadbaj o ciepło od dołu i wybierz krój z długim rękawem. Wtedy płaszcz robi swoje na zewnątrz, a w środku zostajesz w tym, co wybrałaś dla efektu. Jeśli w sezonie czeka Cię kilka wyjść, z jednej sukienki lub body z odkrytymi plecami zrobisz kilka różnych stylizacji. Jak to zaplanować, pokazuję w tekście o </span><a href=\"https://nudyess.com/blogs/aktualnosci/karnawal-sukienka-czy-spodnie\"><span>karnawale w kilku rzeczach</span></a><span>.</span></p>",
         "narrow_width": true,
         "disable_top_spacing": true,
         "disable_bottom_spacing": false
@@ -537,7 +481,7 @@
       "type": "blog-content",
       "name": "Blog content",
       "settings": {
-        "html": "<p><meta charset=\"utf-8\"><meta charset=\"utf-8\"></p>\n<h2 dir=\"ltr\"><span>FAQ: modal zimą</span></h2>\n<h3 dir=\"ltr\"><span>Czy modal jest ciepły?</span></h3>\n<p dir=\"ltr\"><span>Sam w sobie nie. To cienka, gładka dzianina, która zatrzymuje mało powietrza, więc słabo izoluje. Zimą sprawdza się jako warstwa przy skórze pod swetrem i płaszczem.</span></p>\n<h3 dir=\"ltr\"><span>Czy modal nadaje się na zimę?</span></h3>\n<p dir=\"ltr\"><span>Tak, jako pierwsza warstwa. Jest miękki, nie drapie i dobrze chłonie wilgoć, więc dobrze znosi przejścia z mrozu do przegrzanych wnętrz. Na zewnątrz potrzebuje swetra i ciepłego okrycia.</span></p>\n<h3 dir=\"ltr\"><span>Co jest cieplejsze: modal czy bawełna?</span></h3>\n<p dir=\"ltr\"><span>Przy tej samej grubości różnica jest niewielka. Gruba bawełniana dzianina, na przykład prążek, zatrzymuje więcej powietrza niż cienki mikromodal, więc grzeje trochę lepiej. Modal szybciej radzi sobie z wilgocią.</span></p>\n<h3 dir=\"ltr\"><span>Dlaczego modal jest zimny w dotyku?</span></h3>\n<p dir=\"ltr\"><span>Gładka powierzchnia przylega do skóry na dużej płaszczyźnie i w pierwszej chwili szybko odbiera trochę ciepła. Po kilku minutach dzianina przyjmuje temperaturę ciała i uczucie chłodu znika.</span></p>\n<h3 dir=\"ltr\"><span>Jakie rajstopy do spódnicy mini z modalu zimą?</span></h3>\n<p dir=\"ltr\"><span>Czarne kryjące, mniej więcej od 60 den wzwyż. Dają ciepło i tworzą jednolitą linię z czarną spódnicą. Do tego wysokie kozaki i płaszcz dłuższy niż spódnica.</span></p>\n<h3 dir=\"ltr\"><span>Czy można nosić modal pod wełniany sweter?</span></h3>\n<p dir=\"ltr\"><span>Tak i to jedno z najlepszych zastosowań modalu zimą. Gładka dzianina oddziela skórę od wełny lub moheru, więc sweter nie drapie, a wilgoć nie zostaje przy ciele.</span></p>\n<h3 dir=\"ltr\"><span>Czy sukienkę z odkrytym ramieniem można nosić zimą?</span></h3>\n<p dir=\"ltr\"><span>Tak, jeśli zadbasz o drogę. Długi płaszcz zapinany pod szyję i duży szal chronią ramiona na zewnątrz, a w ciepłej restauracji czy teatrze zostajesz w samej sukience. Na chłodniejsze wnętrza wystarczy kardigan narzucony na ramiona.</span></p>\n<h3 dir=\"ltr\"><span>Czy modal mechaci się zimą?</span></h3>\n<p dir=\"ltr\"><span>Najczęściej w miejscach stałego tarcia, na przykład pod paskiem torebki albo przy szorstkiej podszewce płaszcza. Pomaga pranie na lewej stronie w 30°C, niskie wirowanie i zmienianie ramienia, na którym nosisz torbę.</span></p>",
+        "html": "<p><meta charset=\"utf-8\"><meta charset=\"utf-8\"></p>\n<h2 dir=\"ltr\"><span>FAQ: odkryte plecy zimą</span></h2>\n<h3 dir=\"ltr\"><span>Czy można nosić sukienkę z odkrytymi plecami zimą?</span></h3>\n<p dir=\"ltr\"><span>Tak. Najlepiej sprawdzają się kroje z długim rękawem, które osłaniają ręce, a odsłaniają tylko plecy. W drodze chroni Cię płaszcz i szal, a w ciepłym wnętrzu zostajesz w samej sukience.</span></p>\n<h3 dir=\"ltr\"><span>Co narzucić na sukienkę z odkrytymi plecami?</span></h3>\n<p dir=\"ltr\"><span>Na drogę: długi płaszcz luźny w ramionach i szal lub komin. We wnętrzu: krótkie bolerko lub krótki kardigan, który kończy się na wysokości łopatek. Zapinany kardigan i marynarka na ramionach zakrywają wycięcie w całości.</span></p>\n<h3 dir=\"ltr\"><span>Jaki płaszcz do sukienki z szerokimi rękawami?</span></h3>\n<p dir=\"ltr\"><span>Oversize, z obniżoną linią ramion, albo pelerynę. Ciasny płaszcz zgniecie szerokie rękawy i podciągnie sukienkę.</span></p>\n<h3 dir=\"ltr\"><span>Jak nie zmarznąć w sukience z odkrytymi plecami?</span></h3>\n<p dir=\"ltr\"><span>Zadbaj o nogi i stopy: kryjące rajstopy i ciepłe buty na drogę. Wybierz krój z długim rękawem i osłoń kark szalem lub kominem w drodze.</span></p>\n<h3 dir=\"ltr\"><span>Czy body z odkrytymi plecami nadaje się do pracy?</span></h3>\n<p dir=\"ltr\"><span>Tak, jeśli założysz je pod marynarkę. Z przodu widać tylko dekolt, a plecy zostają zakryte. Wieczorem zdejmujesz marynarkę i to samo body staje się wieczorowym topem.</span></p>\n<h3 dir=\"ltr\"><span>Jaki biustonosz pod sukienkę z odkrytymi plecami?</span></h3>\n<p dir=\"ltr\"><span>Taki, którego nie widać od tyłu: z niskim zapięciem, samonośny lub w ogóle bez biustonosza, jeśli krój na to pozwala. Wszystkie opcje opisałam w osobnym poradniku o bieliźnie pod odkryte plecy.</span></p>\n<h3 dir=\"ltr\"><span>Jak upiąć włosy do odkrytych pleców?</span></h3>\n<p dir=\"ltr\"><span>Najlepiej w niski kok lub kucyk albo zaczesać je na jedno ramię, żeby nie zasłaniały wycięcia. Długie kolczyki dodatkowo prowadzą wzrok w stronę pleców.</span></p>",
         "narrow_width": true,
         "disable_top_spacing": false,
         "disable_bottom_spacing": false
@@ -594,13 +538,9 @@
     "featured_product_YXgMy8",
     "blog_content_tLm4r3",
     "featured_product_jcRqyh",
-    "featured_collection_c33q39",
-    "featured_collection_YgXKpA",
     "blog_content_QHXqh9",
+    "featured_product_yYrmtK",
     "blog_content_w4k6Rk",
-    "blog_content_UKX9q6",
-    "featured_product_mQYUfw",
-    "blog_content_tNWrxK",
     "shop_the_look_YKGKk4",
     "blog_content_dRrbRq",
     "blog_footer_dm3wTw",
