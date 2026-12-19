@@ -12,8 +12,8 @@
     "main-blog-header": {
       "type": "main-blog-header",
       "settings": {
-        "heading": "Posty na blogu",
-        "description": "",
+        "heading": "Blog Nudyess: stylizacje, materiały i pielęgnacja ubrań",
+        "description": "<p>Tu odpowiadam na pytania, które najczęściej słyszę od klientek: co założyć na sylwestra, święta, karnawał czy randkę, jaka bielizna pod dopasowaną sukienkę, czy modal jest ciepły i jak prać wiskozę, żeby służyła latami. Piszę o stylizacjach na konkretne okazje, o materiałach, z których szyję ubrania Nudyess, i o szafie, w której mniej rzeczy daje więcej możliwości. Bez presji na idealną sylwetkę, za to z konkretami, które sprawdzisz przed lustrem.</p>",
         "show_category_list": true
       }
     },
