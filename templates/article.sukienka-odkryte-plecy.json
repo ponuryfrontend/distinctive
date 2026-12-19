@@ -65,14 +65,36 @@
     },
     "featured_collection_GkcmU4": {
       "type": "featured-collection",
+      "blocks": {
+        "promotion_XFRCtB": {
+          "type": "promotion",
+          "settings": {
+            "promotion_position": 1,
+            "image": "shopify://shop_images/mobile-banner-hero-modelka-w-swetrze.jpg",
+            "title": "Swetry |Swetry|",
+            "text": "",
+            "link_label": "SPRAWDŹ",
+            "link": "shopify://collections/eleganckie-swetry-i-kardigany-damskie",
+            "use_text_button": true,
+            "block_link": "",
+            "content_position": "bottom-left",
+            "text_alignment": "left",
+            "overlay_color": "#000000",
+            "overlay_opacity": 0
+          }
+        }
+      },
+      "block_order": [
+        "promotion_XFRCtB"
+      ],
       "name": "Featured collection",
       "settings": {
         "heading": "Odkryj nasze balaclavy",
         "description": "<p>Dowiedz się więcej o naszych trzech flagowych balaclavach:</p>",
         "collection": "balaclava-damska",
         "display_type": "grid",
-        "product_limit": 3,
-        "columns_desktop": 3,
+        "product_limit": 4,
+        "columns_desktop": 4,
         "show_view_all": true,
         "mobile_swipe": false,
         "show_progress_bar": false,
