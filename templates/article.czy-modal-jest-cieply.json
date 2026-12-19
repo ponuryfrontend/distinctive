@@ -185,8 +185,8 @@
           "type": "buy_buttons",
           "settings": {
             "show_quantity_selector": true,
-            "outline_button": true,
-            "show_dynamic_checkout": true,
+            "outline_button": false,
+            "show_dynamic_checkout": false,
             "show_gift_card_recipient": false
           }
         },
@@ -267,8 +267,8 @@
           "type": "buy_buttons",
           "settings": {
             "show_quantity_selector": true,
-            "outline_button": true,
-            "show_dynamic_checkout": true,
+            "outline_button": false,
+            "show_dynamic_checkout": false,
             "show_gift_card_recipient": false
           }
         },
