@@ -103,7 +103,7 @@
     "email_terms_conditions_enable": true,
     "lazy_loading": true,
     "back_to_top": false,
-    "favicon": "shopify://shop_images/logo_CMYK-kopia.jpg",
+    "favicon": "shopify://shop_images/NUDYESS_FAVICON.png",
     "sections": {
       "cart-drawer": {
         "type": "cart-drawer",
