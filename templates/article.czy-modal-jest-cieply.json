@@ -226,6 +226,78 @@
         "disable_bottom_spacing": false
       }
     },
+    "featured_product_YXgMy8": {
+      "type": "featured-product",
+      "blocks": {
+        "title_Pyg4VP": {
+          "type": "title",
+          "settings": {
+            "uppercase": false,
+            "title_font_size_desktop": 0,
+            "title_font_size_mobile": 0,
+            "title_font_desktop": "",
+            "title_font_desktop_picker": "archivo_narrow_n4",
+            "title_font_mobile": "",
+            "title_font_mobile_picker": "archivo_narrow_n4",
+            "title_case_desktop": "",
+            "title_case_mobile": "",
+            "title_margin_top_desktop": 0,
+            "title_margin_bottom_desktop": 0,
+            "title_margin_top_mobile": 0,
+            "title_margin_bottom_mobile": 0,
+            "show_products_rating": true,
+            "show_custom_badges": true
+          }
+        },
+        "variant_picker_p6XiUb": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "color_picker": true,
+            "color_picker_size": "regular",
+            "color_picker_use_variants": false,
+            "variant_is_disabled": true,
+            "sizing_guide_variant": "Size",
+            "sizing_guide_text": "Sizing guide",
+            "sizing_guide_icon": "ruler",
+            "sizing_guide_page": ""
+          }
+        },
+        "buy_buttons_76hNLY": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_quantity_selector": true,
+            "outline_button": true,
+            "show_dynamic_checkout": true,
+            "show_gift_card_recipient": false
+          }
+        },
+        "description_DqQJwW": {
+          "type": "description",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "title_Pyg4VP",
+        "variant_picker_p6XiUb",
+        "buy_buttons_76hNLY",
+        "description_DqQJwW"
+      ],
+      "name": "Featured product",
+      "settings": {
+        "product": "czarna-drapowana-spodnica-mini-z-modalu",
+        "show_taxes_included": false,
+        "enable_sticky_info": false,
+        "display_slider_pagination": true,
+        "media_aspect_ratio": "portrait",
+        "display_captions": false,
+        "hide_variants": false,
+        "lightbox": false,
+        "enable_video_looping": false,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": true
+      }
+    },
     "featured_collection_jT7hqK": {
       "type": "featured-collection",
       "disabled": true,
@@ -337,6 +409,7 @@
     "blog_content_tLm4r3",
     "featured_product_YK9Jwn",
     "blog_content_QHXqh9",
+    "featured_product_YXgMy8",
     "featured_collection_jT7hqK",
     "shop_the_look_YKGKk4",
     "blog_footer_dm3wTw",
