@@ -298,6 +298,88 @@
         "disable_bottom_spacing": true
       }
     },
+    "blog_content_w4k6Rk": {
+      "type": "blog-content",
+      "name": "Blog content",
+      "settings": {
+        "html": "<p><meta charset=\"utf-8\"><meta charset=\"utf-8\"></p>\n<h2 dir=\"ltr\"><span>Sukienka Star zimą: od świątecznego stołu po styczniową kolację</span></h2>\n<p dir=\"ltr\"><a href=\"https://nudyess.com/products/star-elegancka-sukienka-midi-z-dekoltem-v-z-modalu-black\"><span>Star</span></a><span> to dopasowana sukienka midi z kopertowym dekoltem w kształcie litery V. Na biuście ma podwójną warstwę materiału i przeszycie tuż pod nim, więc dobrze trzyma biust i można ją nosić bez stanika. Nie ma żadnych zapięć, suwaków ani haftek. Zimą ważny jest jeszcze jeden detal: marszczenia wzdłuż bocznych szwów pozwalają samodzielnie regulować długość.</span></p>\n<p dir=\"ltr\"><span>W praktyce oznacza to, że jedną sukienkę możesz nosić na dwa sposoby. Podciągnięta nieco wyżej odsłania cholewkę kozaków i wygląda bardziej dziennie. Opuszczona do pełnej długości midi zakrywa łydki i daje więcej ciepła w drodze na kolację.</span></p>\n<h3 dir=\"ltr\"><span>Jak ubrać Star, gdy jest zimno</span></h3>\n<ul>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Na wieczór:</span><span> czarne rajstopy, botki lub szpilki, długi wełniany płaszcz i duży szal. W restauracji zostajesz w samej sukience, a dekolt i dopasowany krój robią całą robotę.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Na dzień:</span><span> gruby sweter narzucony na ramiona albo krótki kardigan zapięty na jeden guzik, do tego kozaki na płaskiej podeszwie. Sukienka przestaje być „wieczorowa” i nadaje się na rodzinny obiad albo spotkanie.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Na imprezę:</span><span> sama sukienka, cieliste lub czarne rajstopy i okrycie, które łatwo zostawić w szatni. Jeśli planujesz kilka wyjść w sezonie, zajrzyj do tekstu o tym, jak </span><a href=\"https://nudyess.com/blogs/aktualnosci/karnawal-sukienka-czy-spodnie\"><span>przejść cały karnawał w kilku rzeczach</span></a><span>.</span></p>\n</li>\n</ul>",
+        "narrow_width": true,
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": false
+      }
+    },
+    "featured_product_jcRqyh": {
+      "type": "featured-product",
+      "blocks": {
+        "title_CW7MhR": {
+          "type": "title",
+          "settings": {
+            "uppercase": false,
+            "title_font_size_desktop": 0,
+            "title_font_size_mobile": 0,
+            "title_font_desktop": "",
+            "title_font_desktop_picker": "archivo_narrow_n4",
+            "title_font_mobile": "",
+            "title_font_mobile_picker": "archivo_narrow_n4",
+            "title_case_desktop": "",
+            "title_case_mobile": "",
+            "title_margin_top_desktop": 0,
+            "title_margin_bottom_desktop": 0,
+            "title_margin_top_mobile": 0,
+            "title_margin_bottom_mobile": 0,
+            "show_products_rating": true,
+            "show_custom_badges": true
+          }
+        },
+        "variant_picker_dEdtUj": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "color_picker": true,
+            "color_picker_size": "regular",
+            "color_picker_use_variants": false,
+            "variant_is_disabled": true,
+            "sizing_guide_variant": "Size",
+            "sizing_guide_text": "Sizing guide",
+            "sizing_guide_icon": "ruler",
+            "sizing_guide_page": ""
+          }
+        },
+        "buy_buttons_BBjtct": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_quantity_selector": true,
+            "outline_button": false,
+            "show_dynamic_checkout": false,
+            "show_gift_card_recipient": false
+          }
+        },
+        "description_eH8WYm": {
+          "type": "description",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "title_CW7MhR",
+        "variant_picker_dEdtUj",
+        "buy_buttons_BBjtct",
+        "description_eH8WYm"
+      ],
+      "name": "Featured product",
+      "settings": {
+        "product": "star-elegancka-sukienka-midi-z-dekoltem-v-z-modalu-black",
+        "show_taxes_included": false,
+        "enable_sticky_info": false,
+        "display_slider_pagination": true,
+        "media_aspect_ratio": "portrait",
+        "display_captions": false,
+        "hide_variants": false,
+        "lightbox": false,
+        "enable_video_looping": false,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": true
+      }
+    },
     "featured_collection_jT7hqK": {
       "type": "featured-collection",
       "disabled": true,
@@ -410,6 +492,8 @@
     "featured_product_YK9Jwn",
     "blog_content_QHXqh9",
     "featured_product_YXgMy8",
+    "blog_content_w4k6Rk",
+    "featured_product_jcRqyh",
     "featured_collection_jT7hqK",
     "shop_the_look_YKGKk4",
     "blog_footer_dm3wTw",
