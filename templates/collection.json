@@ -29,6 +29,7 @@
       "blocks": {
         "promotion_kXDKHj": {
           "type": "promotion",
+          "disabled": true,
           "settings": {
             "promotion_collection": "",
             "promotion_position": 1,
