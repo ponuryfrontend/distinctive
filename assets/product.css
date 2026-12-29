@@ -1942,7 +1942,7 @@
     font-size: 0.8125rem;
     line-height: 1.4;
     text-transform: uppercase;
-    letter-spacing: 0.08em;
+    letter-spacing: 0.02em;
     color: var(--color-body);
     cursor: pointer; }
     .product-size-chart-link__button:hover {
