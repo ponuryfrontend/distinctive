@@ -1,0 +1,228 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "blog_post_header_X4WwjH": {
+      "type": "blog-post-header",
+      "name": "Blog Post Header",
+      "settings": {
+        "title": "",
+        "article_show_date": true,
+        "article_show_author": true
+      }
+    },
+    "main-article": {
+      "type": "main-article",
+      "blocks": {
+        "share_iEFp4q": {
+          "type": "share",
+          "disabled": true,
+          "settings": {}
+        },
+        "content": {
+          "type": "content",
+          "settings": {}
+        },
+        "tags": {
+          "type": "tags",
+          "settings": {}
+        },
+        "post_navigation": {
+          "type": "post_navigation",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "share_iEFp4q",
+        "content",
+        "tags",
+        "post_navigation"
+      ],
+      "disabled": true,
+      "settings": {
+        "article_show_header": true,
+        "article_show_date": true,
+        "article_show_author": true,
+        "article_show_comments": true
+      }
+    },
+    "blog_content_7MMNfX": {
+      "type": "blog-content",
+      "name": "Blog content",
+      "settings": {
+        "html": "<p><meta charset=\"utf-8\"><meta charset=\"utf-8\"></p>\n<p dir=\"ltr\"><span>Sukienkę tubę łatwo pokochać na zdjęciu, a trudniej docenić, dopóki nie zacznie się jej nosić na różne sposoby. To fason bez żadnych wskazówek: nie ma detalu, który mówiłby „to na wesele” albo „to na co dzień”. Nie mówi Ci, jak masz wyglądać. Zostawia tę decyzję Tobie.</span></p>\n<p dir=\"ltr\"><span>Z marynarką wygląda profesjonalnie, z kardiganem przytulnie, a z odkrytymi ramionami i jednym mocnym dodatkiem bardzo elegancko. Punktem wyjścia jest dla mnie bawełniana, prążkowana </span><a href=\"https://nudyess.com/collections/melrose\"><span>sukienka tuba Melrose</span></a><span>, ale te same zasady zadziałają z podobną sukienką, którą masz już w szafie.</span></p>\n<h2 dir=\"ltr\"><span>Zanim zaczniesz: trzy rzeczy, które zmieniają tubę</span></h2>\n<p dir=\"ltr\"><span>Przy tak prostym fasonie każdy dodatek widać mocniej niż zwykle. Zanim sięgniesz po konkretną stylizację, zwróć uwagę na trzy rzeczy.</span></p>\n<ul>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Proporcje.</span><span> Dopasowana sukienka bez ramiączek tworzy spokojną, pionową linię. Możesz ją zachować albo przełamać obszerną marynarką, krótkim kardiganem czy cięższymi butami.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Faktura.</span><span> Prążkowana dzianina wygląda inaczej obok puszystej wełny, gładkiej skóry, denimu i eleganckiej tkaniny marynarki. Nawet w jednym kolorze te różnice dodają stylizacji głębi.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Odsłonięte ramiona.</span><span> Tuba pokazuje ramiona i obojczyki, więc sama w sobie jest już kobieca. Czasem najlepiej zostawić tę przestrzeń pustą, a uwagę przenieść na buty, torebkę albo jeden element biżuterii.</span></p>\n</li>\n</ul>",
+        "narrow_width": true,
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": false
+      }
+    },
+    "featured_collection_GkcmU4": {
+      "type": "featured-collection",
+      "name": "Featured collection",
+      "settings": {
+        "heading": "Odkryj nasze sukienki tuby",
+        "description": "<p>Znajdź swoją idealną sukienkę, nie na jedną okoliczność, ale na lata.&nbsp;</p>",
+        "collection": "melrose",
+        "display_type": "grid",
+        "product_limit": 4,
+        "columns_desktop": 4,
+        "show_view_all": true,
+        "mobile_swipe": false,
+        "show_progress_bar": false,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "blog_content_QEVyx3": {
+      "type": "blog-content",
+      "name": "Blog content",
+      "settings": {
+        "html": "<p><meta charset=\"utf-8\"><meta charset=\"utf-8\"></p>\n<h2 dir=\"ltr\"><span>1. Sukienka tuba midi na co dzień</span></h2>\n<p dir=\"ltr\"><span>Kawa na mieście, zakupy, spotkanie z przyjaciółką. Zwyczajny dzień, w którym chcesz czuć się wygodnie, ale nie masz ochoty na jeansy.</span></p>\n<p dir=\"ltr\"><span>Tu sięgam po </span><a href=\"https://nudyess.com/products/melrose-prazkowana-prosta-sukienka-midi-typu-tuba-ecru\"><span>sukienkę tubę midi w kolorze ecru</span></a><span> i dodaję do niej swobodniejszą resztę. Jeansowa kurtka, rozpięta koszula albo luźna marynarka zdejmują z tego fasonu wieczorowy ton.</span></p>\n<h3 dir=\"ltr\"><span>Co założyć do sukienki tuby na co dzień</span></h3>\n<ul>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Baleriny, proste sneakersy lub płaskie sandały.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Obszerną koszulę albo jeansową kurtkę.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Miękką torbę, która pomieści codzienne drobiazgi.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Niewielkie kolczyki lub zegarek.</span></p>\n</li>\n</ul>\n<p dir=\"ltr\"><span>Dodatki nie muszą być w identycznym odcieniu co sukienka. Ecru dobrze wygląda z czekoladowym brązem, szarością i naturalnym denimem.</span></p>\n<h2 dir=\"ltr\"><span>2. Czarna sukienka tuba z marynarką do pracy</span></h2>\n<p dir=\"ltr\"><span>Czy sukienka bez ramiączek sprawdzi się w biurze? Moim zdaniem tak, jeśli pozwala na to dress code i jeśli marynarka jest częścią stylizacji, a nie okryciem na drogę.</span></p>\n<p dir=\"ltr\"><span>Pod marynarką </span><a href=\"https://nudyess.com/products/melrose-prazkowana-prosta-sukienka-midi-typu-tuba-black\"><span>czarna sukienka tuba midi</span></a><span> wygląda jak dopracowany komplet ze spódnicy i topu. Nieco luźniejszy krój marynarki doda całości nowoczesnych proporcji.</span></p>\n<h3 dir=\"ltr\"><span>Mój przepis na zestaw do pracy</span></h3>\n<ul>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Czarna sukienka tuba midi.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Marynarka w odcieniu szarości, grafitu albo ecru.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Mokasyny, czółenka lub eleganckie baleriny.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Torebka o prostej, geometrycznej formie.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Delikatny zegarek i małe kolczyki.</span></p>\n</li>\n</ul>\n<p dir=\"ltr\"><span>Zrezygnowałabym z szerokiego paska w talii. Przerywa pionową linię, a marynarka i tak zmienia już proporcje. Po pracy masz kolację? Zdejmij marynarkę, zmień mokasyny na bardziej wieczorowe buty i weź mniejszą torebkę.</span></p>\n<h2 dir=\"ltr\"><span>3. Czerwona sukienka tuba na randkę</span></h2>\n<p dir=\"ltr\"><span>Czerwień jest tak wyrazista, że rzadko wymaga dodatkowej oprawy. W połączeniu z prostym krojem daje efekt, który bardzo lubię: kobiecy, ale nieprzytłaczający.</span></p>\n<p dir=\"ltr\"><span>Czerwona sukienka, czerwone usta, wysokie obcasy, duży naszyjnik i ozdobna torebka naraz to już za dużo. Zostaw jeden główny akcent i niech będzie nim sukienka.</span></p>\n<h3 dir=\"ltr\"><span>Jak stylizować czerwoną sukienkę tubę</span></h3>\n<ul>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Dobierz czarne, kremowe lub czekoladowe dodatki.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Weź niewielką torebkę bez nadmiaru zdobień.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Postaw na jeden rodzaj biżuterii: kolczyki albo bransoletkę.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>W chłodniejsze dni narzuć kardigan lub długi płaszcz.</span></p>\n</li>\n</ul>\n<p dir=\"ltr\"><span>Do restauracji, teatru i na romantyczną kolację wybrałabym </span><a href=\"https://nudyess.com/products/melrose-prazkowana-prosta-sukienka-midi-typu-tuba-red\"><span>czerwoną sukienkę tubę midi</span></a><span>. Mini zostaw na mniej formalne spotkania. Taki zestaw sprawdzi się też 14 lutego. Więcej pomysłów na ten wieczór znajdziesz w tekście o tym, </span><a href=\"https://nudyess.com/blogs/aktualnosci/sukienka-na-randke-walentynki\"><span>jaką sukienkę założyć na walentynkową randkę</span></a><span>.</span></p>\n<h2 dir=\"ltr\"><span>4. Krótka sukienka tuba na imprezę</span></h2>\n<p dir=\"ltr\"><span>Krótka, ciemna tuba może przejąć rolę klasycznej małej czarnej. Nie ma cekinów ani błyszczących aplikacji, więc po jednym sezonie nadal będziesz miała gdzie ją założyć. O tym, jak bardzo jest imprezowa, decydują dodatki.</span></p>\n<h3 dir=\"ltr\"><span>Co założyć do krótkiej sukienki tuby</span></h3>\n<ul>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Czarne, półtransparentne rajstopy.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Kozaki z wysoką cholewką lub eleganckie botki.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Krótką marynarkę albo obszerną kurtkę.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Małą torebkę z metalicznym detalem.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Wyraziste kolczyki.</span></p>\n</li>\n</ul>\n<p dir=\"ltr\"><span>Na bardziej wieczorowe wyjście zamień botki na czółenka albo sandały na obcasie. Obcas może być niski, bo elegancja nie zależy od liczby centymetrów pod piętą.</span></p>\n<p dir=\"ltr\"><span>Przed wyjściem zrób próbę: usiądź, unieś ręce, przejdź się po pokoju i chwilę potańcz. Sprawdź, czy długość i dopasowanie w biuście są dla Ciebie wygodne. To ważniejsze niż idealny wygląd w bezruchu przed lustrem.</span></p>\n<p dir=\"ltr\"><span>Do tej stylizacji pasuje </span><a href=\"https://nudyess.com/products/melrose-prazkowana-prosta-sukienka-mini-typu-tuba-dark-chocolate\"><span>czekoladowa sukienka tuba mini</span></a><span> albo nieco dłuższa </span><a href=\"https://nudyess.com/products/melrose-prazkowana-prosta-sukienka-mimi-typu-tuba-black\"><span>czarna tuba mimi</span></a><span>.</span></p>\n<h2 dir=\"ltr\"><span>5. Sukienka tuba maxi na przyjęcie i kolację</span></h2>\n<p dir=\"ltr\"><span>Długa sukienka bez ramiączek ma w sobie dużo spokoju. Zamiast dodawać do niej kolejne ozdoby, zastanów się, bez czego możesz się obejść. Często wystarczą odpowiednie buty, piękna torebka i jeden dobrze dobrany element biżuterii.</span></p>\n<h3 dir=\"ltr\"><span>Jak sprawić, żeby tuba wyglądała elegancko</span></h3>\n<ul>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Jednolity kolor.</span><span> </span><a href=\"https://nudyess.com/products/melrose-prazkowana-prosta-sukienka-miaxi-typu-tuba-black\"><span>Czarna tuba maxi</span></a><span> da najbardziej klasyczny efekt, a </span><a href=\"https://nudyess.com/products/melrose-prazkowana-prosta-sukienka-maxi-typu-tuba-ecru\"><span>maxi w kolorze ecru</span></a><span> będzie łagodniejsza i jaśniejsza.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Buty, w których swobodnie chodzisz.</span><span> Sandały na obcasie albo eleganckie buty z odkrytymi palcami. Przy tej długości sprawdź krok, zanim wyjdziesz.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Odsłonięta szyja.</span><span> Jeśli chcesz podkreślić ramiona, upnij włosy lub załóż je za ucho i sięgnij po długie kolczyki.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Okrycie na chłodny wieczór.</span><span> Długi płaszcz lub elegancka marynarka.</span></p>\n</li>\n</ul>\n<p dir=\"ltr\"><span>Jedna uczciwa uwaga: bawełniana dzianina nie zawsze zastąpi suknię wieczorową na bardzo formalnej uroczystości. Na kolacji, rodzinnym spotkaniu i mniej formalnym przyjęciu poczuje się za to jak u siebie.</span></p>\n<h2 dir=\"ltr\"><span>6. Sukienka tuba z kardiganem lub swetrem zimą i na przedwiośniu</span></h2>\n<p dir=\"ltr\"><span>Dopasowany prążek lubi towarzystwo czegoś miększego. Na bawełnianą tubę narzuć </span><a href=\"https://nudyess.com/products/inverno-elegancki-kardigan-z-prazka-kremowy\"><span>kardigan z prążka</span></a><span>, jeśli chcesz spokojnej, jednolitej linii, albo luźny sweter, jeśli wolisz kontrast faktur. Dzięki temu sukienka, którą lubisz latem, zostaje w Twojej szafie także wtedy, gdy temperatura spada.</span></p>\n<h3 dir=\"ltr\"><span>Jak nosić sukienkę tubę zimą</span></h3>\n<p dir=\"ltr\"><span>Zacznij od długości midi lub maxi i dodaj </span><a href=\"https://nudyess.com/collections/rajstopy\"><span>rajstopy</span></a><span>. Krótszy kardigan zaznaczy talię, a dłuższy, rozpięty stworzy drugą pionową linię. Do tego kozaki albo botki i ciepły płaszcz.</span></p>\n<p dir=\"ltr\"><span>Bardzo lubię zestawienia bliskich sobie kolorów w różnych fakturach:</span></p>\n<ul>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>sukienka ecru i kremowy kardigan,</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>czarna sukienka i grafitowy sweter,</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>czekoladowa sukienka i beżowa wełna,</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>czerwona sukienka i ciepły brąz.</span></p>\n</li>\n</ul>\n<p dir=\"ltr\"><span>Więcej pomysłów znajdziesz w tekście o </span><a href=\"https://nudyess.com/blogs/aktualnosci/prazek-i-moher-jak-laczyc-dwie-tekstury\"><span>łączeniu prążka z moherem</span></a><span>, a okrycie dobierzesz w kolekcji </span><a href=\"https://nudyess.com/collections/eleganckie-swetry-i-kardigany-damskie\"><span>swetrów i kardiganów</span></a><span>.</span></p>\n<h2 dir=\"ltr\"><span>7. Limonkowa sukienka tuba na wiosnę i wakacje</span></h2>\n<p dir=\"ltr\"><span>Wiosną odwracam zasadę warstw. Zamiast myśleć, co jeszcze dołożyć, sprawdzam, co mogę zdjąć. To też najlepszy moment na kolor.</span></p>\n<p dir=\"ltr\"><a href=\"https://nudyess.com/products/melrose-prazkowana-prosta-sukienka-midi-typu-tuba-lime\"><span>Limonkowa sukienka tuba midi</span></a><span> ożywia całą stylizację, a jej prosty krój sprawia, że mocny odcień łatwo się nosi. Resztę zostaw spokojną.</span></p>\n<h3 dir=\"ltr\"><span>Z czym nosić limonkową sukienkę</span></h3>\n<ul>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Z bielą i ecru, jeśli chcesz lekkiego, świeżego zestawu.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Z czekoladowym brązem, który ociepla limonkę.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Z jasnym denimem na co dzień.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Z szarością, gdy wolisz bardziej miejski efekt.</span></p>\n</li>\n</ul>\n<p dir=\"ltr\"><span>W chłodniejsze wiosenne dni dodaj lekką koszulę i baleriny. Latem załóż płaskie sandały i okulary przeciwsłoneczne. Na wyjazd spakowałabym </span><a href=\"https://nudyess.com/products/melrose-prazkowana-prosta-sukienka-maxi-typu-tuba-lime\"><span>limonkową maxi</span></a><span>: w dzień z dużą torbą i płaskimi butami, wieczorem ze zmienionymi butami, upiętymi włosami i małą torebką. Resztę walizki pomoże Ci ułożyć tekst o </span><a href=\"https://nudyess.com/blogs/aktualnosci/kapsula-podrozna-trzy-sukienki-na-tydzien-wakacji\"><span>trzech sukienkach na tydzień wakacji</span></a><span>.</span></p>",
+        "narrow_width": true,
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true
+      }
+    },
+    "featured_collection_jT7hqK": {
+      "type": "featured-collection",
+      "name": "Featured collection",
+      "settings": {
+        "heading": "ODKRYJ NOWĄ KOLEKCĘ",
+        "description": "<p>INSPIRED BY THE PAST. MADE FOR NOW. MADE IN POLAND.</p>",
+        "collection": "new-now",
+        "display_type": "grid",
+        "product_limit": 8,
+        "columns_desktop": 4,
+        "show_view_all": true,
+        "mobile_swipe": false,
+        "show_progress_bar": false,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "blog_content_jgXw8m": {
+      "type": "blog-content",
+      "name": "Blog content",
+      "settings": {
+        "html": "<p><meta charset=\"utf-8\"><meta charset=\"utf-8\"></p>\n<h2 dir=\"ltr\"><span>Jaką długość sukienki tuby wybrać</span></h2>\n<p dir=\"ltr\"><span>Pomyśl przede wszystkim o tym, gdzie będziesz ją nosić najczęściej. Melrose ma cztery długości: mini, nieco dłuższą mimi, midi i maxi.</span></p>\n<div dir=\"ltr\" align=\"left\">\n<table><colgroup><col width=\"120\"><col width=\"220\"><col width=\"262\"></colgroup>\n<thead>\n<tr>\n<th scope=\"col\">\n<p dir=\"ltr\"><span>Długość</span></p>\n</th>\n<th scope=\"col\">\n<p dir=\"ltr\"><span>Najlepsza na</span></p>\n</th>\n<th scope=\"col\">\n<p dir=\"ltr\"><span>Z czym połączyć</span></p>\n</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>\n<p dir=\"ltr\"><span>Mini</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Imprezę, wieczór w mieście</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Kozaki, baleriny, marynarka oversize</span></p>\n</td>\n</tr>\n<tr>\n<td>\n<p dir=\"ltr\"><span>Mimi</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Co dzień, weekend</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Sneakersy, mokasyny, jeansowa kurtka</span></p>\n</td>\n</tr>\n<tr>\n<td>\n<p dir=\"ltr\"><span>Midi</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Pracę, randkę, prawie każdą okazję</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Marynarka, kardigan, czółenka</span></p>\n</td>\n</tr>\n<tr>\n<td>\n<p dir=\"ltr\"><span>Maxi</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Przyjęcie, kolację, wakacje</span></p>\n</td>\n<td>\n<p dir=\"ltr\"><span>Sandały, długi płaszcz, delikatna biżuteria</span></p>\n</td>\n</tr>\n</tbody>\n</table>\n</div>\n<p dir=\"ltr\"><span>Melrose midi ma około 100 cm długości w rozmiarze XS/S, 102 cm w M/L i 105 cm w XL. Maxi to odpowiednio około 120, 123 i 126 cm. To wymiary przybliżone, mierzone na płasko. Przyłóż miarkę pod pachą, tam, gdzie zaczyna się sukienka, i zobacz, gdzie wypadnie dół.</span></p>\n<p dir=\"ltr\"><span>Na pierwszą tubę wybrałabym midi, bo najłatwiej zmienia charakter razem z dodatkami.</span></p>\n<h2 dir=\"ltr\"><span>Czy sukienka tuba pasuje do sylwetki plus size</span></h2>\n<p dir=\"ltr\"><span>Tak. Dopasowane ubrania nie są zarezerwowane dla określonego rozmiaru.</span></p>\n<p dir=\"ltr\"><span>Zwróć uwagę na elastyczność materiału, dopasowanie w biuście i rzeczywiste wymiary, bo sama metka niewiele Ci powie. Dzianina powinna podążać za Twoimi ruchami, bez ciągłego poprawiania.</span></p>\n<p dir=\"ltr\"><span>Jeśli lubisz kontrast, dodaj rozpiętą marynarkę, koszulę lub długi kardigan. A jeśli wolisz nosić tubę samą, noś ją samą. Okrycie nie jest po to, żeby zasłaniać ciało.</span></p>\n<p dir=\"ltr\"><span>Dostępność rozmiarów, w tym XL PLUS, zmienia się, dlatego sprawdź ją na karcie wybranego modelu. W pomiarach pomoże Ci przewodnik o tym, </span><a href=\"https://nudyess.com/blogs/aktualnosci/jak-dobrac-rozmiar-i-fason-prazkowanej-sukienki\"><span>jak dobrać rozmiar i fason prążkowanej sukienki</span></a><span>.</span></p>\n<h2 dir=\"ltr\"><span>Co zrobić, żeby sukienka tuba się nie zsuwała i nie podwijała</span></h2>\n<ul>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Zacznij od rozmiaru.</span><span> Górna krawędź powinna przylegać do ciała na całym obwodzie, ale nie wbijać się w skórę. Jeśli odstaje, gdy unosisz ręce, sukienka jest za luźna w biuście.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Bez balsamu na dekolcie.</span><span> Na śliskiej skórze materiał gorzej się trzyma. Na długi wieczór możesz użyć taśmy do ubrań.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Dół podjeżdża przy chodzeniu?</span><span> Sprawdź, czy sukienka nie jest za ciasna w biodrach. Zimą winne bywają też rajstopy, do których dzianina się przykleja. Pomaga gładka halka.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Dbaj o sprężystość dzianiny.</span><span> Prążek, który stracił sprężystość przez gorące pranie, trzyma się gorzej. Wszystkie zasady opisałam w poradniku, </span><a href=\"https://nudyess.com/blogs/aktualnosci/jak-prac-i-pielegnowac-prazkowana-dzianine\"><span>jak prać i pielęgnować prążkowaną dzianinę</span></a><span>.</span></p>\n</li>\n</ul>\n<h2 dir=\"ltr\"><span>Jaki biustonosz pod sukienkę tubę</span></h2>\n<p dir=\"ltr\"><span>Najprostszy wybór to dobrze dopasowany biustonosz bez ramiączek. Możesz też założyć nakładki albo nosić sukienkę bez biustonosza.</span></p>\n<p dir=\"ltr\"><span>Przymierz bieliznę razem z sukienką i obejrzyj ją w naturalnym świetle. Usiądź, przejdź się, unieś ręce. Liczy się nie tylko to, czy bielizny nie widać, ale też to, czy możesz o niej zapomnieć.</span></p>\n<h2 dir=\"ltr\"><span>Jaka biżuteria do sukienki tuby</span></h2>\n<p dir=\"ltr\"><span>Mam trzy ulubione sposoby na ten dekolt:</span></p>\n<ul>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Pusta szyja i wyraziste kolczyki.</span><span> Szczególnie dobrze wyglądają przy długiej, eleganckiej tubie.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Krótki naszyjnik.</span><span> Delikatny łańcuszek podkreśla obojczyki i nie zakłóca prostej linii.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Mocna bransoletka.</span><span> Przy odkrytych ramionach może zastąpić całą resztę biżuterii.</span></p>\n</li>\n</ul>\n<h2 dir=\"ltr\"><span>Trzy błędy przy wyborze i stylizowaniu tuby</span></h2>\n<ul>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Kupowanie jej na jedną okazję.</span><span> Zanim zdecydujesz, wyobraź sobie trzy zestawy z rzeczami, które już masz: codzienny, elegancki i na chłodniejsze dni.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Ocenianie rozmiaru tylko w lustrze.</span><span> Tuba może świetnie wyglądać, gdy stoisz, i przeszkadzać, gdy siedzisz. Przymierzaj ją w ruchu.</span></p>\n</li>\n<li dir=\"ltr\" aria-level=\"1\">\n<p dir=\"ltr\" role=\"presentation\"><span>Dodawanie ozdób, bo sukienka jest prosta.</span><span> Prostota to świadomy wybór, a nie luka do wypełnienia.</span></p>\n</li>\n</ul>\n<h2 dir=\"ltr\"><span>Podsumowanie: jedna sukienka, wiele okazji</span></h2>\n<p dir=\"ltr\"><span>Projektując ubrania, lubię myśleć o tym, ile różnych sytuacji dana rzecz może z nami przejść. Melrose założysz do marynarki, miękkiego swetra, kozaków, sandałów i najprostszych balerin. W czerni, czerwieni, ecru albo limonce. Dokładnie tak działa szafa, o której piszę w przewodniku po </span><a href=\"https://nudyess.com/blogs/aktualnosci/minimalistyczna-garderoba-jak-zbudowac-bazowa-szafe\"><span>minimalistycznej garderobie</span></a><span>: mniej rzeczy, więcej możliwości.</span></p>\n<p dir=\"ltr\"><span>Nie odkładaj tuby na bliżej nieokreśloną specjalną okazję. Ubrania są po to, żeby je nosić. Całą </span><a href=\"https://nudyess.com/collections/melrose\"><span>kolekcję sukienek tuba Melrose</span></a><span> znajdziesz w jednym miejscu, razem ze wszystkimi długościami i kolorami.</span></p>\n<h2 dir=\"ltr\"><span>FAQ: sukienka tuba</span></h2>\n<h3 dir=\"ltr\"><span>Jakie buty pasują do sukienki tuby?</span></h3>\n<p dir=\"ltr\"><span>Na co dzień baleriny, sneakersy i mokasyny, na wieczór czółenka lub sandały na obcasie, a zimą botki i kozaki.</span></p>\n<h3 dir=\"ltr\"><span>Co założyć na sukienkę tubę bez ramiączek?</span></h3>\n<p dir=\"ltr\"><span>Marynarkę oversize, kardigan, jeansową kurtkę, lekką koszulę lub długi płaszcz.</span></p>\n<h3 dir=\"ltr\"><span>Jak nosić sukienkę tubę do pracy?</span></h3>\n<p dir=\"ltr\"><span>Najlepiej w długości midi, z marynarką i mokasynami lub czółenkami, jeśli pozwala na to dress code.</span></p>\n<h3 dir=\"ltr\"><span>Czy sukienka tuba nadaje się na walentynki?</span></h3>\n<p dir=\"ltr\"><span>Tak. Wybierz czerwoną lub czarną midi, delikatną biżuterię i niewielką torebkę.</span></p>\n<h3 dir=\"ltr\"><span>Czy sukienka tuba pasuje do niskiego wzrostu?</span></h3>\n<p dir=\"ltr\"><span>Tak. Porównaj długość z karty produktu z własną sylwetką, mierząc od linii pod pachami. Tuba tworzy jedną, nieprzerwaną pionową linię, więc dobrze wygląda przy każdym wzroście.</span></p>\n<h3 dir=\"ltr\"><span>Dlaczego sukienka tuba się zsuwa?</span></h3>\n<p dir=\"ltr\"><span>Najczęściej dlatego, że jest za luźna w biuście albo skóra jest śliska od balsamu. Pomaga dobrze dobrany rozmiar i taśma do ubrań.</span></p>\n<h3 dir=\"ltr\"><span>Jakie rajstopy do czarnej sukienki tuby?</span></h3>\n<p dir=\"ltr\"><span>Na wieczór cienkie, matowe lub półtransparentne, na przykład 20 den. W chłodniejsze dni wybierz grubsze i bardziej kryjące.</span></p>",
+        "narrow_width": true,
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": false
+      }
+    },
+    "featured_collection_RkQ3BD": {
+      "type": "featured-collection",
+      "name": "Featured collection",
+      "settings": {
+        "heading": "Odkryj nasze body",
+        "description": "<p>Znajdź swoje idealne sylwestrowe body, które można również wybrać na inne wieczorowe wydarzenia.</p>",
+        "collection": "body",
+        "display_type": "grid",
+        "product_limit": 4,
+        "columns_desktop": 4,
+        "show_view_all": true,
+        "mobile_swipe": false,
+        "show_progress_bar": false,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "shop_the_look_YKGKk4": {
+      "type": "shop-the-look",
+      "blocks": {
+        "product_ExWgnA": {
+          "type": "product",
+          "settings": {
+            "product_handle": "gypsy-koronkowa-spodnica-midi-bezowa",
+            "x_position": 51,
+            "y_position": 60,
+            "x_position_mobile": 65,
+            "y_position_mobile": 85
+          }
+        },
+        "product_dYweWT": {
+          "type": "product",
+          "settings": {
+            "product_handle": "gypsy-koronkowa-bluzka-z-golfem-bezowa",
+            "x_position": 67,
+            "y_position": 37,
+            "x_position_mobile": 45,
+            "y_position_mobile": 49
+          }
+        }
+      },
+      "block_order": [
+        "product_ExWgnA",
+        "product_dYweWT"
+      ],
+      "name": "Shop the look",
+      "settings": {
+        "image": "shopify://shop_images/desktop-banner-hero-modelka-w-koronce.jpg",
+        "image_mobile": "shopify://shop_images/mobile-banner-hero-modelka-w-koronce.jpg",
+        "full_width": true,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": true
+      }
+    },
+    "blog_footer_dm3wTw": {
+      "type": "blog-footer",
+      "blocks": {
+        "tags_aGczmy": {
+          "type": "tags",
+          "settings": {}
+        },
+        "post_navigation_iEkbij": {
+          "type": "post_navigation",
+          "settings": {}
+        },
+        "comments_tkQ3rN": {
+          "type": "comments",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "tags_aGczmy",
+        "post_navigation_iEkbij",
+        "comments_tkQ3rN"
+      ],
+      "name": "Blog Footer",
+      "settings": {}
+    },
+    "breadcrumbs_Tj7iPe": {
+      "type": "breadcrumbs",
+      "name": "Breadcrumbs",
+      "settings": {}
+    },
+    "spacer_gtBBpY": {
+      "type": "spacer",
+      "name": "Spacer",
+      "settings": {
+        "spacer_mobile": 20,
+        "spacer_desktop": 30,
+        "border_separator": false,
+        "border_separator_full": false
+      }
+    }
+  },
+  "order": [
+    "blog_post_header_X4WwjH",
+    "main-article",
+    "blog_content_7MMNfX",
+    "featured_collection_GkcmU4",
+    "blog_content_QEVyx3",
+    "featured_collection_jT7hqK",
+    "blog_content_jgXw8m",
+    "featured_collection_RkQ3BD",
+    "blog_footer_dm3wTw",
+    "shop_the_look_YKGKk4",
+    "breadcrumbs_Tj7iPe",
+    "spacer_gtBBpY"
+  ]
+}
