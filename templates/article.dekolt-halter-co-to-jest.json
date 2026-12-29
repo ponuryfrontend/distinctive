@@ -132,7 +132,7 @@
         "lightbox": false,
         "enable_video_looping": false,
         "disable_top_spacing": false,
-        "disable_bottom_spacing": true
+        "disable_bottom_spacing": false
       }
     },
     "featured_collection_GkcmU4": {
