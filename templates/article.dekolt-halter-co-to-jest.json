@@ -93,7 +93,7 @@
             "color_picker": true,
             "color_picker_size": "regular",
             "color_picker_use_variants": false,
-            "variant_is_disabled": true,
+            "variant_is_disabled": false,
             "sizing_guide_variant": "Size",
             "sizing_guide_text": "Sizing guide",
             "sizing_guide_icon": "ruler",
@@ -104,16 +104,21 @@
           "type": "buy_buttons",
           "settings": {
             "show_quantity_selector": true,
-            "outline_button": true,
-            "show_dynamic_checkout": true,
+            "outline_button": false,
+            "show_dynamic_checkout": false,
             "show_gift_card_recipient": false
           }
+        },
+        "description_yEGjhx": {
+          "type": "description",
+          "settings": {}
         }
       },
       "block_order": [
         "title_TCVicm",
         "variant_picker_PpgFjc",
-        "buy_buttons_iip4hg"
+        "buy_buttons_iip4hg",
+        "description_yEGjhx"
       ],
       "name": "Featured product",
       "settings": {
