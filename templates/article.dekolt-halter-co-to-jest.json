@@ -255,6 +255,16 @@
         "disable_bottom_spacing": true
       }
     },
+    "spacer_w4CEDh": {
+      "type": "spacer",
+      "name": "Spacer",
+      "settings": {
+        "spacer_mobile": 40,
+        "spacer_desktop": 50,
+        "border_separator": false,
+        "border_separator_full": false
+      }
+    },
     "blog_footer_dm3wTw": {
       "type": "blog-footer",
       "blocks": {
@@ -307,6 +317,7 @@
     "featured_collection_RkQ3BD",
     "blog_content_hBMk7E",
     "shop_the_look_YKGKk4",
+    "spacer_w4CEDh",
     "blog_footer_dm3wTw",
     "breadcrumbs_Tj7iPe",
     "spacer_gtBBpY"
