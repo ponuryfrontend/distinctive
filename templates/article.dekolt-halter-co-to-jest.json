@@ -69,9 +69,9 @@
         "title_TCVicm": {
           "type": "title",
           "settings": {
-            "uppercase": false,
-            "title_font_size_desktop": 0,
-            "title_font_size_mobile": 0,
+            "uppercase": true,
+            "title_font_size_desktop": 12,
+            "title_font_size_mobile": 12,
             "title_font_desktop": "",
             "title_font_desktop_picker": "archivo_narrow_n4",
             "title_font_mobile": "",
@@ -82,7 +82,7 @@
             "title_margin_bottom_desktop": 0,
             "title_margin_top_mobile": 0,
             "title_margin_bottom_mobile": 0,
-            "show_products_rating": true,
+            "show_products_rating": false,
             "show_custom_badges": true
           }
         },
