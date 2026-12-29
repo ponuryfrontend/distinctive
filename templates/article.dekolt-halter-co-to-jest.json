@@ -63,8 +63,76 @@
         "disable_bottom_spacing": false
       }
     },
+    "featured_product_rUdd9g": {
+      "type": "featured-product",
+      "blocks": {
+        "title_TCVicm": {
+          "type": "title",
+          "settings": {
+            "uppercase": false,
+            "title_font_size_desktop": 0,
+            "title_font_size_mobile": 0,
+            "title_font_desktop": "",
+            "title_font_desktop_picker": "archivo_narrow_n4",
+            "title_font_mobile": "",
+            "title_font_mobile_picker": "archivo_narrow_n4",
+            "title_case_desktop": "",
+            "title_case_mobile": "",
+            "title_margin_top_desktop": 0,
+            "title_margin_bottom_desktop": 0,
+            "title_margin_top_mobile": 0,
+            "title_margin_bottom_mobile": 0,
+            "show_products_rating": true,
+            "show_custom_badges": true
+          }
+        },
+        "variant_picker_PpgFjc": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "color_picker": true,
+            "color_picker_size": "regular",
+            "color_picker_use_variants": false,
+            "variant_is_disabled": true,
+            "sizing_guide_variant": "Size",
+            "sizing_guide_text": "Sizing guide",
+            "sizing_guide_icon": "ruler",
+            "sizing_guide_page": ""
+          }
+        },
+        "buy_buttons_iip4hg": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_quantity_selector": true,
+            "outline_button": true,
+            "show_dynamic_checkout": true,
+            "show_gift_card_recipient": false
+          }
+        }
+      },
+      "block_order": [
+        "title_TCVicm",
+        "variant_picker_PpgFjc",
+        "buy_buttons_iip4hg"
+      ],
+      "name": "Featured product",
+      "settings": {
+        "product": "siesta-resort-bez-plecow",
+        "show_taxes_included": true,
+        "enable_sticky_info": true,
+        "display_slider_pagination": true,
+        "media_aspect_ratio": "adapt",
+        "display_captions": true,
+        "hide_variants": false,
+        "lightbox": true,
+        "enable_video_looping": false,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": true
+      }
+    },
     "featured_collection_GkcmU4": {
       "type": "featured-collection",
+      "disabled": true,
       "name": "Featured collection",
       "settings": {
         "heading": "Odkryj nasze sukienki tuby",
@@ -144,30 +212,6 @@
         "disable_bottom_spacing": false
       }
     },
-    "blog_footer_dm3wTw": {
-      "type": "blog-footer",
-      "blocks": {
-        "tags_aGczmy": {
-          "type": "tags",
-          "settings": {}
-        },
-        "post_navigation_iEkbij": {
-          "type": "post_navigation",
-          "settings": {}
-        },
-        "comments_tkQ3rN": {
-          "type": "comments",
-          "settings": {}
-        }
-      },
-      "block_order": [
-        "tags_aGczmy",
-        "post_navigation_iEkbij",
-        "comments_tkQ3rN"
-      ],
-      "name": "Blog Footer",
-      "settings": {}
-    },
     "shop_the_look_YKGKk4": {
       "type": "shop-the-look",
       "blocks": {
@@ -205,6 +249,30 @@
         "disable_bottom_spacing": true
       }
     },
+    "blog_footer_dm3wTw": {
+      "type": "blog-footer",
+      "blocks": {
+        "tags_aGczmy": {
+          "type": "tags",
+          "settings": {}
+        },
+        "post_navigation_iEkbij": {
+          "type": "post_navigation",
+          "settings": {}
+        },
+        "comments_tkQ3rN": {
+          "type": "comments",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "tags_aGczmy",
+        "post_navigation_iEkbij",
+        "comments_tkQ3rN"
+      ],
+      "name": "Blog Footer",
+      "settings": {}
+    },
     "breadcrumbs_Tj7iPe": {
       "type": "breadcrumbs",
       "name": "Breadcrumbs",
@@ -225,6 +293,7 @@
     "blog_post_header_X4WwjH",
     "main-article",
     "blog_content_7MMNfX",
+    "featured_product_rUdd9g",
     "featured_collection_GkcmU4",
     "blog_content_QEVyx3",
     "featured_collection_jT7hqK",
