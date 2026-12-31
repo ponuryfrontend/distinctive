@@ -139,7 +139,6 @@
    * so opening a modal jumps the page to the top. Offset the body by the current scroll
    * position while the localization modal is open and put the page back when it closes.
    */
-  const SCROLL_KEY = 'customFooterScrollPosition';
   let scrollBeforeModal = 0;
 
   document.addEventListener(
@@ -162,20 +161,6 @@
 
       document.body.style.top = `-${position}px`;
 
-      modal.querySelectorAll('form').forEach((form) => {
-        form.addEventListener(
-          'submit',
-          () => {
-            try {
-              sessionStorage.setItem(SCROLL_KEY, position);
-            } catch (error) {
-              // Private browsing modes can block sessionStorage.
-            }
-          },
-          { once: true }
-        );
-      });
-
       const observer = new MutationObserver(() => {
         if (modal.hasAttribute('open')) return;
         observer.disconnect();
@@ -196,18 +181,6 @@
     const opener = e.target.closest('.custom-footer__localization modal-opener');
     if (opener) keepScrollPosition(opener);
   });
-
-  function restoreScrollAfterReload() {
-    let position = null;
-    try {
-      position = sessionStorage.getItem(SCROLL_KEY);
-      sessionStorage.removeItem(SCROLL_KEY);
-    } catch (error) {
-      return;
-    }
-    if (position === null) return;
-    requestAnimationFrame(() => window.scrollTo(0, parseInt(position, 10) || 0));
-  }
 
   function syncState() {
     document.querySelectorAll('.custom-footer__toggle').forEach((button) => {
@@ -231,11 +204,5 @@
     document.addEventListener('DOMContentLoaded', syncState);
   } else {
     syncState();
-  }
-
-  if (document.readyState === 'complete') {
-    restoreScrollAfterReload();
-  } else {
-    window.addEventListener('load', restoreScrollAfterReload, { once: true });
   }
 })();
